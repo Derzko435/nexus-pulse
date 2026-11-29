@@ -1,18 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-11-29T01:45:29+03:00",
+ "updatedAt": "2026-11-29T11:00:22+03:00",
  "posted": {
   "news": [
-   "294013ec9a61",
-   "34b619e9bfe8",
-   "d6d2d30d8d02",
-   "13e0d330ccaa",
-   "7051972ed19b",
-   "292b3d8dc15f",
-   "c7d883b892f9",
-   "526de69b53d0",
-   "0640cd02c94d",
-   "e0475c364bae",
    "93847eefd7f9",
    "1dde6d0e2ad8",
    "4f2dfebcb2f5",
@@ -502,7 +492,17 @@
    "667176a69fbf",
    "2f895ba43fc8",
    "ea018dfd9cdb",
-   "ca229d548fee"
+   "ca229d548fee",
+   "5f287c0c8fd2",
+   "9f715548b228",
+   "89a25edb881e",
+   "744930cee2c1",
+   "9ef7674eb3d4",
+   "ba1f8d78d531",
+   "62e2777a0151",
+   "06a1ee7eb639",
+   "f1a09d2e3d0f",
+   "ffaa8e748476"
   ],
   "deals": [
    "steam-246420:90",
@@ -673,11 +673,6 @@
    "epic-0623017cf9f341efbe07557f46beb4e8:now"
   ],
   "esports": [
-   "live:bo3-129629",
-   "result:bo3-129629",
-   "result:bo3-130702",
-   "live:bo3-129628",
-   "live:bo3-131559",
    "live:bo3-131647",
    "result:bo3-129628",
    "result:bo3-130703",
@@ -1172,7 +1167,12 @@
    "result:bo3-134349",
    "digest:2026-11-29",
    "result:bo3-134348",
-   "result:bo3-134412"
+   "result:bo3-134412",
+   "result:bo3-134416",
+   "result:bo3-134415",
+   "result:bo3-134418",
+   "live:bo3-134417",
+   "live:bo3-134420"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1239,12 +1239,6 @@
    "apex:2026-11-27"
   ],
   "videos": [
-   "-KRKxU8ONWY",
-   "gHCE6gpIF7E",
-   "CNOG2RMBch8",
-   "J6p7CVg0Ulw",
-   "JspRxEDlyHk",
-   "IVUE4wgQRQ4",
    "KZf_z4-h0xU",
    "Ry_oojzeBGs",
    "fA_WSjVBI1I",
@@ -1738,7 +1732,13 @@
    "veloNozW4yM",
    "qUZhJS2cYpc",
    "aJCuPTIWggw",
-   "cn1ZYcudq5A"
+   "cn1ZYcudq5A",
+   "KLGVvtyP4GM",
+   "pa1nfU10iiQ",
+   "x_eetfm4gFI",
+   "oHEIETAsuV0",
+   "ueEqvslR-CE",
+   "SF6YCAq9-k0"
   ],
   "releases": [
    "week:2026-W39",
@@ -1858,7 +1858,9 @@
   "2026-11-27T15:38+03:00",
   "2026-11-28T11:30+03:00",
   "2026-11-28T14:59+03:00",
-  "2026-11-28T14:59+03:00"
+  "2026-11-28T14:59+03:00",
+  "2026-11-29T11:00+03:00",
+  "2026-11-29T11:00+03:00"
  ],
  "weekly": {
   "gamenight": {
