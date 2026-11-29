@@ -1,256 +1,7 @@
 {
- "updatedAt": "2026-11-28T20:49:47+03:00",
+ "updatedAt": "2026-11-29T03:04:00+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-135195",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Barça eSports",
-   "teamB": "Joblife",
-   "logoA": "https://files.bo3.gg/uploads/team/9819/image/webp-3edf38da737933fd935107fc1e7cb4e1.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6501/image/webp-8e7f55a2f5106d00c0fc5aa4798b4709.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T19:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "jltomy",
-     "lang": "fr",
-     "official": true,
-     "label": "jltomy"
-    },
-    {
-     "type": "twitch",
-     "channel": "wipr",
-     "lang": "fr",
-     "official": true,
-     "label": "wipr"
-    },
-    {
-     "type": "twitch",
-     "channel": "sliggytv",
-     "lang": "en",
-     "official": false,
-     "label": "sliggytv"
-    },
-    {
-     "type": "twitch",
-     "channel": "bucher",
-     "lang": "de",
-     "official": false,
-     "label": "bucher"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/barca-esports-vs-joblife-28-11-2026"
-  },
-  {
-   "id": "bo3-135196",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "CGN Esports",
-   "teamB": "F9 EICAR",
-   "logoA": "https://files.bo3.gg/uploads/team/6845/image/webp-67eb2ee048797b791684fc860913308f.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/20561/image/webp-54846af0debc33bcd2fc24d77fb4a8c4.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T19:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant_emea",
-     "lang": "en",
-     "official": true,
-     "label": "valorant_emea"
-    },
-    {
-     "type": "twitch",
-     "channel": "zikzlol",
-     "lang": "en",
-     "official": false,
-     "label": "zikzlol"
-    },
-    {
-     "type": "twitch",
-     "channel": "itsino_",
-     "lang": "fr",
-     "official": false,
-     "label": "itsino_"
-    },
-    {
-     "type": "twitch",
-     "channel": "beyaz",
-     "lang": "fr",
-     "official": false,
-     "label": "beyaz"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/cgn-esports-vs-f9-eicar-28-11-2026"
-  },
-  {
-   "id": "bo3-135194",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "UCAM Esports Club",
-   "teamB": "WIP Esports",
-   "logoA": "https://files.bo3.gg/uploads/team/7140/image/webp-fe14ab352ddcdecc993868c0803ca075.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/21040/image/webp-38ed72067b9733e0d1048dae8568ddd3.webp",
-   "scoreA": 1,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "live",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T19:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "alpax",
-     "lang": "es",
-     "official": false,
-     "label": "alpax"
-    },
-    {
-     "type": "twitch",
-     "channel": "itsino_",
-     "lang": "fr",
-     "official": false,
-     "label": "itsino_"
-    },
-    {
-     "type": "twitch",
-     "channel": "spikeseriesfr",
-     "lang": "fr",
-     "official": false,
-     "label": "spikeseriesfr"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/ucam-esports-club-vs-wip-esports-28-11-2026"
-  },
-  {
-   "id": "bo3-135198",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Enterprise Esports",
-   "teamB": "GIANTX",
-   "logoA": "https://files.bo3.gg/uploads/team/6715/image/webp-04ee699bf3a387a1c2544cf1c8a2e9e7.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/9762/image/webp-07f03929742100476a85f8b9f41de272.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T21:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/enterprise-esports-1-vs-giantx-28-11-2026"
-  },
-  {
-   "id": "bo3-135197",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Mandatory",
-   "teamB": "la Masia",
-   "logoA": "https://files.bo3.gg/uploads/team/6820/image/webp-57b8fb3d22793ace14c5c620e7730e35.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/20470/image/webp-24084e0c5c800bb99de011749b2dd0c8.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T21:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/mandatory-vs-la-masia-28-11-2026"
-  },
-  {
-   "id": "bo3-135199",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "MIR",
-   "teamB": "Pixel Lumina",
-   "logoA": "https://files.bo3.gg/uploads/team/20426/image/webp-c2ba83724a551e4455e244ec77cd879f.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/19034/image/webp-a5808c608e0065089fc5dac49f321f53.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T21:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/mir-vs-pixel-lumina-28-11-2026"
-  },
-  {
-   "id": "bo3-134935",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "SÓ TEM VELHO",
-   "teamB": "Fluxo W7M",
-   "logoA": "",
-   "logoB": "https://files.bo3.gg/uploads/team/25094/image/webp-cf709484a68dfcd9d53b4afb00b8beba.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T23:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    },
-    {
-     "type": "kick",
-     "channel": "valorant_br",
-     "lang": "pt",
-     "official": true,
-     "label": "valorant_br"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/so-tem-velho--vs-fluxo-w7m-vlr-28-11-2026"
-  },
   {
    "id": "bo3-134936",
    "game": "Valorant",
@@ -262,18 +13,17 @@
    "scoreA": 0,
    "scoreB": 0,
    "bo": 3,
-   "status": "upcoming",
+   "status": "live",
    "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
    "tier": "A",
-   "startsAt": "2026-11-29T02:00:00+03:00",
+   "startsAt": "2026-11-29T02:35:00+03:00",
    "streams": [
     {
      "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
+     "channel": "valorant_br",
+     "lang": "pt",
      "official": true,
-     "label": "valorant",
-     "fallback": true
+     "label": "valorant_br"
     },
     {
      "type": "kick",
@@ -281,6 +31,13 @@
      "lang": "pt",
      "official": true,
      "label": "valorant_br"
+    },
+    {
+     "type": "twitch",
+     "channel": "coreano",
+     "lang": "pt",
+     "official": false,
+     "label": "coreano"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/brasil2002-vs-mafiosos-28-11-2026"
@@ -303,11 +60,31 @@
    "streams": [
     {
      "type": "twitch",
-     "channel": "pgl",
+     "channel": "pgl_cs2",
      "lang": "en",
      "official": true,
-     "label": "pgl",
-     "fallback": true
+     "label": "pgl_cs2"
+    },
+    {
+     "type": "kick",
+     "channel": "pglcs2",
+     "lang": "en",
+     "official": true,
+     "label": "pglcs2"
+    },
+    {
+     "type": "twitch",
+     "channel": "officialhyper",
+     "lang": "pl",
+     "official": true,
+     "label": "officialhyper"
+    },
+    {
+     "type": "twitch",
+     "channel": "watchfultvb",
+     "lang": "ru",
+     "official": false,
+     "label": "watchfultvb"
     }
    ],
    "url": "https://bo3.gg/matches/nip-vs-mibr-29-11-2026"
@@ -333,11 +110,78 @@
      "channel": "pgl",
      "lang": "en",
      "official": true,
-     "label": "pgl",
-     "fallback": true
+     "label": "pgl"
+    },
+    {
+     "type": "twitch",
+     "channel": "fl0m",
+     "lang": "en",
+     "official": true,
+     "label": "fl0m"
+    },
+    {
+     "type": "twitch",
+     "channel": "trottah",
+     "lang": "en",
+     "official": true,
+     "label": "trottah"
+    },
+    {
+     "type": "twitch",
+     "channel": "cs2_maincast",
+     "lang": "uk",
+     "official": true,
+     "label": "cs2_maincast"
     }
    ],
    "url": "https://bo3.gg/matches/100-thieves-vs-nemiga-29-11-2026"
+  },
+  {
+   "id": "bo3-134417",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "The MongolZ",
+   "teamB": "FlyQuest",
+   "logoA": "https://files.bo3.gg/uploads/team/736/image/webp-499cad826b4cd83ce22f8bd2b13261d6.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/10398/image/webp-107b435e36c92fdda2ade7d3a01046ae.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 1,
+   "status": "upcoming",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-29T10:00:00+03:00",
+   "streams": [
+    {
+     "type": "kick",
+     "channel": "watchfultvb",
+     "lang": "ru",
+     "official": true,
+     "label": "watchfultvb"
+    },
+    {
+     "type": "twitch",
+     "channel": "pgl_cs2",
+     "lang": "en",
+     "official": true,
+     "label": "pgl_cs2"
+    },
+    {
+     "type": "kick",
+     "channel": "pglcs2",
+     "lang": "en",
+     "official": true,
+     "label": "pglcs2"
+    },
+    {
+     "type": "twitch",
+     "channel": "watchfultvb",
+     "lang": "ru",
+     "official": false,
+     "label": "watchfultvb"
+    }
+   ],
+   "url": "https://bo3.gg/matches/the-mongolz-vs-flyquest-29-11-2026"
   },
   {
    "id": "bo3-134418",
@@ -360,38 +204,31 @@
      "channel": "pgl",
      "lang": "en",
      "official": true,
-     "label": "pgl",
-     "fallback": true
+     "label": "pgl"
+    },
+    {
+     "type": "twitch",
+     "channel": "fl0m",
+     "lang": "en",
+     "official": true,
+     "label": "fl0m"
+    },
+    {
+     "type": "twitch",
+     "channel": "trottah",
+     "lang": "en",
+     "official": true,
+     "label": "trottah"
+    },
+    {
+     "type": "twitch",
+     "channel": "cs2_maincast",
+     "lang": "uk",
+     "official": true,
+     "label": "cs2_maincast"
     }
    ],
    "url": "https://bo3.gg/matches/natus-vincere-vs-liquid-29-11-2026"
-  },
-  {
-   "id": "bo3-134417",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "teamA": "The MongolZ",
-   "teamB": "FlyQuest",
-   "logoA": "https://files.bo3.gg/uploads/team/736/image/webp-499cad826b4cd83ce22f8bd2b13261d6.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/10398/image/webp-107b435e36c92fdda2ade7d3a01046ae.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 1,
-   "status": "upcoming",
-   "event": "PGL Major Singapore 2026 Stage 2",
-   "tier": "S",
-   "startsAt": "2026-11-29T10:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "pgl",
-     "lang": "en",
-     "official": true,
-     "label": "pgl",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/matches/the-mongolz-vs-flyquest-29-11-2026"
   },
   {
    "id": "bo3-134420",
@@ -595,6 +432,410 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/apanthe-vs-besiktas-esports-29-11-2026"
+  },
+  {
+   "id": "bo3-134937",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Next",
+   "teamB": "Elevate",
+   "logoA": "https://files.bo3.gg/uploads/team/22224/image/webp-d8876974303a817967090e59e2fe544b.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7764/image/webp-06d1b300aad7bcdcb0aa2dc1a8754816.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-29T23:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    },
+    {
+     "type": "kick",
+     "channel": "valorant_br",
+     "lang": "pt",
+     "official": true,
+     "label": "valorant_br"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/next-brazil-vs-elevate-vlr-29-11-2026"
+  },
+  {
+   "id": "bo3-134938",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Team Solid",
+   "teamB": "2GAME Esports",
+   "logoA": "https://files.bo3.gg/uploads/team/20968/image/webp-11293756880c1c493738011ee2c491cf.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/10171/image/webp-b915fcb9b6df5eef0e7e35c31d0c645a.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-30T02:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    },
+    {
+     "type": "kick",
+     "channel": "valorant_br",
+     "lang": "pt",
+     "official": true,
+     "label": "valorant_br"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/team-solid-vlr-vs-2game-esports-29-11-2026"
+  },
+  {
+   "id": "bo3-134916",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Cloud9",
+   "teamB": "QoR",
+   "logoA": "https://files.bo3.gg/uploads/team/7250/image/webp-522aa2198e14d6afe2ad4f95a66951ac.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/6658/image/webp-70b072397024dce88bbea5ffe4cd52dc.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-02T01:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/cloud9-1-vs-qor-01-12-2026"
+  },
+  {
+   "id": "bo3-134915",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "YFP",
+   "teamB": "Oafs",
+   "logoA": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25831/image/webp-e05bcc294a5492922d610ec0c4397a54.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-02T01:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-oafs-01-12-2026"
+  },
+  {
+   "id": "bo3-134918",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "ENVY",
+   "teamB": "Wildcard",
+   "logoA": "https://files.bo3.gg/uploads/team/7348/image/webp-2cfc6405da3ba515f20239b74c699e71.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25724/image/webp-305e85364c9ed08bbbaaa8d2fa2f38e2.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-02T03:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/team-envy-vs-wildcard-us-02-12-2026"
+  },
+  {
+   "id": "bo3-134917",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Shopify Rebellion Black",
+   "teamB": "counterfeit",
+   "logoA": "https://files.bo3.gg/uploads/team/6703/image/webp-5e9139313f6b470e1f45acd425fd77af.webp",
+   "logoB": "",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-02T03:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/shopify-rebellion-vs-counterfeit-02-12-2026"
+  },
+  {
+   "id": "bo3-134935",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "SÓ TEM VELHO",
+   "teamB": "Fluxo W7M",
+   "logoA": "",
+   "logoB": "https://files.bo3.gg/uploads/team/25094/image/webp-cf709484a68dfcd9d53b4afb00b8beba.webp",
+   "scoreA": 1,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-28T23:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant_br",
+     "lang": "pt",
+     "official": true,
+     "label": "valorant_br"
+    },
+    {
+     "type": "kick",
+     "channel": "valorant_br",
+     "lang": "pt",
+     "official": true,
+     "label": "valorant_br"
+    },
+    {
+     "type": "twitch",
+     "channel": "coreano",
+     "lang": "pt",
+     "official": false,
+     "label": "coreano"
+    },
+    {
+     "type": "youtube",
+     "id": "jQjOz8t4r_Q",
+     "lang": "pt",
+     "official": false,
+     "label": "STV x FX | BRA x MFS | VCT Americas Kickoff 2027: Brazil Qualifiers | Playoffs |"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/so-tem-velho--vs-fluxo-w7m-vlr-28-11-2026"
+  },
+  {
+   "id": "bo3-135197",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Mandatory",
+   "teamB": "la Masia",
+   "logoA": "https://files.bo3.gg/uploads/team/6820/image/webp-57b8fb3d22793ace14c5c620e7730e35.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/20470/image/webp-24084e0c5c800bb99de011749b2dd0c8.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-28T21:45:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "zerator",
+     "lang": "fr",
+     "official": true,
+     "label": "zerator"
+    },
+    {
+     "type": "twitch",
+     "channel": "wipr",
+     "lang": "fr",
+     "official": true,
+     "label": "wipr"
+    },
+    {
+     "type": "twitch",
+     "channel": "zikzlol",
+     "lang": "en",
+     "official": false,
+     "label": "zikzlol"
+    },
+    {
+     "type": "twitch",
+     "channel": "itsino_",
+     "lang": "fr",
+     "official": false,
+     "label": "itsino_"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/mandatory-vs-la-masia-28-11-2026"
+  },
+  {
+   "id": "bo3-135199",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "MIR",
+   "teamB": "Pixel Lumina",
+   "logoA": "https://files.bo3.gg/uploads/team/20426/image/webp-c2ba83724a551e4455e244ec77cd879f.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/19034/image/webp-a5808c608e0065089fc5dac49f321f53.webp",
+   "scoreA": 2,
+   "scoreB": 1,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-28T21:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "pxltv_hu",
+     "lang": "en",
+     "official": true,
+     "label": "pxltv_hu"
+    },
+    {
+     "type": "twitch",
+     "channel": "braveaff",
+     "lang": "ru",
+     "official": false,
+     "label": "braveaff"
+    },
+    {
+     "type": "twitch",
+     "channel": "spikeseriesdach",
+     "lang": "de",
+     "official": false,
+     "label": "spikeseriesdach"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/mir-vs-pixel-lumina-28-11-2026"
+  },
+  {
+   "id": "bo3-135198",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Enterprise Esports",
+   "teamB": "GIANTX",
+   "logoA": "https://files.bo3.gg/uploads/team/6715/image/webp-04ee699bf3a387a1c2544cf1c8a2e9e7.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/9762/image/webp-07f03929742100476a85f8b9f41de272.webp",
+   "scoreA": 2,
+   "scoreB": 1,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-28T21:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant_emea",
+     "lang": "en",
+     "official": true,
+     "label": "valorant_emea"
+    },
+    {
+     "type": "twitch",
+     "channel": "leviathan",
+     "lang": "es",
+     "official": true,
+     "label": "leviathan"
+    },
+    {
+     "type": "twitch",
+     "channel": "sliggytv",
+     "lang": "en",
+     "official": false,
+     "label": "sliggytv"
+    },
+    {
+     "type": "twitch",
+     "channel": "lendothlive",
+     "lang": "en",
+     "official": false,
+     "label": "lendothlive"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/enterprise-esports-1-vs-giantx-28-11-2026"
+  },
+  {
+   "id": "bo3-135195",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Barça eSports",
+   "teamB": "Joblife",
+   "logoA": "https://files.bo3.gg/uploads/team/9819/image/webp-3edf38da737933fd935107fc1e7cb4e1.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/6501/image/webp-8e7f55a2f5106d00c0fc5aa4798b4709.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-28T19:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "jltomy",
+     "lang": "fr",
+     "official": true,
+     "label": "jltomy"
+    },
+    {
+     "type": "twitch",
+     "channel": "wipr",
+     "lang": "fr",
+     "official": true,
+     "label": "wipr"
+    },
+    {
+     "type": "twitch",
+     "channel": "sliggytv",
+     "lang": "en",
+     "official": false,
+     "label": "sliggytv"
+    },
+    {
+     "type": "twitch",
+     "channel": "bucher",
+     "lang": "de",
+     "official": false,
+     "label": "bucher"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/barca-esports-vs-joblife-28-11-2026"
   },
   {
    "id": "bo3-134349",
@@ -926,153 +1167,6 @@
    "url": "https://bo3.gg/matches/1win-vs-the-mongolz-28-11-2026"
   },
   {
-   "id": "bo3-134934",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "2GAME Esports",
-   "teamB": "Mafiosos",
-   "logoA": "https://files.bo3.gg/uploads/team/10171/image/webp-b915fcb9b6df5eef0e7e35c31d0c645a.webp",
-   "logoB": "",
-   "scoreA": 2,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T02:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    },
-    {
-     "type": "kick",
-     "channel": "valorant_br",
-     "lang": "pt",
-     "official": true,
-     "label": "valorant_br"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/2game-esports-vs-mafiosos-27-11-2026"
-  },
-  {
-   "id": "bo3-134933",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Team Solid",
-   "teamB": "BRASIL2002",
-   "logoA": "https://files.bo3.gg/uploads/team/20968/image/webp-11293756880c1c493738011ee2c491cf.webp",
-   "logoB": "",
-   "scoreA": 2,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-27T23:00:00+03:00",
-   "streams": [
-    {
-     "type": "kick",
-     "channel": "valorant_br",
-     "lang": "pt",
-     "official": true,
-     "label": "valorant_br"
-    },
-    {
-     "type": "youtube",
-     "id": "e_Aqe2buNY4",
-     "lang": "pt",
-     "official": false,
-     "label": "TSS 1x1 BRA | VCT Americas Kickoff 2027: Brazil Qualifiers | Playoffs | Dia 2"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/team-solid-vlr-vs-brasil2002-27-11-2026"
-  },
-  {
-   "id": "bo3-135193",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Joblife",
-   "teamB": "NAVI Junior",
-   "logoA": "https://files.bo3.gg/uploads/team/6501/image/webp-8e7f55a2f5106d00c0fc5aa4798b4709.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/23127/image/webp-df76b8068df346ed79b9dff923bb1135.webp",
-   "scoreA": 1,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-27T22:50:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "pRnYe7JnE6w",
-     "lang": "en",
-     "official": false,
-     "label": "VCT EMEA Kickoff Europe Qualifier Playoffs - Swiss Round 3 - AURR vs MDR | JL vs"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/joblife-vs-navi-junior-vlr-27-11-2026"
-  },
-  {
-   "id": "bo3-135191",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "GIANTX",
-   "teamB": "WIP Esports",
-   "logoA": "https://files.bo3.gg/uploads/team/9762/image/webp-07f03929742100476a85f8b9f41de272.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/21040/image/webp-38ed72067b9733e0d1048dae8568ddd3.webp",
-   "scoreA": 1,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-27T22:05:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/giantx-vs-wip-esports-27-11-2026"
-  },
-  {
-   "id": "bo3-135192",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Barça eSports",
-   "teamB": "la Masia",
-   "logoA": "https://files.bo3.gg/uploads/team/9819/image/webp-3edf38da737933fd935107fc1e7cb4e1.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/20470/image/webp-24084e0c5c800bb99de011749b2dd0c8.webp",
-   "scoreA": 2,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-27T21:50:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/barca-esports-vs-la-masia-27-11-2026"
-  },
-  {
    "id": "bo3-134347",
    "game": "Dota 2",
    "gameKey": "dota2",
@@ -1177,6 +1271,17 @@
    "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-brazil-qualifier-playoffs"
   },
   {
+   "name": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "tier": "A",
+   "prize": null,
+   "start": "2026-11-21",
+   "end": "2026-12-07",
+   "status": "current",
+   "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-north-america-qualifier-playoffs"
+  },
+  {
    "name": "VCT 2027: EMEA Kickoff: Türkiye - Qualifier Playoffs",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -1186,17 +1291,6 @@
    "end": "2026-12-06",
    "status": "current",
    "url": "https://bo3.gg/valorant/tournaments/vct-2027-emea-kickoff-turkiye-qualifier-playoffs"
-  },
-  {
-   "name": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "tier": "A",
-   "prize": null,
-   "start": "2026-11-25",
-   "end": "2026-12-06",
-   "status": "current",
-   "url": "https://bo3.gg/valorant/tournaments/vct-2027-emea-kickoff-europe-qualifier-playoffs"
   },
   {
    "name": "PGL Major Singapore 2026 Stage 2",
