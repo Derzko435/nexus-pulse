@@ -1,30 +1,23 @@
 {
- "updatedAt": "2026-11-29T15:02:11+03:00",
+ "updatedAt": "2026-11-29T21:19:51+03:00",
  "source": "bo3.gg",
  "matches": [
   {
-   "id": "bo3-134350",
+   "id": "bo3-134351",
    "game": "Dota 2",
    "gameKey": "dota2",
-   "teamA": "Team Yandex",
-   "teamB": "1w Team",
-   "logoA": "https://files.bo3.gg/uploads/team/20951/image/webp-102aceac7404bd2093f9b559afcad7b6.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/15038/image/webp-9df00f89ea17c5d1512eff71fcbce70f.webp",
-   "scoreA": 0,
-   "scoreB": 1,
-   "bo": 3,
+   "teamA": "Team Liquid",
+   "teamB": "Team Yandex",
+   "logoA": "https://files.bo3.gg/uploads/team/16721/image/webp-dad0330773871073290e08d7d5baa9dc.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/20951/image/webp-102aceac7404bd2093f9b559afcad7b6.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 5,
    "status": "live",
    "event": "BLAST Slam IX",
    "tier": "S",
-   "startsAt": "2026-11-29T13:00:00+03:00",
+   "startsAt": "2026-11-29T18:20:00+03:00",
    "streams": [
-    {
-     "type": "twitch",
-     "channel": "betbist",
-     "lang": "ru",
-     "official": true,
-     "label": "betbist"
-    },
     {
      "type": "twitch",
      "channel": "blastdota",
@@ -33,176 +26,28 @@
      "label": "blastdota"
     },
     {
+     "type": "kick",
+     "channel": "blastdota",
+     "lang": "en",
+     "official": true,
+     "label": "blastdota"
+    },
+    {
+     "type": "kick",
+     "channel": "gorgc",
+     "lang": "en",
+     "official": true,
+     "label": "gorgc"
+    },
+    {
      "type": "twitch",
      "channel": "dota2_maincast",
      "lang": "uk",
      "official": true,
      "label": "dota2_maincast"
-    },
-    {
-     "type": "twitch",
-     "channel": "stariy_bog",
-     "lang": "ru",
-     "official": false,
-     "label": "stariy_bog"
     }
    ],
-   "url": "https://bo3.gg/dota2/matches/team-yandex-vs-1win-dota2-29-11-2026"
-  },
-  {
-   "id": "bo3-134421",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "teamA": "Imperial",
-   "teamB": "PARIVISION",
-   "logoA": "https://files.bo3.gg/uploads/team/1430/image/webp-c1f2d155d75d6d7f397fb61abb1ce1ad.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/8171/image/webp-735594256ca5670882480debe25ffb69.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "PGL Major Singapore 2026 Stage 2",
-   "tier": "S",
-   "startsAt": "2026-11-29T13:05:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "keliencs",
-     "lang": "ru",
-     "official": true,
-     "label": "keliencs"
-    },
-    {
-     "type": "twitch",
-     "channel": "alrumtv",
-     "lang": "ru",
-     "official": true,
-     "label": "alrumtv"
-    },
-    {
-     "type": "twitch",
-     "channel": "pgl_cs2",
-     "lang": "en",
-     "official": true,
-     "label": "pgl_cs2"
-    },
-    {
-     "type": "kick",
-     "channel": "pglcs2",
-     "lang": "en",
-     "official": true,
-     "label": "pglcs2"
-    }
-   ],
-   "url": "https://bo3.gg/matches/imperial-vs-parivision-29-11-2026"
-  },
-  {
-   "id": "bo3-134422",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "teamA": "FUT",
-   "teamB": "Astralis",
-   "logoA": "https://files.bo3.gg/uploads/team/20832/image/webp-3c31da5dd03e58f5041420c56c14ed52.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/794/image/webp-3c221c1ccd05db6a010e09d9f9f0e367.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "PGL Major Singapore 2026 Stage 2",
-   "tier": "S",
-   "startsAt": "2026-11-29T13:25:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "pgl",
-     "lang": "en",
-     "official": true,
-     "label": "pgl"
-    },
-    {
-     "type": "twitch",
-     "channel": "fl0m",
-     "lang": "en",
-     "official": true,
-     "label": "fl0m"
-    },
-    {
-     "type": "twitch",
-     "channel": "psp1g",
-     "lang": "en",
-     "official": true,
-     "label": "psp1g"
-    },
-    {
-     "type": "twitch",
-     "channel": "trottah",
-     "lang": "en",
-     "official": true,
-     "label": "trottah"
-    }
-   ],
-   "url": "https://bo3.gg/matches/fut-cs2-vs-astralis-29-11-2026"
-  },
-  {
-   "id": "bo3-135068",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Misa Esports",
-   "teamB": "Fire Flux Esports",
-   "logoA": "https://files.bo3.gg/uploads/team/9593/image/webp-f9da75a398b49739295cca8db27a732c.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7097/image/webp-77b502c726ab03f92037ee9fa65be9f6.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "VCT 2027: EMEA Kickoff: Türkiye - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-29T17:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    },
-    {
-     "type": "kick",
-     "channel": "valorant_tur",
-     "lang": "tr",
-     "official": false,
-     "label": "valorant_tur"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/misa-esports-vlr-vs-fire-flux-esports-29-11-2026"
-  },
-  {
-   "id": "bo3-135232",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "WIP Esports",
-   "teamB": "F9 EICAR",
-   "logoA": "https://files.bo3.gg/uploads/team/21040/image/webp-38ed72067b9733e0d1048dae8568ddd3.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/20561/image/webp-54846af0debc33bcd2fc24d77fb4a8c4.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-29T19:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/wip-esports-vs-f9-eicar-29-11-2026"
+   "url": "https://bo3.gg/dota2/matches/team-liquid-dota2-vs-team-yandex-29-11-2026"
   },
   {
    "id": "bo3-135233",
@@ -212,21 +57,41 @@
    "teamB": "Enterprise Esports",
    "logoA": "https://files.bo3.gg/uploads/team/6820/image/webp-57b8fb3d22793ace14c5c620e7730e35.webp",
    "logoB": "https://files.bo3.gg/uploads/team/6715/image/webp-04ee699bf3a387a1c2544cf1c8a2e9e7.webp",
-   "scoreA": 0,
-   "scoreB": 0,
+   "scoreA": 1,
+   "scoreB": 1,
    "bo": 3,
-   "status": "upcoming",
+   "status": "live",
    "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
    "tier": "A",
    "startsAt": "2026-11-29T19:00:00+03:00",
    "streams": [
     {
      "type": "twitch",
-     "channel": "valorant",
+     "channel": "valorant_emea",
      "lang": "en",
      "official": true,
-     "label": "valorant",
-     "fallback": true
+     "label": "valorant_emea"
+    },
+    {
+     "type": "twitch",
+     "channel": "zerator",
+     "lang": "fr",
+     "official": true,
+     "label": "zerator"
+    },
+    {
+     "type": "twitch",
+     "channel": "wipr",
+     "lang": "fr",
+     "official": true,
+     "label": "wipr"
+    },
+    {
+     "type": "twitch",
+     "channel": "valbina",
+     "lang": "ru",
+     "official": false,
+     "label": "valbina"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/mandatory-vs-enterprise-esports-1-29-11-2026"
@@ -242,18 +107,24 @@
    "scoreA": 0,
    "scoreB": 0,
    "bo": 3,
-   "status": "upcoming",
+   "status": "live",
    "event": "VCT 2027: EMEA Kickoff: Türkiye - Qualifier Playoffs",
    "tier": "A",
-   "startsAt": "2026-11-29T20:30:00+03:00",
+   "startsAt": "2026-11-29T20:40:00+03:00",
    "streams": [
     {
      "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
+     "channel": "valorant_tur",
+     "lang": "tr",
      "official": true,
-     "label": "valorant",
-     "fallback": true
+     "label": "valorant_tur"
+    },
+    {
+     "type": "youtube",
+     "id": "UtdacSd5ar0",
+     "lang": "tr",
+     "official": false,
+     "label": "VCT EMEA Kickoff Türkiye Elemeleri | Grup Aşaması 4. Gün"
     },
     {
      "type": "kick",
@@ -283,11 +154,31 @@
    "streams": [
     {
      "type": "twitch",
-     "channel": "valorant",
+     "channel": "valorant_emea",
      "lang": "en",
      "official": true,
-     "label": "valorant",
-     "fallback": true
+     "label": "valorant_emea"
+    },
+    {
+     "type": "youtube",
+     "id": "z01R-B90YqA",
+     "lang": "en",
+     "official": false,
+     "label": "VCT EMEA Kickoff Europe Qualifier Playoffs - Swiss Round 5 - MDR vs EP | JL vs M"
+    },
+    {
+     "type": "twitch",
+     "channel": "itsino_",
+     "lang": "fr",
+     "official": false,
+     "label": "itsino_"
+    },
+    {
+     "type": "twitch",
+     "channel": "otpvalorant",
+     "lang": "fr",
+     "official": false,
+     "label": "otpvalorant"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/joblife-vs-mir-29-11-2026"
@@ -361,74 +252,74 @@
    "url": "https://bo3.gg/valorant/matches/team-solid-vlr-vs-2game-esports-29-11-2026"
   },
   {
-   "id": "bo3-134916",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Cloud9",
-   "teamB": "QoR",
-   "logoA": "https://files.bo3.gg/uploads/team/7250/image/webp-522aa2198e14d6afe2ad4f95a66951ac.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6658/image/webp-70b072397024dce88bbea5ffe4cd52dc.webp",
+   "id": "bo3-134423",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "Liquid",
+   "teamB": "MIBR",
+   "logoA": "https://files.bo3.gg/uploads/team/790/image/webp-01cca8d35079cb4b21bc25268ac75bae.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/755/image/webp-09b2efa76c36256f1084539ae6638f45.webp",
    "scoreA": 0,
    "scoreB": 0,
    "bo": 3,
    "status": "upcoming",
-   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-02T01:00:00+03:00",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-30T09:00:00+03:00",
    "streams": [
     {
      "type": "twitch",
-     "channel": "valorant",
+     "channel": "pgl",
      "lang": "en",
      "official": true,
-     "label": "valorant",
+     "label": "pgl",
      "fallback": true
     }
    ],
-   "url": "https://bo3.gg/valorant/matches/cloud9-1-vs-qor-01-12-2026"
+   "url": "https://bo3.gg/matches/liquid-vs-mibr-30-11-2026"
   },
   {
-   "id": "bo3-134915",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "YFP",
-   "teamB": "Oafs",
-   "logoA": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25831/image/webp-e05bcc294a5492922d610ec0c4397a54.webp",
+   "id": "bo3-134424",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "1win",
+   "teamB": "Nemiga",
+   "logoA": "https://files.bo3.gg/uploads/team/238/image/webp-6095482923ef3047986cef1e26fe80fa.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/655/image/webp-998a59d1bbae3fd5e32b1e46a3f6204e.webp",
    "scoreA": 0,
    "scoreB": 0,
    "bo": 3,
    "status": "upcoming",
-   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-02T01:00:00+03:00",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-30T09:00:00+03:00",
    "streams": [
     {
      "type": "twitch",
-     "channel": "valorant",
+     "channel": "pgl",
      "lang": "en",
      "official": true,
-     "label": "valorant",
+     "label": "pgl",
      "fallback": true
     }
    ],
-   "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-oafs-01-12-2026"
+   "url": "https://bo3.gg/matches/1win-vs-nemiga-30-11-2026"
   },
   {
-   "id": "bo3-134918",
+   "id": "bo3-135235",
    "game": "Valorant",
    "gameKey": "valorant",
-   "teamA": "ENVY",
-   "teamB": "Wildcard",
-   "logoA": "https://files.bo3.gg/uploads/team/7348/image/webp-2cfc6405da3ba515f20239b74c699e71.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25724/image/webp-305e85364c9ed08bbbaaa8d2fa2f38e2.webp",
+   "teamA": "Nongshim RedForce",
+   "teamB": "For You",
+   "logoA": "https://files.bo3.gg/uploads/team/6445/image/webp-3c9b371e0c77fbf887738df808136bf9.webp",
+   "logoB": "",
    "scoreA": 0,
    "scoreB": 0,
    "bo": 3,
    "status": "upcoming",
-   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
+   "event": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
    "tier": "A",
-   "startsAt": "2026-12-02T03:30:00+03:00",
+   "startsAt": "2026-11-30T11:00:00+03:00",
    "streams": [
     {
      "type": "twitch",
@@ -439,7 +330,458 @@
      "fallback": true
     }
    ],
-   "url": "https://bo3.gg/valorant/matches/team-envy-vs-wildcard-us-02-12-2026"
+   "url": "https://bo3.gg/valorant/matches/nongshim-redforce-vs-for-you-30-11-2026"
+  },
+  {
+   "id": "bo3-134426",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "Astralis",
+   "teamB": "The MongolZ",
+   "logoA": "https://files.bo3.gg/uploads/team/794/image/webp-3c221c1ccd05db6a010e09d9f9f0e367.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/736/image/webp-499cad826b4cd83ce22f8bd2b13261d6.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-30T11:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "pgl",
+     "lang": "en",
+     "official": true,
+     "label": "pgl",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/matches/astralis-vs-the-mongolz-30-11-2026"
+  },
+  {
+   "id": "bo3-134425",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "FlyQuest",
+   "teamB": "Eternal Fire",
+   "logoA": "https://files.bo3.gg/uploads/team/10398/image/webp-107b435e36c92fdda2ade7d3a01046ae.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/1527/image/webp-528d013ccb8d81fc2f4725b95ee04516.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-30T11:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "pgl",
+     "lang": "en",
+     "official": true,
+     "label": "pgl",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/matches/flyquest-vs-eternal-fire-30-11-2026"
+  },
+  {
+   "id": "bo3-135236",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "ToBe Gaming",
+   "teamB": "Not Outdone Anywhere",
+   "logoA": "",
+   "logoB": "https://files.bo3.gg/uploads/team/25935/image/webp-6e1357d1d1348bc23cbff2c4d5b4f04a.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-30T13:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/tobe-gaming-vs-not-outdone-anywhere-30-11-2026"
+  },
+  {
+   "id": "bo3-134428",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "100 Thieves",
+   "teamB": "PARIVISION",
+   "logoA": "https://files.bo3.gg/uploads/team/464/image/webp-bd818cfc7eab50ef00569e5874b817fe.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/8171/image/webp-735594256ca5670882480debe25ffb69.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-30T14:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "pgl",
+     "lang": "en",
+     "official": true,
+     "label": "pgl",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/matches/100-thieves-vs-parivision-30-11-2026"
+  },
+  {
+   "id": "bo3-134427",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "Ninjas in Pyjamas",
+   "teamB": "Natus Vincere",
+   "logoA": "https://files.bo3.gg/uploads/team/785/image/webp-d03dcb2f765afe8ad74a619984e5adcd.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/787/image/webp-ea9885f81f1572c7a6c9fb6cbf747c99.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-30T14:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "pgl",
+     "lang": "en",
+     "official": true,
+     "label": "pgl",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/matches/nip-vs-natus-vincere-30-11-2026"
+  },
+  {
+   "id": "bo3-135069",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Trigon Titans",
+   "teamB": "Fire Flux Esports",
+   "logoA": "https://files.bo3.gg/uploads/team/25387/image/webp-98b2e475e8c775fba4fcbad198ae4514.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7097/image/webp-77b502c726ab03f92037ee9fa65be9f6.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: EMEA Kickoff: Türkiye - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-30T17:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    },
+    {
+     "type": "kick",
+     "channel": "valorant_tur",
+     "lang": "tr",
+     "official": false,
+     "label": "valorant_tur"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/trigon-titans-vs-fire-flux-esports-30-11-2026"
+  },
+  {
+   "id": "bo3-135237",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "VARREL",
+   "teamB": "Dplus",
+   "logoA": "https://files.bo3.gg/uploads/team/8410/image/webp-c6baec277bab639f979a0fa1665647fe.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/6446/image/webp-6ff12237c0bca988795e2224fac45dde.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-01T09:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/varrel-vs-dplus-01-12-2026"
+  },
+  {
+   "id": "bo3-135238",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "KIWOOM DRX",
+   "teamB": "30 Attack",
+   "logoA": "https://files.bo3.gg/uploads/team/6916/image/webp-014d24b70e74b0178f5ea57b2ffcff28.webp",
+   "logoB": "",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-01T11:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/drx-vs-30-attack-01-12-2026"
+  },
+  {
+   "id": "bo3-135232",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "WIP Esports",
+   "teamB": "F9 EICAR",
+   "logoA": "https://files.bo3.gg/uploads/team/21040/image/webp-38ed72067b9733e0d1048dae8568ddd3.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/20561/image/webp-54846af0debc33bcd2fc24d77fb4a8c4.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-29T19:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "lendothlive",
+     "lang": "en",
+     "official": false,
+     "label": "lendothlive"
+    },
+    {
+     "type": "twitch",
+     "channel": "itsino_",
+     "lang": "fr",
+     "official": false,
+     "label": "itsino_"
+    },
+    {
+     "type": "twitch",
+     "channel": "beyaz",
+     "lang": "fr",
+     "official": false,
+     "label": "beyaz"
+    },
+    {
+     "type": "twitch",
+     "channel": "wip_esports",
+     "lang": "fr",
+     "official": false,
+     "label": "wip_esports"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/wip-esports-vs-f9-eicar-29-11-2026"
+  },
+  {
+   "id": "bo3-135068",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Misa Esports",
+   "teamB": "Fire Flux Esports",
+   "logoA": "https://files.bo3.gg/uploads/team/9593/image/webp-f9da75a398b49739295cca8db27a732c.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7097/image/webp-77b502c726ab03f92037ee9fa65be9f6.webp",
+   "scoreA": 1,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: EMEA Kickoff: Türkiye - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-11-29T17:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant_tur",
+     "lang": "tr",
+     "official": true,
+     "label": "valorant_tur"
+    },
+    {
+     "type": "youtube",
+     "id": "UtdacSd5ar0",
+     "lang": "tr",
+     "official": false,
+     "label": "VCT EMEA Kickoff Türkiye Elemeleri | Grup Aşaması 4. Gün"
+    },
+    {
+     "type": "kick",
+     "channel": "valorant_tur",
+     "lang": "tr",
+     "official": false,
+     "label": "valorant_tur"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/misa-esports-vlr-vs-fire-flux-esports-29-11-2026"
+  },
+  {
+   "id": "bo3-134422",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "FUT",
+   "teamB": "Astralis",
+   "logoA": "https://files.bo3.gg/uploads/team/20832/image/webp-3c31da5dd03e58f5041420c56c14ed52.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/794/image/webp-3c221c1ccd05db6a010e09d9f9f0e367.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-29T13:25:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "pgl",
+     "lang": "en",
+     "official": true,
+     "label": "pgl"
+    },
+    {
+     "type": "twitch",
+     "channel": "fl0m",
+     "lang": "en",
+     "official": true,
+     "label": "fl0m"
+    },
+    {
+     "type": "twitch",
+     "channel": "trottah",
+     "lang": "en",
+     "official": true,
+     "label": "trottah"
+    },
+    {
+     "type": "kick",
+     "channel": "pgl",
+     "lang": "en",
+     "official": true,
+     "label": "pgl"
+    }
+   ],
+   "url": "https://bo3.gg/matches/fut-cs2-vs-astralis-29-11-2026"
+  },
+  {
+   "id": "bo3-134421",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "Imperial",
+   "teamB": "PARIVISION",
+   "logoA": "https://files.bo3.gg/uploads/team/1430/image/webp-c1f2d155d75d6d7f397fb61abb1ce1ad.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/8171/image/webp-735594256ca5670882480debe25ffb69.webp",
+   "scoreA": 1,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "tier": "S",
+   "startsAt": "2026-11-29T13:05:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "pgl_cs2",
+     "lang": "en",
+     "official": true,
+     "label": "pgl_cs2"
+    },
+    {
+     "type": "kick",
+     "channel": "pglcs2",
+     "lang": "en",
+     "official": true,
+     "label": "pglcs2"
+    },
+    {
+     "type": "twitch",
+     "channel": "bida",
+     "lang": "pt",
+     "official": true,
+     "label": "bida"
+    },
+    {
+     "type": "twitch",
+     "channel": "cs2_paragon_ru",
+     "lang": "ru",
+     "official": false,
+     "label": "cs2_paragon_ru"
+    }
+   ],
+   "url": "https://bo3.gg/matches/imperial-vs-parivision-29-11-2026"
+  },
+  {
+   "id": "bo3-134350",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Team Yandex",
+   "teamB": "1w Team",
+   "logoA": "https://files.bo3.gg/uploads/team/20951/image/webp-102aceac7404bd2093f9b559afcad7b6.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/15038/image/webp-9df00f89ea17c5d1512eff71fcbce70f.webp",
+   "scoreA": 2,
+   "scoreB": 1,
+   "bo": 3,
+   "status": "finished",
+   "event": "BLAST Slam IX",
+   "tier": "S",
+   "startsAt": "2026-11-29T13:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "blastdota",
+     "lang": "en",
+     "official": true,
+     "label": "blastdota"
+    },
+    {
+     "type": "kick",
+     "channel": "blastdota",
+     "lang": "en",
+     "official": true,
+     "label": "blastdota"
+    },
+    {
+     "type": "kick",
+     "channel": "gorgc",
+     "lang": "en",
+     "official": true,
+     "label": "gorgc"
+    },
+    {
+     "type": "twitch",
+     "channel": "dota2_maincast",
+     "lang": "uk",
+     "official": true,
+     "label": "dota2_maincast"
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/team-yandex-vs-1win-dota2-29-11-2026"
   },
   {
    "id": "bo3-134419",
@@ -583,100 +925,6 @@
    "url": "https://bo3.gg/matches/natus-vincere-vs-liquid-29-11-2026"
   },
   {
-   "id": "bo3-134417",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "teamA": "The MongolZ",
-   "teamB": "FlyQuest",
-   "logoA": "https://files.bo3.gg/uploads/team/736/image/webp-499cad826b4cd83ce22f8bd2b13261d6.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/10398/image/webp-107b435e36c92fdda2ade7d3a01046ae.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 1,
-   "status": "finished",
-   "event": "PGL Major Singapore 2026 Stage 2",
-   "tier": "S",
-   "startsAt": "2026-11-29T10:10:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "keliencs",
-     "lang": "ru",
-     "official": true,
-     "label": "keliencs"
-    },
-    {
-     "type": "twitch",
-     "channel": "cs2_paragon_ru3",
-     "lang": "ru",
-     "official": true,
-     "label": "cs2_paragon_ru3"
-    },
-    {
-     "type": "kick",
-     "channel": "watchfultvb",
-     "lang": "ru",
-     "official": true,
-     "label": "watchfultvb"
-    },
-    {
-     "type": "twitch",
-     "channel": "pgl_cs2",
-     "lang": "en",
-     "official": true,
-     "label": "pgl_cs2"
-    }
-   ],
-   "url": "https://bo3.gg/matches/the-mongolz-vs-flyquest-29-11-2026"
-  },
-  {
-   "id": "bo3-134415",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "teamA": "Ninjas in Pyjamas",
-   "teamB": "MIBR",
-   "logoA": "https://files.bo3.gg/uploads/team/785/image/webp-d03dcb2f765afe8ad74a619984e5adcd.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/755/image/webp-09b2efa76c36256f1084539ae6638f45.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 1,
-   "status": "finished",
-   "event": "PGL Major Singapore 2026 Stage 2",
-   "tier": "S",
-   "startsAt": "2026-11-29T09:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "pgl_cs2",
-     "lang": "en",
-     "official": true,
-     "label": "pgl_cs2"
-    },
-    {
-     "type": "kick",
-     "channel": "pglcs2",
-     "lang": "en",
-     "official": true,
-     "label": "pglcs2"
-    },
-    {
-     "type": "twitch",
-     "channel": "officialhyper",
-     "lang": "pl",
-     "official": true,
-     "label": "officialhyper"
-    },
-    {
-     "type": "twitch",
-     "channel": "watchfultvb",
-     "lang": "ru",
-     "official": false,
-     "label": "watchfultvb"
-    }
-   ],
-   "url": "https://bo3.gg/matches/nip-vs-mibr-29-11-2026"
-  },
-  {
    "id": "bo3-134936",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -809,93 +1057,6 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/mandatory-vs-la-masia-28-11-2026"
-  },
-  {
-   "id": "bo3-135198",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Enterprise Esports",
-   "teamB": "GIANTX",
-   "logoA": "https://files.bo3.gg/uploads/team/6715/image/webp-04ee699bf3a387a1c2544cf1c8a2e9e7.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/9762/image/webp-07f03929742100476a85f8b9f41de272.webp",
-   "scoreA": 2,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T21:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant_emea",
-     "lang": "en",
-     "official": true,
-     "label": "valorant_emea"
-    },
-    {
-     "type": "twitch",
-     "channel": "leviathan",
-     "lang": "es",
-     "official": true,
-     "label": "leviathan"
-    },
-    {
-     "type": "twitch",
-     "channel": "sliggytv",
-     "lang": "en",
-     "official": false,
-     "label": "sliggytv"
-    },
-    {
-     "type": "twitch",
-     "channel": "lendothlive",
-     "lang": "en",
-     "official": false,
-     "label": "lendothlive"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/enterprise-esports-1-vs-giantx-28-11-2026"
-  },
-  {
-   "id": "bo3-135199",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "MIR",
-   "teamB": "Pixel Lumina",
-   "logoA": "https://files.bo3.gg/uploads/team/20426/image/webp-c2ba83724a551e4455e244ec77cd879f.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/19034/image/webp-a5808c608e0065089fc5dac49f321f53.webp",
-   "scoreA": 2,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-11-28T21:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "pxltv_hu",
-     "lang": "en",
-     "official": true,
-     "label": "pxltv_hu"
-    },
-    {
-     "type": "twitch",
-     "channel": "braveaff",
-     "lang": "ru",
-     "official": false,
-     "label": "braveaff"
-    },
-    {
-     "type": "twitch",
-     "channel": "spikeseriesdach",
-     "lang": "de",
-     "official": false,
-     "label": "spikeseriesdach"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/mir-vs-pixel-lumina-28-11-2026"
   },
   {
    "id": "bo3-134349",
@@ -1043,33 +1204,6 @@
     }
    ],
    "url": "https://bo3.gg/dota2/matches/gamerlegion-dota2-vs-1win-dota2-27-11-2026"
-  },
-  {
-   "id": "bo3-134345",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "PARIVISION",
-   "teamB": "Team Liquid",
-   "logoA": "https://files.bo3.gg/uploads/team/18604/image/webp-6ff7974f420e977381734ce06515692b.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/16721/image/webp-dad0330773871073290e08d7d5baa9dc.webp",
-   "scoreA": 1,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "BLAST Slam IX",
-   "tier": "S",
-   "startsAt": "2026-11-27T13:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "blastpremier",
-     "lang": "en",
-     "official": true,
-     "label": "blastpremier",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/parivision-dota2-vs-team-liquid-dota2-27-11-2026"
   }
  ],
  "tournaments": [
@@ -1094,17 +1228,6 @@
    "end": "2026-12-07",
    "status": "current",
    "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-brazil-qualifier-playoffs"
-  },
-  {
-   "name": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "tier": "A",
-   "prize": null,
-   "start": "2026-11-21",
-   "end": "2026-12-07",
-   "status": "current",
-   "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-north-america-qualifier-playoffs"
   },
   {
    "name": "VCT 2027: EMEA Kickoff: Türkiye - Qualifier Playoffs",
@@ -1138,6 +1261,17 @@
    "end": "2026-12-01",
    "status": "current",
    "url": "https://bo3.gg/tournaments/pgl-major-singapore-2026-stage-2"
+  },
+  {
+   "name": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "tier": "A",
+   "prize": null,
+   "start": "2026-11-30",
+   "end": "2026-12-05",
+   "status": "upcoming",
+   "url": "https://bo3.gg/valorant/tournaments/vct-2027-pacific-kickoff-korea-qualifier-playoffs"
   },
   {
    "name": "DreamLeague Season 30",
