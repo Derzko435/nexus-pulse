@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:29:11+03:00",
+  "updatedAt": "2026-11-30T14:54:16+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -470,23 +470,6 @@
       "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
     },
     {
-      "appid": "1850570",
-      "name": "DEATH STRANDING DIRECTOR'S CUT",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg?t=1793287496",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 85,
-      "short_description": "Легендарный творец Хидэо Кодзима представляет окончательную версию DIRECTOR’S CUT знаковой для жанра игры. Действуя от лица Сэма Бриджеса и объединяя последних выживших на территории Америки, вам предстоит возродить надежду человечества. Удастся ли вам шаг за шагом воссоединить разрушенный мир?"
-    },
-    {
       "appid": "2183900",
       "name": "Warhammer 40,000: Space Marine 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/6d3f9b4e26774f18941ee447b9912310403f9d9f/header_alt_assets_15_russian.jpg?t=1795711428",
@@ -537,6 +520,24 @@
       "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
     },
     {
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1790846188",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
+    },
+    {
       "appid": "1332010",
       "name": "Stray",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
@@ -554,27 +555,28 @@
       "short_description": "Потерявшемуся, одинокому, оторванному от семьи бродячему коту предстоит разгадать древнюю тайну, вырваться из давно заброшенного кибергорода и найти дорогу домой."
     },
     {
-      "appid": "4259950",
-      "name": "ANU: Tablets of Thoth",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/78909e8081965b66b0cf1df22b42a16efcb0b67f/header.jpg?t=1795892413",
+      "appid": "4923250",
+      "name": "MagicalTyping",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923250/2c432e36a504c999da3cae2518e9f16ff1cf1680/header.jpg?t=1795992449",
       "genres": [
-        "Экшены",
-        "Приключенческие игры"
+        "Казуальные игры",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
+        "mac": false,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "ANU: Tablets of Thoth is a 3D platformer adventure where you play as Anu, a reincarnated jackal god. Sprint, scale, swim, and sail across Ancient Egypt. Use Soul Syphon to defeat undead enemies, discover hidden secrets, collect artifacts, and stop the dark sorcerer Voodoo Vulture."
+      "short_description": "Tired of ordinary tower defense and typing games? Then this is the game for you."
     },
     {
-      "appid": "5422550",
-      "name": "Memory Games Horses",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5422550/938a5cea49e80de3f72dcccc524e89d2ea17ff06/header.jpg?t=1795899729",
+      "appid": "5346390",
+      "name": "Just Take Me to My Floor!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346390/b2bbe1e3d7b2d7f2b707b8c234c1fd603e84eb51/header.jpg?t=1795961287",
       "genres": [
+        "Приключенческие игры",
         "Казуальные игры",
         "Инди"
       ],
@@ -585,16 +587,15 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "This game is a memory game with multiple levels and beautiful graphics. Enjoy!"
+      "short_description": "This is a short, rule-based elevator horror puzzle game where you aim to reach the 10th floor while following a series of eerie rules that change daily."
     },
     {
-      "appid": "4552390",
-      "name": "Culinary Conquest",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552390/4836844c9be92c0bddb8d431d2cfebd9ecae133a/header.jpg?t=1795967929",
+      "appid": "4075190",
+      "name": "REMM: Space Adjutant",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075190/7e584e172f2ec212af226f605c7c96d8a4f6248c/header.jpg?t=1795992236",
       "genres": [
-        "Экшены",
-        "Казуальные игры",
         "Инди",
+        "Симуляторы",
         "Стратегии"
       ],
       "is_free": false,
@@ -604,23 +605,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Pick one of 30 countryballs and brawl your way around the world with food. Build your fighter from powerful foods, cook signature dishes, beat bosses for hats and aprons, and unleash your country's own ult. Then take it online in Elo-ranked PvP, or let the AI run the World Tour for you."
-    },
-    {
-      "appid": "4819280",
-      "name": "Prowlers Shift",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4819280/9f504a536db481f65ba41a65ff53075b22035891/header.jpg?t=1795927617",
-      "genres": [
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Музею архива Prowlers Shift нужен сторож. Позарез. Следи за всеми залами сразу, лови нарушителей абсурдного запрета дня, ройся в сданных сумках и продавай билеты из-под полы, не роняя своей Репутации. Табак, лук-порей, трубки: никто не объясняет почему."
+      "short_description": "Command a mercenary company in a living sector. Trade, fight and scheme in real-time fleet battles while empires go to war around you. Play solo or with friends over Steam, and mod everything through the Workshop."
     },
     {
       "appid": "5521340",
@@ -639,6 +624,24 @@
       },
       "metacritic": null,
       "short_description": "Чертите священные печати и защищайте кристалл от орд вампиров в этой пиксельной tower defense с элементами roguelite. Подбрасывайте врагов в небо, взрывайте их бочками священного огня и сталкивайте друг с другом в цепные реакции. Выбирайте лучшие улучшения или сражайтесь своим оружием."
+    },
+    {
+      "appid": "5277350",
+      "name": "Corporate Simulator",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277350/5220c3ad06b1c1e93a0e973313e72b2d89be899c/header.jpg?t=1795975844",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Climb from intern to CEO in this idle/incremental game where your company runs on a living spreadsheet. Hire, crush morale, rig the audits, and rack up ISO certifications... all the way to burnout or a golden retirement. 18 playable visual themes, dozens of hours of progression."
     },
     {
       "appid": "5597140",
