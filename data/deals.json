@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-11-30T14:54:21+03:00",
+  "updatedAt": "2026-12-01T05:38:42+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-1222140",
-      "title": "Detroit: Become Human",
-      "store": "Steam",
-      "old": 2999,
-      "neu": 299,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/1222140/",
-      "steamAppId": "1222140"
-    },
     {
       "id": "steam-668580",
       "title": "Atomic Heart",
@@ -43,6 +33,16 @@
       "steamAppId": "2183900"
     },
     {
+      "id": "steam-794800",
+      "title": "Clue/Cluedo: Classic Edition",
+      "store": "Steam",
+      "old": 620,
+      "neu": 155,
+      "pct": 75,
+      "url": "https://store.steampowered.com/app/794800/",
+      "steamAppId": "794800"
+    },
+    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,84 +63,84 @@
       "steamAppId": "1808500"
     },
     {
-      "id": "steam-1144200",
-      "title": "Ready or Not",
+      "id": "steam-570940",
+      "title": "DARK SOULS: REMASTERED",
       "store": "Steam",
-      "old": 2240,
-      "neu": 1120,
+      "old": 2399,
+      "neu": 1199,
       "pct": 50,
-      "url": "https://store.steampowered.com/app/1144200/",
-      "steamAppId": "1144200"
+      "url": "https://store.steampowered.com/app/570940/",
+      "steamAppId": "570940"
     },
     {
-      "id": "steam-5278970",
-      "title": "Sketchy Warfare",
+      "id": "steam-1332010",
+      "title": "Stray",
       "store": "Steam",
-      "old": 240,
-      "neu": 144,
+      "old": 1269,
+      "neu": 634,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/1332010/",
+      "steamAppId": "1332010"
+    },
+    {
+      "id": "steam-4246560",
+      "title": "PhotoLoop",
+      "store": "Steam",
+      "old": 245,
+      "neu": 147,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5278970/",
-      "steamAppId": "5278970"
+      "url": "https://store.steampowered.com/app/4246560/",
+      "steamAppId": "4246560"
     },
     {
-      "id": "steam-5137580",
-      "title": "Esper Overload",
+      "id": "steam-3856480",
+      "title": "Soulcery: Колода теней",
       "store": "Steam",
-      "old": 130,
-      "neu": 78,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5137580/",
-      "steamAppId": "5137580"
+      "old": 395,
+      "neu": 256,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/3856480/",
+      "steamAppId": "3856480"
     },
     {
-      "id": "steam-1086940",
-      "title": "Baldur's Gate 3",
+      "id": "steam-3999520",
+      "title": "Dream Broadcast Simulator",
       "store": "Steam",
-      "old": 1999,
-      "neu": 1399,
+      "old": 660,
+      "neu": 462,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/1086940/",
-      "steamAppId": "1086940"
+      "url": "https://store.steampowered.com/app/3999520/",
+      "steamAppId": "3999520"
     },
     {
-      "id": "steam-5235560",
-      "title": "Zombie Day Protocol",
+      "id": "steam-2464880",
+      "title": "Terracards",
       "store": "Steam",
-      "old": 340,
-      "neu": 238,
+      "old": 350,
+      "neu": 245,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/5235560/",
-      "steamAppId": "5235560"
+      "url": "https://store.steampowered.com/app/2464880/",
+      "steamAppId": "2464880"
     },
     {
-      "id": "steam-5596280",
-      "title": "Mall Chaos",
+      "id": "steam-1551980",
+      "title": "Clive Barker's Hellraiser: Revival",
       "store": "Steam",
-      "old": 195,
-      "neu": 136,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5596280/",
-      "steamAppId": "5596280"
+      "old": 2399,
+      "neu": 1799,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/1551980/",
+      "steamAppId": "1551980"
     },
     {
-      "id": "steam-3751260",
-      "title": "The Blood of Dawnwalker",
+      "id": "steam-4019220",
+      "title": "Dressmaker",
       "store": "Steam",
-      "old": 4999,
-      "neu": 3999,
+      "old": 666,
+      "neu": 532,
       "pct": 20,
-      "url": "https://store.steampowered.com/app/3751260/",
-      "steamAppId": "3751260"
-    },
-    {
-      "id": "steam-5527800",
-      "title": "No Asteroids",
-      "store": "Steam",
-      "old": 360,
-      "neu": 288,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/5527800/",
-      "steamAppId": "5527800"
+      "url": "https://store.steampowered.com/app/4019220/",
+      "steamAppId": "4019220"
     }
   ]
 }

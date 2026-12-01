@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:54:16+03:00",
+  "updatedAt": "2026-12-01T05:38:37+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -470,6 +470,23 @@
       "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
     },
     {
+      "appid": "1850570",
+      "name": "DEATH STRANDING DIRECTOR'S CUT",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg?t=1793287496",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 85,
+      "short_description": "Легендарный творец Хидэо Кодзима представляет окончательную версию DIRECTOR’S CUT знаковой для жанра игры. Действуя от лица Сэма Бриджеса и объединяя последних выживших на территории Америки, вам предстоит возродить надежду человечества. Удастся ли вам шаг за шагом воссоединить разрушенный мир?"
+    },
+    {
       "appid": "2183900",
       "name": "Warhammer 40,000: Space Marine 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/6d3f9b4e26774f18941ee447b9912310403f9d9f/header_alt_assets_15_russian.jpg?t=1795711428",
@@ -538,12 +555,99 @@
       "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
     },
     {
-      "appid": "1332010",
-      "name": "Stray",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
+      "appid": "5278970",
+      "name": "Sketchy Warfare",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278970/d255e1cf8b8113371bbf419095b1f45d7bd8bb71/header.jpg?t=1796028493",
       "genres": [
-        "Приключенческие игры",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A turn-based tactical war game where stick-figure armies from across history collide. Command 11 unique teams, master dozens of units and weapons, and fight through a campaign for every era—from cavemen and pirates to modern soldiers, fantasy warriors, and the armies of the future."
+    },
+    {
+      "appid": "5137580",
+      "name": "Esper Overload",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137580/da5c48226b84962b26a5d91561694c9865554cf1/header.jpg?t=1796004990",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A roguelike with customizable skills and auto-battle!! Lead a squad of psychics and use the skills you’ve customized yourself to wipe out the monsters once and for all!"
+    },
+    {
+      "appid": "5235560",
+      "name": "Zombie Day Protocol",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5235560/327c64b12f28b4533308a136cb3462ab0b524310/header.jpg?t=1796007373",
+      "genres": [
+        "Экшены",
         "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Активируйте маяки, созовите орду и пробейтесь с боем! Вас ждут 25 дней пути на поезде в зомби-шутере от первого лица. Между боями возвращайтесь в поезд за снаряжением и улучшениями. Выполните контракт таинственной компании и доберитесь до лагеря выживших живым."
+    },
+    {
+      "appid": "5596280",
+      "name": "Mall Chaos",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596280/44cd8ab017b323ed6401c32fbddf25a029df0140/header.jpg?t=1796041988",
+      "genres": [
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "The mall is closed, and your shift has just begun. Explore a multi-floor shopping mall in first person, pick up scattered products, and return them to the right shelves, tables, and racks."
+    },
+    {
+      "appid": "3751260",
+      "name": "The Blood of Dawnwalker",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/0f02fbee77e36562f7ecbd0dac1382bb013ccd89/header_alt_assets_1.jpg?t=1795190297",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "The Blood of Dawnwalker — это ролевой экшен с открытым миром в мрачном фэнтезийном сеттинге Европы XIV века. Вы играете за Коэна: днем он человек, а ночью становится вампиром. Спасите свою семью — развитие сюжета зависит от ваших решений и того, какие тайны вы откроете."
+    },
+    {
+      "appid": "5527800",
+      "name": "No Asteroids",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1796064209",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -551,116 +655,8 @@
         "mac": true,
         "linux": false
       },
-      "metacritic": 82,
-      "short_description": "Потерявшемуся, одинокому, оторванному от семьи бродячему коту предстоит разгадать древнюю тайну, вырваться из давно заброшенного кибергорода и найти дорогу домой."
-    },
-    {
-      "appid": "4923250",
-      "name": "MagicalTyping",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923250/2c432e36a504c999da3cae2518e9f16ff1cf1680/header.jpg?t=1795992449",
-      "genres": [
-        "Казуальные игры",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
       "metacritic": null,
-      "short_description": "Tired of ordinary tower defense and typing games? Then this is the game for you."
-    },
-    {
-      "appid": "5346390",
-      "name": "Just Take Me to My Floor!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346390/b2bbe1e3d7b2d7f2b707b8c234c1fd603e84eb51/header.jpg?t=1795961287",
-      "genres": [
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "This is a short, rule-based elevator horror puzzle game where you aim to reach the 10th floor while following a series of eerie rules that change daily."
-    },
-    {
-      "appid": "4075190",
-      "name": "REMM: Space Adjutant",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075190/7e584e172f2ec212af226f605c7c96d8a4f6248c/header.jpg?t=1795992236",
-      "genres": [
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Command a mercenary company in a living sector. Trade, fight and scheme in real-time fleet battles while empires go to war around you. Play solo or with friends over Steam, and mod everything through the Workshop."
-    },
-    {
-      "appid": "5521340",
-      "name": "Vampire Must Die: Chain Divine",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521340/46cfce1093db84dbb55be925ee8e31aa5b480c5a/header.jpg?t=1795929505",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Чертите священные печати и защищайте кристалл от орд вампиров в этой пиксельной tower defense с элементами roguelite. Подбрасывайте врагов в небо, взрывайте их бочками священного огня и сталкивайте друг с другом в цепные реакции. Выбирайте лучшие улучшения или сражайтесь своим оружием."
-    },
-    {
-      "appid": "5277350",
-      "name": "Corporate Simulator",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277350/5220c3ad06b1c1e93a0e973313e72b2d89be899c/header.jpg?t=1795975844",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Climb from intern to CEO in this idle/incremental game where your company runs on a living spreadsheet. Hire, crush morale, rig the audits, and rack up ISO certifications... all the way to burnout or a golden retirement. 18 playable visual themes, dozens of hours of progression."
-    },
-    {
-      "appid": "5597140",
-      "name": "Horror Simulator",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597140/db0f2dc4f45f4d18fc79e0ece4d9d1e4afcbc258/header.jpg?t=1795943698",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Ночная смена в участке становится адом: из подвала вырвался жуткий «Объект №4». Оружия нет, двери заперты, связь мертва. Исследуйте лабиринт коридоров, вскрывайте сейфы, прячьтесь в темноте и раскройте страшную тайну участка. Ваша смена длится до 08:00. Сможете ли вы дожить до рассвета?"
+      "short_description": "Через 90 дней астероид врежется в Землю. На тендер правительства пришёл один шахтёр со своей киркой. Денег не просит: астероид сам за себя заплатит. Разбирайте 5 000 000 м³ от первого лица, одни или в онлайн-кооперативе до 8 игроков. Продавайте руду и ставьте на корабль пушки: бьют, пока вы копаете."
     }
   ]
 }
