@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:38:42+03:00",
+  "updatedAt": "2026-12-02T01:52:24+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -11,6 +11,16 @@
       "pct": 80,
       "url": "https://store.steampowered.com/app/668580/",
       "steamAppId": "668580"
+    },
+    {
+      "id": "steam-604540",
+      "title": "Empire of Sin",
+      "store": "Steam",
+      "old": 2199,
+      "neu": 439,
+      "pct": 80,
+      "url": "https://store.steampowered.com/app/604540/",
+      "steamAppId": "604540"
     },
     {
       "id": "steam-1850570",
@@ -33,16 +43,6 @@
       "steamAppId": "2183900"
     },
     {
-      "id": "steam-794800",
-      "title": "Clue/Cluedo: Classic Edition",
-      "store": "Steam",
-      "old": 620,
-      "neu": 155,
-      "pct": 75,
-      "url": "https://store.steampowered.com/app/794800/",
-      "steamAppId": "794800"
-    },
-    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -51,6 +51,16 @@
       "pct": 58,
       "url": "https://store.steampowered.com/app/72176/",
       "steamAppId": "72176"
+    },
+    {
+      "id": "steam-2904000",
+      "title": "The Spell Brigade",
+      "store": "Steam",
+      "old": 490,
+      "neu": 220,
+      "pct": 55,
+      "url": "https://store.steampowered.com/app/2904000/",
+      "steamAppId": "2904000"
     },
     {
       "id": "steam-1808500",
@@ -63,84 +73,74 @@
       "steamAppId": "1808500"
     },
     {
-      "id": "steam-570940",
-      "title": "DARK SOULS: REMASTERED",
+      "id": "steam-4000",
+      "title": "Garry's Mod",
       "store": "Steam",
-      "old": 2399,
-      "neu": 1199,
+      "old": 750,
+      "neu": 375,
       "pct": 50,
-      "url": "https://store.steampowered.com/app/570940/",
-      "steamAppId": "570940"
+      "url": "https://store.steampowered.com/app/4000/",
+      "steamAppId": "4000"
     },
     {
-      "id": "steam-1332010",
-      "title": "Stray",
+      "id": "steam-5396650",
+      "title": "Climbing Gym Manager",
       "store": "Steam",
-      "old": 1269,
-      "neu": 634,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/1332010/",
-      "steamAppId": "1332010"
+      "old": 1400,
+      "neu": 840,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5396650/",
+      "steamAppId": "5396650"
     },
     {
-      "id": "steam-4246560",
-      "title": "PhotoLoop",
+      "id": "steam-4925600",
+      "title": "Kitten Wool Cup",
+      "store": "Steam",
+      "old": 335,
+      "neu": 217,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/4925600/",
+      "steamAppId": "4925600"
+    },
+    {
+      "id": "steam-5433930",
+      "title": "Christmas VHS Store Tidy Up",
       "store": "Steam",
       "old": 245,
-      "neu": 147,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/4246560/",
-      "steamAppId": "4246560"
-    },
-    {
-      "id": "steam-3856480",
-      "title": "Soulcery: Колода теней",
-      "store": "Steam",
-      "old": 395,
-      "neu": 256,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/3856480/",
-      "steamAppId": "3856480"
-    },
-    {
-      "id": "steam-3999520",
-      "title": "Dream Broadcast Simulator",
-      "store": "Steam",
-      "old": 660,
-      "neu": 462,
+      "neu": 171,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/3999520/",
-      "steamAppId": "3999520"
+      "url": "https://store.steampowered.com/app/5433930/",
+      "steamAppId": "5433930"
     },
     {
-      "id": "steam-2464880",
-      "title": "Terracards",
+      "id": "steam-5582130",
+      "title": "Christmas TCG Tidy Up Together",
       "store": "Steam",
-      "old": 350,
-      "neu": 245,
+      "old": 245,
+      "neu": 171,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/2464880/",
-      "steamAppId": "2464880"
+      "url": "https://store.steampowered.com/app/5582130/",
+      "steamAppId": "5582130"
     },
     {
-      "id": "steam-1551980",
-      "title": "Clive Barker's Hellraiser: Revival",
+      "id": "steam-4943150",
+      "title": "Kaperfahrt",
       "store": "Steam",
-      "old": 2399,
-      "neu": 1799,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/1551980/",
-      "steamAppId": "1551980"
-    },
-    {
-      "id": "steam-4019220",
-      "title": "Dressmaker",
-      "store": "Steam",
-      "old": 666,
-      "neu": 532,
+      "old": 855,
+      "neu": 684,
       "pct": 20,
-      "url": "https://store.steampowered.com/app/4019220/",
-      "steamAppId": "4019220"
+      "url": "https://store.steampowered.com/app/4943150/",
+      "steamAppId": "4943150"
+    },
+    {
+      "id": "steam-5466410",
+      "title": "Fuji Flip",
+      "store": "Steam",
+      "old": 690,
+      "neu": 552,
+      "pct": 20,
+      "url": "https://store.steampowered.com/app/5466410/",
+      "steamAppId": "5466410"
     }
   ]
 }
