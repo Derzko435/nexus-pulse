@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-02T01:52:24+03:00",
+  "updatedAt": "2026-12-03T00:44:40+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1355090",
+      "title": "RAILGRADE",
+      "store": "Steam",
+      "old": 1100,
+      "neu": 110,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1355090/",
+      "steamAppId": "1355090"
+    },
     {
       "id": "steam-668580",
       "title": "Atomic Heart",
@@ -11,16 +21,6 @@
       "pct": 80,
       "url": "https://store.steampowered.com/app/668580/",
       "steamAppId": "668580"
-    },
-    {
-      "id": "steam-604540",
-      "title": "Empire of Sin",
-      "store": "Steam",
-      "old": 2199,
-      "neu": 439,
-      "pct": 80,
-      "url": "https://store.steampowered.com/app/604540/",
-      "steamAppId": "604540"
     },
     {
       "id": "steam-1850570",
@@ -53,16 +53,6 @@
       "steamAppId": "72176"
     },
     {
-      "id": "steam-2904000",
-      "title": "The Spell Brigade",
-      "store": "Steam",
-      "old": 490,
-      "neu": 220,
-      "pct": 55,
-      "url": "https://store.steampowered.com/app/2904000/",
-      "steamAppId": "2904000"
-    },
-    {
       "id": "steam-1808500",
       "title": "ARC Raiders",
       "store": "Steam",
@@ -73,74 +63,84 @@
       "steamAppId": "1808500"
     },
     {
-      "id": "steam-4000",
-      "title": "Garry's Mod",
+      "id": "steam-602960",
+      "title": "Barotrauma",
       "store": "Steam",
-      "old": 750,
-      "neu": 375,
+      "old": 1499,
+      "neu": 750,
       "pct": 50,
-      "url": "https://store.steampowered.com/app/4000/",
-      "steamAppId": "4000"
+      "url": "https://store.steampowered.com/app/602960/",
+      "steamAppId": "602960"
     },
     {
-      "id": "steam-5396650",
-      "title": "Climbing Gym Manager",
+      "id": "steam-1332010",
+      "title": "Stray",
       "store": "Steam",
-      "old": 1400,
-      "neu": 840,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5396650/",
-      "steamAppId": "5396650"
+      "old": 1269,
+      "neu": 634,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/1332010/",
+      "steamAppId": "1332010"
     },
     {
-      "id": "steam-4925600",
-      "title": "Kitten Wool Cup",
+      "id": "steam-100998",
+      "title": "Barotrauma - Complete the Set",
       "store": "Steam",
-      "old": 335,
-      "neu": 217,
+      "old": 2747,
+      "neu": 1542,
+      "pct": 38,
+      "url": "https://store.steampowered.com/app/100998/",
+      "steamAppId": "100998"
+    },
+    {
+      "id": "steam-5173890",
+      "title": "Dungeon Ball",
+      "store": "Steam",
+      "old": 360,
+      "neu": 223,
+      "pct": 38,
+      "url": "https://store.steampowered.com/app/5173890/",
+      "steamAppId": "5173890"
+    },
+    {
+      "id": "steam-5449540",
+      "title": "The Veil Express",
+      "store": "Steam",
+      "old": 320,
+      "neu": 208,
       "pct": 35,
-      "url": "https://store.steampowered.com/app/4925600/",
-      "steamAppId": "4925600"
+      "url": "https://store.steampowered.com/app/5449540/",
+      "steamAppId": "5449540"
     },
     {
-      "id": "steam-5433930",
-      "title": "Christmas VHS Store Tidy Up",
+      "id": "steam-3098340",
+      "title": "Shadow of the Matrix",
       "store": "Steam",
-      "old": 245,
-      "neu": 171,
+      "old": 460,
+      "neu": 308,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/3098340/",
+      "steamAppId": "3098340"
+    },
+    {
+      "id": "steam-739630",
+      "title": "Phasmophobia",
+      "store": "Steam",
+      "old": 849,
+      "neu": 594,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/5433930/",
-      "steamAppId": "5433930"
+      "url": "https://store.steampowered.com/app/739630/",
+      "steamAppId": "739630"
     },
     {
-      "id": "steam-5582130",
-      "title": "Christmas TCG Tidy Up Together",
+      "id": "steam-5589750",
+      "title": "Tabletop Classics",
       "store": "Steam",
-      "old": 245,
-      "neu": 171,
+      "old": 320,
+      "neu": 224,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/5582130/",
-      "steamAppId": "5582130"
-    },
-    {
-      "id": "steam-4943150",
-      "title": "Kaperfahrt",
-      "store": "Steam",
-      "old": 855,
-      "neu": 684,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/4943150/",
-      "steamAppId": "4943150"
-    },
-    {
-      "id": "steam-5466410",
-      "title": "Fuji Flip",
-      "store": "Steam",
-      "old": 690,
-      "neu": 552,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/5466410/",
-      "steamAppId": "5466410"
+      "url": "https://store.steampowered.com/app/5589750/",
+      "steamAppId": "5589750"
     }
   ]
 }

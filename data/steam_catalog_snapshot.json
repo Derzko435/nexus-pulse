@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:52:19+03:00",
+  "updatedAt": "2026-12-03T00:44:35+03:00",
   "source": "steam-store-appdetails",
   "count": 39,
   "apps": [
@@ -420,7 +420,7 @@
     {
       "appid": "227300",
       "name": "Euro Truck Simulator 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1794502925",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796222631",
       "genres": [
         "Инди",
         "Симуляторы"
@@ -470,6 +470,23 @@
       "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
     },
     {
+      "appid": "604540",
+      "name": "Empire of Sin",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/604540/header.jpg?t=1750273519",
+      "genres": [
+        "Ролевые игры",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Empire of Sin — новая стратегическая игра от Romero Games и Paradox Interactive, которая перенесет вас в сердце преступного мира Чикаго 1920-х годов, когда там царил сухой закон."
+    },
+    {
       "appid": "1850570",
       "name": "DEATH STRANDING DIRECTOR'S CUT",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg?t=1793287496",
@@ -505,23 +522,6 @@
       "short_description": "Обретите сверхчеловеческую мощь космодесантника. Пустите в ход смертоносные навыки и разрушительное оружие, чтобы истребить безжалостных тиранидов. Защитите Империум в ярких одиночных боях или многопользовательских режимах с видом от третьего лица."
     },
     {
-      "appid": "794800",
-      "name": "Clue/Cluedo: Classic Edition",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794800/b53a7b2070558728da452e83322028e617085c72/header.jpg?t=1748350571",
-      "genres": [
-        "Казуальные игры",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "The official digital version of Hasbro’s classic mystery board game, Cluedo (Clue). Roll the dice and launch into a murder investigation. Whodunit? With what weapon? Where? You’ll need all your brain power to find the answers you need, as you race your friends and family to the truth!"
-    },
-    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -536,6 +536,24 @@
       "short_description": "",
       "catalogId": null,
       "curated": true
+    },
+    {
+      "appid": "2904000",
+      "name": "The Spell Brigade",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/c0d486d416483141406331bd9831794693860115/header_alt_assets_5.jpg?t=1795623173",
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Игра в жанре survivors с ОНЛАЙН-КООПЕРАТИВОМ (1-4 игрока). Сразите полчища с друзьями-волшебниками. Командные задачи, улучшения и мощные магические синергии. Дружественный огонь в аду пуль: никто не в безопасности! Быстрый рогалик-экшен."
     },
     {
       "appid": "1808500",
@@ -554,44 +572,28 @@
       "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
     },
     {
-      "appid": "570940",
-      "name": "DARK SOULS™: REMASTERED",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
+      "appid": "4000",
+      "name": "Garry's Mod",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1776868682",
       "genres": [
-        "Экшены"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 84,
-      "short_description": "…Затем появился огонь. Заново переживите события легендарной игры, с которой всё началось. В новом воплощении вас ждёт возвращение в Лордран, представленный в HD-графике с поддержкой 60 кадров/с."
-    },
-    {
-      "appid": "1332010",
-      "name": "Stray",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
-      "genres": [
-        "Приключенческие игры",
-        "Инди"
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
         "mac": true,
-        "linux": false
+        "linux": true
       },
-      "metacritic": 82,
-      "short_description": "Потерявшемуся, одинокому, оторванному от семьи бродячему коту предстоит разгадать древнюю тайну, вырваться из давно заброшенного кибергорода и найти дорогу домой."
+      "metacritic": null,
+      "short_description": "Garry's Mod is a physics sandbox. There aren't any predefined aims or goals. We give you the tools and leave you to play."
     },
     {
-      "appid": "4246560",
-      "name": "PhotoLoop",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246560/89a06db958afd97c325f843651b593f3d96cca1e/header.jpg?t=1796092804",
+      "appid": "5396650",
+      "name": "Climbing Gym Manager",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5396650/52da758637bd820aa290c0e7dc898971963a3008/header.jpg?t=1796148895",
       "genres": [
-        "Казуальные игры",
         "Инди",
         "Симуляторы"
       ],
@@ -602,15 +604,34 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Boot up the world's oldest PC to take photo editing commissions from a colourful cast of virtual strangers. In PhotoLoop, the only thing stopping you is your imagination... and probably your entire editing interface."
+      "short_description": "Построй скалодром своей мечты, накручивай трассы и управляй им. Придай форму каждой стене, перекручивай зоны одну за другой и смотри, как растёт уютное сообщество: каждый скалолаз стоит в очереди, бьётся над проектом, срывается, болеет за друзей и пробует снова."
     },
     {
-      "appid": "3856480",
-      "name": "Soulcery: Колода теней",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3856480/9abf0208aacc93734c0f69ba23fa769bdd86b178/header.jpg?t=1796090115",
+      "appid": "4925600",
+      "name": "Kitten Wool Cup",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4925600/d94088aa73e35a13e336dce26bcf464a5adda466/header.jpg?t=1796148755",
       "genres": [
-        "Экшены",
-        "Инди"
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Уютная кошачья жизнь с ноткой безумия. Обустрой тёплую комнатку у камина, наряди котёнка в шапки и бороду Санты и зови друзей в гости. А потом свернись клубочком и смотри сны о футболе: безумные кошачьи матчи с гигантским клубком шерсти, сбежавшими роботами-пылесосами и лазерными указками."
+    },
+    {
+      "appid": "5433930",
+      "name": "Christmas VHS Store Tidy Up ",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433930/af7693833ed48c878ddeb9ee941f175d3763d881/header.jpg?t=1796154068",
+      "genres": [
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -619,75 +640,62 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "A spell-slinging hack-and-slash action roguelite. Devour enemies and seal their abilities into cards. Draw cards to switch spells and chain them together to destroy everything in your path!"
+      "short_description": "Tidy a neon-lit ’90s VHS rental shop on a snowy Christmas night. Wipe down dirty sleeves, match each tape to its labelled slot, and unwind to Christmas lo-fi on your own or with a Steam friend."
     },
     {
-      "appid": "3999520",
-      "name": "Dream Broadcast Simulator",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3999520/dea13231f812895d7698303ceea754c6e75e0cb3/header.jpg?t=1796075899",
+      "appid": "5582130",
+      "name": "Christmas TCG Tidy Up Together",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582130/03d788057afa859316d612474460fc5b6401bf48/header.jpg?t=1796150881",
       "genres": [
         "Казуальные игры",
+        "Ролевые игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Tidy up nearly 5,000 festive trading cards scattered across the floor of a Christmas TCG store, solo or with up to two friends online. Clean your finds and complete 15 festive sets in regular and holo finishes. Earn coins for boosters packs, hunt for exclusive rare cards."
+    },
+    {
+      "appid": "4943150",
+      "name": "Kaperfahrt",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943150/3212910d1269e4370f5d02d62d8d455f28b4c328/header.jpg?t=1796148079",
+      "genres": [
+        "Приключенческие игры",
         "Инди",
+        "Ролевые игры",
         "Симуляторы",
         "Стратегии"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
-        "linux": true
+        "mac": false,
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "Run the little TV station that broadcasts a sleeping city's dreams. Choose three dream tapes a night, fit each to its timeslot, lock the signal, and keep the whole city dreaming. A cozy strategy game built for one-more-night runs."
+      "short_description": "Sail an open Caribbean where every choice matters. Plunder ships in fierce naval battles, trade between rival houses, and build yourself from a humble sloop into a feared legend. Kaperfahrt is your pirate sandbox on a grand scale."
     },
     {
-      "appid": "2464880",
-      "name": "Terracards",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464880/78394c81713f0267cb2a17cad78745df68adf57c/header.jpg?t=1796086629",
+      "appid": "5466410",
+      "name": "Fuji Flip",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466410/daf15e0052f474305e6ab67b639617c077e3ebcc/header.jpg?t=1796148642",
       "genres": [
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Terracards — фермерский рогалик-декбилдер. Каждая карта — растение, животное или постройка: размещайте их на островах, стройте производственные цепочки и превращайте пшеницу в йогурт и золото. Платите налоги каждые 10 дней и дойдите до одной из пяти концовок."
-    },
-    {
-      "appid": "1551980",
-      "name": "Clive Barker's Hellraiser: Revival",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/d1e7111b93b6a8b3eb029908887648348c2c55e6/header.jpg?t=1796037896",
-      "genres": [
-        "Экшены"
+        "Казуальные игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
         "mac": false,
-        "linux": false
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Откройте для себя очередную главу легендарной хоррор-саги в совершенно новом формате. Clive Barker’s Hellraiser: Revival выводит хоррор-выживание от первого лица на новый уровень."
-    },
-    {
-      "appid": "4019220",
-      "name": "Dressmaker",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1794041965",
-      "genres": [
-        "Казуальные игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Создавайте собственную одежду в милой игре, вдохновлённой работой настоящих портных. Подбирайте ткани, вырезайте детали по выкройкам и шейте из них восхитительные наряды."
+      "short_description": "Переверните две карты. Услышьте слово. Найдите пару. Fuji Flip — карточная игра на память для изучающих языки: на каждой карте картинка и слово, которое звучит вслух. Узнавайте настоящие японские, испанские и французские слова, играя. Меню на английском, испанском, французском и японском."
     }
   ]
 }
