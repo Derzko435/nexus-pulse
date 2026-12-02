@@ -1,22 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-02T01:52:43+03:00",
+ "updatedAt": "2026-12-03T00:45:10+03:00",
  "posted": {
   "news": [
-   "c348c9c00fce",
-   "06ade33a81a5",
-   "de99155721ff",
-   "84a3078a6e6d",
-   "95d4d1628fb4",
-   "0eb0c8e2df6c",
-   "22102511b181",
-   "8c8b0026af7e",
-   "d89f3534b2b0",
-   "1533fb20c5b5",
-   "d296c08baaf7",
-   "ce2bed0e0bee",
-   "2e80d851add8",
-   "9aa69f9ed871",
    "ed903b5390fa",
    "f3647752b50c",
    "e2d383e6c55b",
@@ -502,7 +488,21 @@
    "d20b6b6c6a05",
    "e32b50692148",
    "b4db451833ed",
-   "2ac672aea720"
+   "2ac672aea720",
+   "aaeac2157913",
+   "4abf5adca110",
+   "3a8aeb048e5f",
+   "67c67e16f07a",
+   "a812d0babf66",
+   "5ef34fead3f5",
+   "8b704d9c82a6",
+   "3ad0a8fb2699",
+   "be6e9e2d49b4",
+   "c4e530f26b74",
+   "00e84856f32b",
+   "d666384b9c66",
+   "d2e984534043",
+   "4722dfe819e5"
   ],
   "deals": [
    "steam-246420:90",
@@ -643,7 +643,9 @@
    "steam-1603731:60",
    "steam-794800:75",
    "steam-2904000:55",
-   "steam-604540:80"
+   "steam-604540:80",
+   "steam-602960:50",
+   "steam-1355090:90"
   ],
   "freebies": [
    "epic-7ae00c3e89174012b175cc73b4737723:soon",
@@ -676,7 +678,6 @@
    "epic-0623017cf9f341efbe07557f46beb4e8:now"
   ],
   "esports": [
-   "live:bo3-129973",
    "result:bo3-129973",
    "digest:2026-10-13",
    "result:bo3-129913",
@@ -1175,7 +1176,8 @@
    "result:bo3-134429",
    "result:bo3-134431",
    "result:bo3-134430",
-   "digest:2026-12-02"
+   "digest:2026-12-02",
+   "digest:2026-12-03"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1243,14 +1245,6 @@
    "valorant:2026-12-01"
   ],
   "videos": [
-   "znzoyMrbSA8",
-   "M1DfD7B5oUM",
-   "5uHVPPazkrA",
-   "SLjK1YjvspU",
-   "XSUSUKo0RKI",
-   "l9d8Hm4CUDQ",
-   "jMv3BhHeE_M",
-   "9zr4QK15BNs",
    "ltAxrsVFJdc",
    "VxbC3DYFX3I",
    "-6HSoCPCNMA",
@@ -1742,7 +1736,15 @@
    "WOCA2A8C854",
    "HYKuWVzcNL8",
    "F5ihhYdVuzc",
-   "IO9j7WwJE9w"
+   "IO9j7WwJE9w",
+   "aehtIQhE2Cg",
+   "wsOLGm305Dk",
+   "Vz0HzIrMyfA",
+   "idUfPC-f474",
+   "nn0w_PSoEe4",
+   "S4_0eVqti4E",
+   "Z4q13VVFFEU",
+   "Iz5FGPTA7qk"
   ],
   "releases": [
    "week:2026-W39",
@@ -1856,15 +1858,20 @@
    "day:2026-12-01:3161310",
    "day:2026-12-02:1209970",
    "day:2026-12-02:x-luma-island",
-   "day:2026-12-02:x-ascent-ultimate"
+   "day:2026-12-02:x-ascent-ultimate",
+   "day:2026-12-03:x-million-depth",
+   "day:2026-12-03:4084710",
+   "day:2026-12-03:4200960",
+   "day:2026-12-03:x-xenoblade-chronicles-3-nintendo-switch-2",
+   "day:2026-12-03:x-zero-hour",
+   "day:2026-12-03:2870790",
+   "day:2026-12-03:4004820"
   ],
   "gotd": [
    "gotd:2026-09-24"
   ]
  },
  "matchPings": [
-  "2026-11-30T16:56+03:00",
-  "2026-11-30T16:56+03:00",
   "2026-12-01T09:11+03:00"
  ],
  "weekly": {
@@ -1888,6 +1895,7 @@
  },
  "dealPosts": [
   "2026-12-01T05:39+03:00",
-  "2026-12-02T01:52+03:00"
+  "2026-12-02T01:52+03:00",
+  "2026-12-03T00:45+03:00"
  ]
 }
