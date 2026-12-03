@@ -1,47 +1,7 @@
 {
- "updatedAt": "2026-12-03T05:28:33+03:00",
+ "updatedAt": "2026-12-03T06:12:41+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-134922",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "ENVY",
-   "teamB": "counterfeit",
-   "logoA": "https://files.bo3.gg/uploads/team/7348/image/webp-2cfc6405da3ba515f20239b74c699e71.webp",
-   "logoB": "",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-03T04:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant_americas",
-     "lang": "en",
-     "official": true,
-     "label": "valorant_americas"
-    },
-    {
-     "type": "kick",
-     "channel": "valorant_americas",
-     "lang": "en",
-     "official": false,
-     "label": "valorant_americas"
-    },
-    {
-     "type": "twitch",
-     "channel": "gokedtv",
-     "lang": "es",
-     "official": false,
-     "label": "gokedtv"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/team-envy-vs-counterfeit-03-12-2026"
-  },
   {
    "id": "bo3-134921",
    "game": "Valorant",
@@ -51,7 +11,7 @@
    "logoA": "https://files.bo3.gg/uploads/team/25724/image/webp-305e85364c9ed08bbbaaa8d2fa2f38e2.webp",
    "logoB": "https://files.bo3.gg/uploads/team/6703/image/webp-5e9139313f6b470e1f45acd425fd77af.webp",
    "scoreA": 0,
-   "scoreB": 0,
+   "scoreB": 1,
    "bo": 3,
    "status": "live",
    "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
@@ -339,33 +299,6 @@
    "url": "https://bo3.gg/matches/vitality-vs-astralis-03-12-2026"
   },
   {
-   "id": "bo3-135244",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Not Outdone Anywhere",
-   "teamB": "30 Attack",
-   "logoA": "https://files.bo3.gg/uploads/team/25935/image/webp-6e1357d1d1348bc23cbff2c4d5b4f04a.webp",
-   "logoB": "",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-03T13:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/not-outdone-anywhere-vs-30-attack-03-12-2026"
-  },
-  {
    "id": "bo3-135275",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -391,6 +324,33 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/fennel-vs-scarz-03-12-2026"
+  },
+  {
+   "id": "bo3-135244",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Not Outdone Anywhere",
+   "teamB": "30 Attack",
+   "logoA": "https://files.bo3.gg/uploads/team/25935/image/webp-6e1357d1d1348bc23cbff2c4d5b4f04a.webp",
+   "logoB": "",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-03T13:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/not-outdone-anywhere-vs-30-attack-03-12-2026"
   },
   {
    "id": "bo3-135329",
@@ -618,33 +578,6 @@
    "url": "https://bo3.gg/valorant/matches/eternal-fire-1-vs-galatasaray-esports-03-12-2026"
   },
   {
-   "id": "bo3-135254",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Eintracht Frankfurt",
-   "teamB": "Mandatory",
-   "logoA": "https://files.bo3.gg/uploads/team/9870/image/webp-79c2789b81a43de90712cd658d105028.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6820/image/webp-57b8fb3d22793ace14c5c620e7730e35.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-03T19:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/eintracht-frankfurt-vs-mandatory-03-12-2026"
-  },
-  {
    "id": "bo3-135252",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -670,6 +603,33 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/navi-junior-vlr-vs-f9-eicar-03-12-2026"
+  },
+  {
+   "id": "bo3-135254",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Eintracht Frankfurt",
+   "teamB": "Mandatory",
+   "logoA": "https://files.bo3.gg/uploads/team/9870/image/webp-79c2789b81a43de90712cd658d105028.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/6820/image/webp-57b8fb3d22793ace14c5c620e7730e35.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-03T19:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/eintracht-frankfurt-vs-mandatory-03-12-2026"
   },
   {
    "id": "bo3-135076",
@@ -733,6 +693,33 @@
    "startsAt": "2026-12-03T21:00:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/dota2/matches/team-resilience-vs-cyberhero-03-12-2026"
+  },
+  {
+   "id": "bo3-135251",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "UCAM Esports Club",
+   "teamB": "Barça eSports",
+   "logoA": "https://files.bo3.gg/uploads/team/7140/image/webp-fe14ab352ddcdecc993868c0803ca075.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/9819/image/webp-3edf38da737933fd935107fc1e7cb4e1.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: EMEA Kickoff: Europe - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-03T21:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/ucam-esports-club-vs-barca-esports-03-12-2026"
   },
   {
    "id": "bo3-134165",
@@ -825,6 +812,46 @@
    "url": "https://bo3.gg/lol/matches/t1-lol-vs-koi-lol-05-12-2026"
   },
   {
+   "id": "bo3-134922",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "ENVY",
+   "teamB": "counterfeit",
+   "logoA": "https://files.bo3.gg/uploads/team/7348/image/webp-2cfc6405da3ba515f20239b74c699e71.webp",
+   "logoB": "",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-03T04:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant_americas",
+     "lang": "en",
+     "official": true,
+     "label": "valorant_americas"
+    },
+    {
+     "type": "kick",
+     "channel": "valorant_americas",
+     "lang": "en",
+     "official": false,
+     "label": "valorant_americas"
+    },
+    {
+     "type": "twitch",
+     "channel": "gokedtv",
+     "lang": "es",
+     "official": false,
+     "label": "gokedtv"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/team-envy-vs-counterfeit-03-12-2026"
+  },
+  {
    "id": "bo3-134920",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -856,17 +883,17 @@
     },
     {
      "type": "twitch",
-     "channel": "sideshow",
-     "lang": "en",
-     "official": false,
-     "label": "sideshow"
-    },
-    {
-     "type": "twitch",
      "channel": "melanji",
      "lang": "en",
      "official": false,
      "label": "melanji"
+    },
+    {
+     "type": "twitch",
+     "channel": "sideshow",
+     "lang": "en",
+     "official": false,
+     "label": "sideshow"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/cloud9-1-vs-yfp-gaming-02-12-2026"
@@ -1333,32 +1360,6 @@
     }
    ],
    "url": "https://bo3.gg/matches/aurora-gaming-vs-1win-02-12-2026"
-  },
-  {
-   "id": "bo3-135242",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Dplus",
-   "teamB": "30 Attack",
-   "logoA": "https://files.bo3.gg/uploads/team/6446/image/webp-6ff12237c0bca988795e2224fac45dde.webp",
-   "logoB": "",
-   "scoreA": 0,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-02T13:40:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "tOa9Qr2l0xw",
-     "lang": "ko",
-     "official": true,
-     "label": "VL vs KRX / FY vs 2B / DK vs 30AT - VCT 퍼시픽 - 킥오프 퀄리파이어 코리아 - 플레이오프 - Day 3"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/dplus-vs-30-attack-02-12-2026"
   },
   {
    "id": "bo3-134439",
