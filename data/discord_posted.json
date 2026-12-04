@@ -1,6 +1,6 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-04T18:26:11+03:00",
+ "updatedAt": "2026-12-05T00:01:08+03:00",
  "posted": {
   "news": [
    "7f61444dd132",
@@ -646,7 +646,9 @@
    "steam-604540:80",
    "steam-602960:50",
    "steam-1355090:90",
-   "steam-221260:90"
+   "steam-221260:90",
+   "steam-368390:55",
+   "steam-546560:75"
   ],
   "freebies": [
    "epic-7ae00c3e89174012b175cc73b4737723:soon",
@@ -680,7 +682,6 @@
    "epic-72bd05148adb4e2cacb8b2efaa4c0297:now"
   ],
   "esports": [
-   "live:bo3-131746",
    "live:bo3-131668",
    "live:bo3-131763",
    "live:bo3-131764",
@@ -1179,7 +1180,8 @@
    "result:bo3-135341",
    "result:bo3-134449",
    "result:bo3-134454",
-   "live:bo3-134448"
+   "live:bo3-134448",
+   "digest:2026-12-05"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1902,8 +1904,8 @@
   }
  },
  "dealPosts": [
-  "2026-12-02T01:52+03:00",
   "2026-12-03T00:45+03:00",
-  "2026-12-04T00:38+03:00"
+  "2026-12-04T00:38+03:00",
+  "2026-12-05T00:01+03:00"
  ]
 }
