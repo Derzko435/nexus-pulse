@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:44:58+03:00",
+  "updatedAt": "2026-12-04T14:07:14+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -51,26 +51,6 @@
       "pct": 55,
       "url": "https://store.steampowered.com/app/221100/",
       "steamAppId": "221100"
-    },
-    {
-      "id": "steam-5379500",
-      "title": "Бильярдный кот",
-      "store": "Steam",
-      "old": 245,
-      "neu": 147,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5379500/",
-      "steamAppId": "5379500"
-    },
-    {
-      "id": "steam-4830330",
-      "title": "ONE SHOT",
-      "store": "Steam",
-      "old": 196,
-      "neu": 117,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/4830330/",
-      "steamAppId": "4830330"
     },
     {
       "id": "steam-5602530",
@@ -133,6 +113,16 @@
       "steamAppId": "4533230"
     },
     {
+      "id": "steam-5186410",
+      "title": "Hist Maker: ReMake",
+      "store": "Steam",
+      "old": 200,
+      "neu": 156,
+      "pct": 22,
+      "url": "https://store.steampowered.com/app/5186410/",
+      "steamAppId": "5186410"
+    },
+    {
       "id": "steam-4700550",
       "title": "Handwalk",
       "store": "Steam",
@@ -141,6 +131,16 @@
       "pct": 20,
       "url": "https://store.steampowered.com/app/4700550/",
       "steamAppId": "4700550"
+    },
+    {
+      "id": "steam-3161250",
+      "title": "Bleeding Nightmare | 血に染まる悪夢",
+      "store": "Steam",
+      "old": 535,
+      "neu": 428,
+      "pct": 20,
+      "url": "https://store.steampowered.com/app/3161250/",
+      "steamAppId": "3161250"
     }
   ]
 }
