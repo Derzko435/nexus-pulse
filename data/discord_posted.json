@@ -1,22 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-05T15:10:56+03:00",
+ "updatedAt": "2026-12-06T00:57:54+03:00",
  "posted": {
   "news": [
-   "83c3d5967546",
-   "edd59497d1b9",
-   "84f12629c913",
-   "e187baad6cf7",
-   "ac50b9e9d7a5",
-   "b8e48eae022a",
-   "bfbbace303cf",
-   "6622634f65cb",
-   "952916fcee9e",
-   "3be3a05fc942",
-   "040e686af3be",
-   "044bff872a59",
-   "e72d16e4ae77",
-   "4957619f9f80",
    "2b14a012d2d1",
    "f5e5a0fe03de",
    "64e95694459d",
@@ -502,7 +488,21 @@
    "c5bee4e8d349",
    "3ccfcb36920c",
    "c91da10c0057",
-   "0d1c4c958003"
+   "0d1c4c958003",
+   "d549d7f27636",
+   "ed3de430822e",
+   "862e7ada17d9",
+   "6ca756db6b15",
+   "3f94e90b180d",
+   "28abd29c5369",
+   "69fb9eb29511",
+   "3286f22d338c",
+   "a8e2fa60b777",
+   "ae5acc02ceb3",
+   "e7879ceffd6a",
+   "32541809056e",
+   "c1fc40a7e637",
+   "ef83c90c8244"
   ],
   "deals": [
    "steam-246420:90",
@@ -682,14 +682,6 @@
    "epic-72bd05148adb4e2cacb8b2efaa4c0297:now"
   ],
   "esports": [
-   "result:bo3-129633",
-   "result:bo3-131670",
-   "digest:2026-10-17",
-   "result:bo3-131665",
-   "result:bo3-130790",
-   "live:bo3-130791",
-   "result:bo3-130791",
-   "live:bo3-129634",
    "live:bo3-132075",
    "live:bo3-131772",
    "live:bo3-129979",
@@ -1181,7 +1173,15 @@
    "result:bo3-134460",
    "result:bo3-134456",
    "live:bo3-134461",
-   "live:bo3-135351"
+   "live:bo3-135351",
+   "result:bo3-135355",
+   "result:bo3-135357",
+   "result:bo3-135356",
+   "result:bo3-135354",
+   "digest:2026-12-06",
+   "result:bo3-134461",
+   "result:bo3-135353",
+   "result:bo3-134457"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1251,16 +1251,6 @@
    "rust:2026-12-03"
   ],
   "videos": [
-   "AawydnDa790",
-   "51gF1BL8n20",
-   "Se6OL_DsGo8",
-   "IpiQSz1RLkQ",
-   "LgiefI3GNbw",
-   "gTGdQ9mfJL4",
-   "oSvEbax0uEw",
-   "GKHG58NXAZc",
-   "N97H_GexCio",
-   "nlOP63nfkFM",
    "gf50dvLAORc",
    "Sx9MNBYWKZs",
    "Jy6sSgu5Btc",
@@ -1750,7 +1740,17 @@
    "gMeIK5JrdNk",
    "bJLcm-ZpLiM",
    "90dVZ3xFbhg",
-   "duMtXs50j1Q"
+   "duMtXs50j1Q",
+   "BrGiMW6KV7U",
+   "HOZaQoO8OeM",
+   "9kEkT9P3wjE",
+   "AksworosRdM",
+   "KR2rRxoBios",
+   "kiOgE1ISERs",
+   "P_7hNLLPWmA",
+   "KemsW4_lzDs",
+   "ZoSYtBJebFg",
+   "BbjtLvxKlA8"
   ],
   "releases": [
    "week:2026-W39",
@@ -1907,7 +1907,6 @@
   }
  },
  "dealPosts": [
-  "2026-12-03T00:45+03:00",
   "2026-12-04T00:38+03:00",
   "2026-12-05T00:01+03:00"
  ]
