@@ -1,27 +1,6 @@
 {
- "updatedAt": "2026-12-04T07:28:05+03:00",
+ "updatedAt": "2026-12-05T15:07:39+03:00",
  "items": [
-  {
-   "appid": "x-monster-hunter-wilds",
-   "title": "Monster Hunter Wilds",
-   "date": "2026-12-04",
-   "image": "https://upload.wikimedia.org/wikipedia/en/5/52/Monster_Hunter_Wilds_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "desc": "Monster Hunter Wilds — компьютерная игра в жанре action/RPG, разработанная компанией Capcom. Преемник Monster Hunter: World (2018). Релиз игры состоялся 28 февраля 2025 года на Windows, PlayStation 5 и Xbox Series X/S. Monster Hunter Wilds стала первой игрой серии с полной русской локализацией…",
-   "genres": [
-    "Экшен-RPG"
-   ],
-   "platforms": [
-    "Switch"
-   ],
-   "stores": [],
-   "developer": "Capcom",
-   "price": "",
-   "url": "https://ru.wikipedia.org/wiki/Monster_Hunter_Wilds",
-   "links": {
-    "wiki": "https://ru.wikipedia.org/wiki/Monster_Hunter_Wilds"
-   },
-   "source": "wiki"
-  },
   {
    "appid": "x-coral-island",
    "title": "Coral Island",
@@ -65,30 +44,6 @@
    "url": "https://store.steampowered.com/app/4150720/",
    "links": {
     "steam": "https://store.steampowered.com/app/4150720/"
-   }
-  },
-  {
-   "appid": 3384600,
-   "title": "Professor Layton and the New World of Steam",
-   "date": "2026-12-09",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
-   "desc": "Новая история профессора Лейтона в серии приключенческих головоломок, проданной по всему миру тиражом более 20 миллионов копий. Профессор Лейтон и Люк оказываются втянуты в загадочное дело в Паровом Бизоне — удивительном городе изобретателей, функционирующем на паровых технологиях.",
-   "genres": [
-    "Приключенческие игры"
-   ],
-   "platforms": [
-    "PC",
-    "PlayStation",
-    "Switch"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "LEVEL5 Inc.",
-   "price": "4639 руб.",
-   "url": "https://store.steampowered.com/app/3384600/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/3384600/"
    }
   },
   {
@@ -139,7 +94,7 @@
    "appid": 2828020,
    "title": "Citystate Metropolis",
    "date": "2026-12-10",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796327941",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796422819",
    "desc": "Творческий, прагматичный и безграничный градостроительный симулятор. Спроектируйте шедевр городского дизайна, небольшой экологичный городок или футуристический мегаполис. Благодаря процедурной генерации зданий, зонированию без сетки и мощным инструментам редактора всё можно настроить: город — ваш.",
    "genres": [
     "Казуальные игры",
@@ -158,6 +113,33 @@
    "links": {
     "steam": "https://store.steampowered.com/app/2828020/"
    }
+  },
+  {
+   "appid": 3384600,
+   "title": "Professor Layton and the New World of Steam",
+   "date": "2026-12-10",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
+   "desc": "Новая история профессора Лейтона в серии приключенческих головоломок, проданной по всему миру тиражом более 20 миллионов копий. Профессор Лейтон и Люк оказываются втянуты в загадочное дело в Паровом Бизоне — удивительном городе изобретателей, функционирующем на паровых технологиях.",
+   "genres": [
+    "Головоломка",
+    "Приключение"
+   ],
+   "platforms": [
+    "PC",
+    "PlayStation",
+    "Switch"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Level-5 Osaka Office",
+   "price": "4639 руб.",
+   "url": "https://store.steampowered.com/app/3384600/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/3384600/",
+    "wiki": "https://en.wikipedia.org/wiki/Professor_Layton_and_the_New_World_of_Steam"
+   },
+   "source": "wiki"
   },
   {
    "appid": 4452700,
@@ -209,6 +191,32 @@
    "links": {
     "steam": "https://store.steampowered.com/app/5246700/"
    }
+  },
+  {
+   "appid": 4980620,
+   "title": "Sanitarium Enhanced",
+   "date": "2026-12-15",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/f54c350bbd38a844d695aba4784cd91c319a4bb8/header.jpg?t=1796417720",
+   "desc": "Sanitarium (в русской локализации «Шизариум») — компьютерная игра в жанре графического квеста, изданная в 1998 году компанией ASC Games, с использованием двухмерных бэкграундов в изометрической проекции и спрайтовых моделей.\nИгра представляет собой психологический триллер. Главный герой игры Макс…",
+   "genres": [
+    "Point-and-click квест"
+   ],
+   "platforms": [
+    "PC",
+    "PlayStation",
+    "Xbox"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "DreamForge Intertainment , QUByte Interactive",
+   "price": "",
+   "url": "https://store.steampowered.com/app/4980620/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/4980620/",
+    "wiki": "https://ru.wikipedia.org/wiki/Sanitarium"
+   },
+   "source": "wiki"
   },
   {
    "appid": "x-yooka-laylee-and-impossible-lair-definitive",
@@ -432,30 +440,6 @@
    "source": "wiki"
   },
   {
-   "appid": 3078150,
-   "title": "Hawthorn",
-   "date": "2027-01-20",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078150/cd84f5c1706e73bdd1bcb0a77f43dfdf18434b0a/header.jpg?t=1796220180",
-   "desc": "Бывшие разработчики из Bethesda, BioWare и Naughty Dog представляют вам мир ролевых игр-песочниц с антропоморфными животными и сказочными существами. Эта ранняя демонстрационная версия представляет собой намеренный взгляд на то, с чего начался путь разработки Hawthorn, и приглашение формировать будущее Hawthorn!",
-   "genres": [
-    "Экшены",
-    "Приключенческие игры",
-    "Инди"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "NEARstudios",
-   "price": "",
-   "url": "https://store.steampowered.com/app/3078150/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/3078150/"
-   }
-  },
-  {
    "appid": 3438920,
    "title": "VOID DIVER: Escape from the Abyss",
    "date": "2027-01-20",
@@ -552,6 +536,30 @@
    "url": "https://store.steampowered.com/app/3517740/",
    "links": {
     "steam": "https://store.steampowered.com/app/3517740/"
+   }
+  },
+  {
+   "appid": 3078150,
+   "title": "Hawthorn",
+   "date": "2027-01-21",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3078150/cd84f5c1706e73bdd1bcb0a77f43dfdf18434b0a/header.jpg?t=1796365090",
+   "desc": "Бывшие разработчики из Bethesda, BioWare и Naughty Dog представляют вам мир ролевых игр-песочниц с антропоморфными животными и сказочными существами. Эта ранняя демонстрационная версия представляет собой намеренный взгляд на то, с чего начался путь разработки Hawthorn, и приглашение формировать будущее Hawthorn!",
+   "genres": [
+    "Экшены",
+    "Приключенческие игры",
+    "Инди"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "NEARstudios",
+   "price": "",
+   "url": "https://store.steampowered.com/app/3078150/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/3078150/"
    }
   },
   {
@@ -771,6 +779,30 @@
    "url": "https://store.steampowered.com/app/1846700/",
    "links": {
     "steam": "https://store.steampowered.com/app/1846700/"
+   }
+  },
+  {
+   "appid": 2659410,
+   "title": "Elta: Defy All Gods",
+   "date": "2027-02-02",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/0fa44684db6c1ccfbbcc5d209bfc8a55b0c8565f/header_alt_assets_0_russian.jpg?t=1796374908",
+   "desc": "Выберитесь из оскверненных миров вместе со своим спутником, богом-драконом, в захватывающем экшен-платформере, сочетающим свободный ближний бой, динамичный платформинг и исследование мира в НФ-сеттинге. Станьте избранным своего падшего божества, Эльты.",
+   "genres": [
+    "Экшены",
+    "Приключенческие игры",
+    "Инди"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Afterburner Studios",
+   "price": "1499 руб.",
+   "url": "https://store.steampowered.com/app/2659410/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/2659410/"
    }
   },
   {
@@ -1009,7 +1041,7 @@
    "appid": 4354570,
    "title": "Final Fantasy VII Revelation",
    "date": "2027-04-08",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1793980510",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
    "desc": "Final Fantasy VII Revelation — будущая компьютерная игра в жанре ролевого экшена для PlayStation 5, Windows, Xbox Series X/S, Nintendo Switch 2, разрабатываемая японской компанией Square Enix. Это заключительная часть запланированной трилогии ремейка культовой JRPG Final Fantasy VII для…",
    "genres": [
     "Экшен-RPG"
