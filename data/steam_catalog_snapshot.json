@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T06:20:30+03:00",
+  "updatedAt": "2026-12-06T16:43:15+03:00",
   "source": "steam-store-appdetails",
-  "count": 38,
+  "count": 39,
   "apps": [
     {
       "appid": "730",
@@ -452,6 +452,23 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "546560",
+      "name": "Half-Life: Alyx",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 93,
+      "short_description": "﻿Half-Life: Alyx — это возвращение Valve во вселенную Half-Life в виртуальной реальности. Это история невозможной борьбы с жестокой расой пришельцев, известной как Альянс. События происходят между Half-Life и Half-Life 2. Вы играете за Аликс Вэнс, и вы — единственный шанс человечества на спасение."
+    },
+    {
       "appid": "221100",
       "name": "DayZ",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
@@ -468,6 +485,42 @@
       },
       "metacritic": null,
       "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
+    },
+    {
+      "appid": "5590880",
+      "name": "Gop-Stop Increment: Defend the Block",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590880/9ab28aaaa987f4da94f2ee85fecf8dd3a740e4f5/header.jpg?t=1796497210",
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Кликер и tower defense в мемных 90-х. Гони водку, скупай ларьки и видеосалоны, а на семки строй оборону подъезда: бабка с табуреткой, колонка с шансоном, медведь на цепи. Пять районов, боссы-авторитеты и бесконечный «Беспредел»."
+    },
+    {
+      "appid": "5590870",
+      "name": "Moscow Lizards vs Aliens",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590870/1f37e1ce47b9916335c486faafcd31eefc369c7b/header.jpg?t=1796497179",
+      "genres": [
+        "Экшены",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Давным-давно под Москвой поселились ящеры. Они полюбили всё русское: косоворотки, ушанки, солёные огурцы и, конечно, водку. Века они тихо охраняли Русь… пока с планеты Нибиру не прилетели инопланетяне. Им нужны наши земли, наша водка и наши огурцы."
     },
     {
       "appid": "5180060",
@@ -525,13 +578,29 @@
       "short_description": "Сражайтесь за Намбару в приключенческом экшене от первого лица с открытым миром. Освобождайте аванпосты, спасайте мирных жителей и разоблачите Совет."
     },
     {
-      "appid": "5523110",
-      "name": "Elya",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523110/ad84bf77bf4bb9fd0b09dfd9bfd2d4abf20af822/header.jpg?t=1796444768",
+      "appid": "5470960",
+      "name": "H-1B, будь моей",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470960/083ebbb93f0c9584320a35aa6cb7e9bea35abede/header_russian.jpg?t=1796495098",
       "genres": [
-        "Казуальные игры",
-        "Инди",
+        "Приключенческие игры",
         "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Шестьдесят дней, три женщины и ни одного способа уйти, ничего не разбив. Выберите брак по расчёту, враждебное воссоединение или второй шанс: три романтические линии по-разному решат судьбу Кабира, его любви и будущего."
+    },
+    {
+      "appid": "2872640",
+      "name": "The Digital Void",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2872640/8138333a068b3fe59f634b7e57dac8e9604c68d9/header.jpg?t=1796535903",
+      "genres": [
+        "Приключенческие игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -540,7 +609,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "ИИ-спутница на вашем рабочем столе. Взаимодействуйте, общайтесь, следите за вашей связью и меняйте персонажей, облики и анимации благодаря Мастерской Steam."
+      "short_description": "Исследуйте десять уникальных кошмаров в сюрреалистичной хоррор-игре от первого лица. Решайте пространственные головоломки, взаимодействуйте с искажённым окружением и раскройте тайну архива человеческого сознания."
     },
     {
       "appid": "5556050",
@@ -559,25 +628,6 @@
       },
       "metacritic": null,
       "short_description": "A calm, colorful collection of quick brain games about seeing what’s hidden. Race your friends to the answer, and sneak in a little sabotage when they pull ahead."
-    },
-    {
-      "appid": "526870",
-      "name": "Satisfactory",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
-      "genres": [
-        "Приключенческие игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 91,
-      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
     },
     {
       "appid": "686060",
@@ -600,6 +650,25 @@
       "short_description": "Соберите совершенную кошачью армию при помощи тактической селекции и отправьте её в смелые пошаговые бои. Множество способностей, предметов и манипуляций кошкогенами в игре создателей The Binding of Isaac и The End is Nigh."
     },
     {
+      "appid": "1623730",
+      "name": "Palworld",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим."
+    },
+    {
       "appid": "5546050",
       "name": "CellMates",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546050/7061f5906b6433f0f4d169fae136defcc1d5e778/header.jpg?t=1796493048",
@@ -618,73 +687,21 @@
       "short_description": "Twelve players. One prison. Prisoners craft, stash and lie their way to freedom while guards search cells, cuff suspects and count heads. Break out of the Greybar Hotel through the vents, a tunnel, the garbage truck or a chopper ticket. Not everyone is on your side."
     },
     {
-      "appid": "5265530",
-      "name": "Reign of Hollow",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265530/3850739bd819fa11b9c6c27efcecd4f420b4966a/header.jpg?t=1796476273",
+      "appid": "4882300",
+      "name": "ChannelVR",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882300/7fbabaae90590765d16b2c84bdab2135a9bb5fe2/header.jpg?t=1796469597",
       "genres": [
-        "Экшены"
+        "Дизайн и иллюстрация",
+        "Утилиты"
       ],
       "is_free": false,
       "platforms": {
-        "windows": true,
+        "windows": false,
         "mac": false,
-        "linux": false
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Земля разверзается, и то, что выходит из неё, голодно. В этом survivor-like в жанре готического хоррора выживай среди бесконечных орд нежити, превращай оружие и заклинания в разрушительные эволюции, открой 14 проклятых героев и становись сильнее с каждым забегом."
-    },
-    {
-      "appid": "4164330",
-      "name": "Oomi’s Nook",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header.jpg?t=1796490527",
-      "genres": [
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Oomi’s Nook is a cozy and relaxing sticker decor game. Decorate a little room with hand-drawn style stickers according to the drawing or unleash your creativity! Follow the lighthearted everyday life of the adorable Oomi family and watch them live leisurely in the world you create!"
-    },
-    {
-      "appid": "5275590",
-      "name": "Dirt Town",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "genres": [
-        "Инди",
-        "Симуляторы",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players"
-    },
-    {
-      "appid": "5533980",
-      "name": "The Plushie Atelier",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533980/3ac2e951053fd0128962f9c89e998d656f62de93/header.jpg?t=1796480072",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Плюшевый мишка с болтающимся глазом-пуговкой, зайчик со смявшейся набивкой и кошка, которая сладко спит прямо посреди рабочего стола. Добро пожаловать в The Plushie Atelier, уютную мастерскую для любимых мягких игрушек."
+      "short_description": "ChannelVR 360 Console delivers uncompromised environmental realism and infinite spatial depth. Experience flawless architectural spaces and curated real-world locations with fluid precision. An elite, premium visual escape designed for absolute physical presence and complete sensory immersion."
     }
   ]
 }
