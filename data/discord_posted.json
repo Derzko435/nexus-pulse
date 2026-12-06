@@ -1,21 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-06T11:18:19+03:00",
+ "updatedAt": "2026-12-06T15:07:24+03:00",
  "posted": {
   "news": [
-   "b57336d09463",
-   "f87f7d3defbc",
-   "954ac9a6ec00",
-   "c4baa81d99b1",
-   "9042d4e312a5",
-   "f07604a1da8a",
-   "38ed677e9d40",
-   "faead3fd0a38",
-   "3964ab57eb91",
-   "261d6c3e39e1",
-   "b23ca9b54262",
-   "a4671ac72856",
-   "58f328d0d1c3",
    "b6f126d3acff",
    "cad62120f286",
    "3452a86dc9aa",
@@ -502,7 +489,20 @@
    "dc286a41a916",
    "f6349fb66c4b",
    "b18893ff6f28",
-   "b409e6abe856"
+   "b409e6abe856",
+   "e087acea06c6",
+   "da6b1ef82f5e",
+   "812ba5670c45",
+   "6a3fa90a06d7",
+   "c172705be1f1",
+   "9172e6acc25c",
+   "19f93b5f5dbd",
+   "6476365f730c",
+   "5365c16a0590",
+   "11c8d87d6cbe",
+   "7135206e55cd",
+   "be9b550a6b96",
+   "70bada7084ec"
   ],
   "deals": [
    "steam-246420:90",
@@ -682,14 +682,6 @@
    "epic-72bd05148adb4e2cacb8b2efaa4c0297:now"
   ],
   "esports": [
-   "live:bo3-130792",
-   "digest:2026-10-18",
-   "result:bo3-129634",
-   "result:bo3-130792",
-   "live:bo3-129635",
-   "result:bo3-129635",
-   "live:bo3-131673",
-   "result:bo3-131673",
    "result:bo3-130793",
    "digest:2026-10-19",
    "result:bo3-131674",
@@ -1181,7 +1173,15 @@
    "live:bo3-135281",
    "live:bo3-135248",
    "result:bo3-135359",
-   "result:bo3-135360"
+   "result:bo3-135360",
+   "live:bo3-135646",
+   "live:bo3-135363",
+   "live:bo3-135364",
+   "live:bo3-135365",
+   "live:bo3-135362",
+   "result:bo3-134462",
+   "live:bo3-135282",
+   "live:bo3-134463"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1886,7 +1886,9 @@
   "2026-12-05T11:31+03:00",
   "2026-12-05T11:31+03:00",
   "2026-12-05T15:10+03:00",
-  "2026-12-06T11:18+03:00"
+  "2026-12-06T11:18+03:00",
+  "2026-12-06T15:07+03:00",
+  "2026-12-06T15:07+03:00"
  ],
  "weekly": {
   "gamenight": {
