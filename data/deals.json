@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-06T00:57:28+03:00",
+  "updatedAt": "2026-12-06T06:20:35+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-546560",
+      "title": "Half-Life: Alyx",
+      "store": "Steam",
+      "old": 2650,
+      "neu": 662,
+      "pct": 75,
+      "url": "https://store.steampowered.com/app/546560/",
+      "steamAppId": "546560"
+    },
     {
       "id": "steam-221100",
       "title": "DayZ",
@@ -11,6 +21,26 @@
       "pct": 55,
       "url": "https://store.steampowered.com/app/221100/",
       "steamAppId": "221100"
+    },
+    {
+      "id": "steam-5590880",
+      "title": "Gop-Stop Increment: Defend the Block",
+      "store": "Steam",
+      "old": 64,
+      "neu": 38,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5590880/",
+      "steamAppId": "5590880"
+    },
+    {
+      "id": "steam-5590870",
+      "title": "Moscow Lizards vs Aliens",
+      "store": "Steam",
+      "old": 64,
+      "neu": 38,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5590870/",
+      "steamAppId": "5590870"
     },
     {
       "id": "steam-5180060",
@@ -43,14 +73,24 @@
       "steamAppId": "5500750"
     },
     {
-      "id": "steam-5523110",
-      "title": "Elya",
+      "id": "steam-5470960",
+      "title": "H-1B, будь моей",
       "store": "Steam",
-      "old": 245,
-      "neu": 147,
+      "old": 320,
+      "neu": 192,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5523110/",
-      "steamAppId": "5523110"
+      "url": "https://store.steampowered.com/app/5470960/",
+      "steamAppId": "5470960"
+    },
+    {
+      "id": "steam-2872640",
+      "title": "The Digital Void",
+      "store": "Steam",
+      "old": 200,
+      "neu": 120,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/2872640/",
+      "steamAppId": "2872640"
     },
     {
       "id": "steam-5556050",
@@ -63,16 +103,6 @@
       "steamAppId": "5556050"
     },
     {
-      "id": "steam-526870",
-      "title": "Satisfactory",
-      "store": "Steam",
-      "old": 1300,
-      "neu": 910,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/526870/",
-      "steamAppId": "526870"
-    },
-    {
       "id": "steam-686060",
       "title": "Mewgenics",
       "store": "Steam",
@@ -83,14 +113,14 @@
       "steamAppId": "686060"
     },
     {
-      "id": "steam-739630",
-      "title": "Phasmophobia",
+      "id": "steam-1623730",
+      "title": "Palworld",
       "store": "Steam",
-      "old": 849,
-      "neu": 594,
+      "old": 1100,
+      "neu": 770,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/739630/",
-      "steamAppId": "739630"
+      "url": "https://store.steampowered.com/app/1623730/",
+      "steamAppId": "1623730"
     },
     {
       "id": "steam-5546050",
@@ -103,44 +133,14 @@
       "steamAppId": "5546050"
     },
     {
-      "id": "steam-5265530",
-      "title": "Reign of Hollow",
+      "id": "steam-4882300",
+      "title": "ChannelVR",
       "store": "Steam",
-      "old": 855,
-      "neu": 641,
+      "old": 890,
+      "neu": 667,
       "pct": 25,
-      "url": "https://store.steampowered.com/app/5265530/",
-      "steamAppId": "5265530"
-    },
-    {
-      "id": "steam-4164330",
-      "title": "Oomi’s Nook",
-      "store": "Steam",
-      "old": 445,
-      "neu": 333,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/4164330/",
-      "steamAppId": "4164330"
-    },
-    {
-      "id": "steam-5275590",
-      "title": "Dirt Town",
-      "store": "Steam",
-      "old": 1150,
-      "neu": 920,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/5275590/",
-      "steamAppId": "5275590"
-    },
-    {
-      "id": "steam-5533980",
-      "title": "The Plushie Atelier",
-      "store": "Steam",
-      "old": 625,
-      "neu": 500,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/5533980/",
-      "steamAppId": "5533980"
+      "url": "https://store.steampowered.com/app/4882300/",
+      "steamAppId": "4882300"
     }
   ]
 }
