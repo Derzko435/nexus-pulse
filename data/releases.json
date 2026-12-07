@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T15:04:06+03:00",
+ "updatedAt": "2026-12-07T16:40:52+03:00",
  "items": [
   {
    "appid": "x-coral-island",
@@ -47,28 +47,26 @@
    }
   },
   {
-   "appid": 3384600,
-   "title": "Professor Layton and the New World of Steam",
-   "date": "2026-12-09",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
-   "desc": "Новая история профессора Лейтона в серии приключенческих головоломок, проданной по всему миру тиражом более 20 миллионов копий. Профессор Лейтон и Люк оказываются втянуты в загадочное дело в Паровом Бизоне — удивительном городе изобретателей, функционирующем на паровых технологиях.",
+   "appid": "x-palia-nintendo-switch-2",
+   "title": "Palia – Nintendo Switch 2 Edition",
+   "date": "2026-12-08",
+   "image": "https://upload.wikimedia.org/wikipedia/en/c/cb/Palia_game_cover_art.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "desc": "Palia — это массовая многопользовательская онлайн-игра-симулятор жизни, разработанная и изданная Singularity 6. Открытая бета-версия была запущена в августе 2023 года для Windows и на Nintendo Switch в декабре 2023 года. Версии для PlayStation 5 и Xbox Series X/S были выпущены в мае 2025 года.",
    "genres": [
-    "Приключенческие игры"
+    "Симулятор жизни",
+    "MMO"
    ],
    "platforms": [
-    "PC",
-    "PlayStation",
     "Switch"
    ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "LEVEL5 Inc.",
-   "price": "4639 руб.",
-   "url": "https://store.steampowered.com/app/3384600/",
+   "stores": [],
+   "developer": "Singularity 6",
+   "price": "",
+   "url": "https://en.wikipedia.org/wiki/Palia",
    "links": {
-    "steam": "https://store.steampowered.com/app/3384600/"
-   }
+    "wiki": "https://en.wikipedia.org/wiki/Palia"
+   },
+   "source": "wiki"
   },
   {
    "appid": "x-riders-republic",
@@ -91,6 +89,30 @@
     "wiki": "https://en.wikipedia.org/wiki/Riders_Republic"
    },
    "source": "wiki"
+  },
+  {
+   "appid": 3797790,
+   "title": "Ювелир Бездны",
+   "date": "2026-12-09",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796626122",
+   "desc": "Готический симулятор управления, действие которого происходит в подземном мегаполисе в викторианском стиле. Оценивайте сырьевые руды, ограняйте изысканные драгоценные камни и создавайте уникальные украшения для странных клиентов. Некоторые камни стоят целое состояние. Другие смотрят в ответ.",
+   "genres": [
+    "Инди",
+    "Ролевые игры",
+    "Симуляторы"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Light Worm",
+   "price": "",
+   "url": "https://store.steampowered.com/app/3797790/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/3797790/"
+   }
   },
   {
    "appid": "x-arctic-eggs",
@@ -137,6 +159,33 @@
    "links": {
     "steam": "https://store.steampowered.com/app/2828020/"
    }
+  },
+  {
+   "appid": 3384600,
+   "title": "Professor Layton and the New World of Steam",
+   "date": "2026-12-10",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
+   "desc": "Новая история профессора Лейтона в серии приключенческих головоломок, проданной по всему миру тиражом более 20 миллионов копий. Профессор Лейтон и Люк оказываются втянуты в загадочное дело в Паровом Бизоне — удивительном городе изобретателей, функционирующем на паровых технологиях.",
+   "genres": [
+    "Головоломка",
+    "Приключение"
+   ],
+   "platforms": [
+    "PC",
+    "PlayStation",
+    "Switch"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Level-5 Osaka Office",
+   "price": "4639 руб.",
+   "url": "https://store.steampowered.com/app/3384600/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/3384600/",
+    "wiki": "https://en.wikipedia.org/wiki/Professor_Layton_and_the_New_World_of_Steam"
+   },
+   "source": "wiki"
   },
   {
    "appid": 4452700,
@@ -188,6 +237,27 @@
    "links": {
     "steam": "https://store.steampowered.com/app/5246700/"
    }
+  },
+  {
+   "appid": "x-hubert",
+   "title": "Hubert",
+   "date": "2026-12-15",
+   "image": "https://upload.wikimedia.org/wikipedia/en/d/d7/Hubert_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "desc": "Hubert — это приключенческая видеоигра, разработанная Brocap Studio.",
+   "genres": [
+    "Приключение"
+   ],
+   "platforms": [
+    "PlayStation"
+   ],
+   "stores": [],
+   "developer": "Brocap Studio",
+   "price": "",
+   "url": "https://en.wikipedia.org/wiki/Hubert_%28video_game%29",
+   "links": {
+    "wiki": "https://en.wikipedia.org/wiki/Hubert_%28video_game%29"
+   },
+   "source": "wiki"
   },
   {
    "appid": 3216520,
@@ -517,7 +587,7 @@
    "appid": 3517740,
    "title": "Frostrail",
    "date": "2027-01-21",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517740/28d1bf5419f7e715d062529dcac89b5bece219dd/header.jpg?t=1796329334",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517740/28d1bf5419f7e715d062529dcac89b5bece219dd/header.jpg?t=1796633152",
    "desc": "Смерть движется по рельсам. Готовьтесь выживать в одиночку или с другими игроками в беспощадном шутере от первого лица. Собирайте ресурсы, изготавливайте предметы, управляйте поездом и улучшайте его, чтобы выжить в суровой ледяной пустоши.",
    "genres": [
     "Экшены",
@@ -1048,7 +1118,7 @@
    "appid": 2153760,
    "title": "Stronghold 4",
    "date": "2027-04-20",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2153760/70ad4e6b18647e9a3610fd12245bb1a48b4ab571/header_alt_assets_5_russian.jpg?t=1795688756",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2153760/c10b801e40c8e04cd8a46f363639837b4921eeb2/header.jpg?t=1795688756",
    "desc": "Нужно дерево! Вернитесь к истокам Stronghold в этом сюжетном приквеле легендарного симулятора замка. Погрузитесь в кинематографичную кампанию, отточите искусство осады благодаря новым механикам режима битвы и создайте собственный замок с помощью широкого выбора построек и декоративных элементов.",
    "genres": [
     "Симуляторы",
