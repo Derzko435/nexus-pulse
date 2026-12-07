@@ -1,40 +1,7 @@
 {
- "updatedAt": "2026-12-07T03:41:44+03:00",
+ "updatedAt": "2026-12-07T12:01:42+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-134928",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "YFP",
-   "teamB": "Shopify Rebellion Black",
-   "logoA": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6703/image/webp-5e9139313f6b470e1f45acd425fd77af.webp",
-   "scoreA": 1,
-   "scoreB": 1,
-   "bo": 5,
-   "status": "live",
-   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-07T01:15:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant_northamerica",
-     "lang": "en",
-     "official": true,
-     "label": "valorant_northamerica"
-    },
-    {
-     "type": "youtube",
-     "id": "rarg26orGHU",
-     "lang": "en",
-     "official": false,
-     "label": "YFP vs SRB - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Pl"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-shopify-rebellion-06-12-2026"
-  },
   {
    "id": "bo3-135647",
    "game": "Valorant",
@@ -44,20 +11,19 @@
    "logoA": "https://files.bo3.gg/uploads/team/25970/image/webp-3fd2bad100bd89b874168b655583472a.webp",
    "logoB": "https://files.bo3.gg/uploads/team/10410/image/webp-3f1b2a54f8629e91e86d76a663d622d9.webp",
    "scoreA": 0,
-   "scoreB": 0,
+   "scoreB": 1,
    "bo": 3,
-   "status": "upcoming",
+   "status": "live",
    "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
    "tier": "A",
    "startsAt": "2026-12-07T11:00:00+03:00",
    "streams": [
     {
-     "type": "twitch",
-     "channel": "valorant",
+     "type": "youtube",
+     "id": "Cr5CNThfw6A",
      "lang": "en",
      "official": true,
-     "label": "valorant",
-     "fallback": true
+     "label": "2027 VCT Pacific Kickoff SEA Qualifier - Playoffs - Day 1"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/team-secret-x-boom-esports-vs-xipto-esports-07-12-2026"
@@ -79,15 +45,32 @@
    "startsAt": "2026-12-07T13:00:00+03:00",
    "streams": [
     {
-     "type": "twitch",
-     "channel": "valorant",
+     "type": "youtube",
+     "id": "Cr5CNThfw6A",
      "lang": "en",
      "official": true,
-     "label": "valorant",
-     "fallback": true
+     "label": "2027 VCT Pacific Kickoff SEA Qualifier - Playoffs - Day 1"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/godx-vs-oasis-gaming-07-12-2026"
+  },
+  {
+   "id": "bo3-135376",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "PlayTime",
+   "teamB": "DO KONCA",
+   "logoA": "https://files.bo3.gg/uploads/team/22354/image/webp-f5f3c4896d1f5df9573053ef85802a38.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T14:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/playtime-vs-do-konca-07-12-2026"
   },
   {
    "id": "bo3-135375",
@@ -144,22 +127,22 @@
    "url": "https://bo3.gg/dota2/matches/rise-my-vs-team-lynx-07-12-2026"
   },
   {
-   "id": "bo3-135376",
+   "id": "bo3-135381",
    "game": "Dota 2",
    "gameKey": "dota2",
-   "teamA": "PlayTime",
-   "teamB": "DO KONCA",
-   "logoA": "https://files.bo3.gg/uploads/team/22354/image/webp-f5f3c4896d1f5df9573053ef85802a38.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
+   "teamA": "GamerLegion",
+   "teamB": "Team Nemesis",
+   "logoA": "https://files.bo3.gg/uploads/team/22027/image/webp-ee0b8db9ff2c256d59eb11b6592e86f5.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/20355/image/webp-3013ddfe8da8ee14d18085640590a9d7.webp",
    "scoreA": 0,
    "scoreB": 0,
    "bo": 3,
    "status": "upcoming",
    "event": "DreamLeague Season 30",
    "tier": "S",
-   "startsAt": "2026-12-07T14:00:00+03:00",
+   "startsAt": "2026-12-07T17:30:00+03:00",
    "streams": [],
-   "url": "https://bo3.gg/dota2/matches/playtime-vs-do-konca-07-12-2026"
+   "url": "https://bo3.gg/dota2/matches/gamerlegion-dota2-vs-team-nemesis-07-12-2026"
   },
   {
    "id": "bo3-135380",
@@ -216,42 +199,6 @@
    "url": "https://bo3.gg/dota2/matches/team-tidebound-vs-team-resilience-07-12-2026"
   },
   {
-   "id": "bo3-135381",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "GamerLegion",
-   "teamB": "Team Nemesis",
-   "logoA": "https://files.bo3.gg/uploads/team/22027/image/webp-ee0b8db9ff2c256d59eb11b6592e86f5.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/20355/image/webp-3013ddfe8da8ee14d18085640590a9d7.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-07T17:30:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/dota2/matches/gamerlegion-dota2-vs-team-nemesis-07-12-2026"
-  },
-  {
-   "id": "bo3-135382",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "PARIVISION",
-   "teamB": "LGD Gaming",
-   "logoA": "https://files.bo3.gg/uploads/team/18604/image/webp-6ff7974f420e977381734ce06515692b.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/16711/image/webp-d9e05f029b2d1655b3bdb967f5b6f62a.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-07T21:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/dota2/matches/parivision-dota2-vs-lgd-gaming-dota2-07-12-2026"
-  },
-  {
    "id": "bo3-135383",
    "game": "Dota 2",
    "gameKey": "dota2",
@@ -268,6 +215,24 @@
    "startsAt": "2026-12-07T21:00:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/dota2/matches/inner-circle-vs-froglings-07-12-2026"
+  },
+  {
+   "id": "bo3-135385",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Xtreme Gaming",
+   "teamB": "CyberHero",
+   "logoA": "https://files.bo3.gg/uploads/team/15776/image/webp-10e9cfcdcbb4a0192c4b328975ad6292.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25398/image/webp-8560e60c7b3b107d8fa95472b1bc5ee5.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T21:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/xtreme-gaming-dota2-vs-cyberhero-07-12-2026"
   },
   {
    "id": "bo3-135649",
@@ -457,6 +422,39 @@
     }
    ],
    "url": "https://bo3.gg/matches/furia-vs-spirit-11-12-2026"
+  },
+  {
+   "id": "bo3-134928",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "YFP",
+   "teamB": "Shopify Rebellion Black",
+   "logoA": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/6703/image/webp-5e9139313f6b470e1f45acd425fd77af.webp",
+   "scoreA": 1,
+   "scoreB": 3,
+   "bo": 5,
+   "status": "finished",
+   "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-07T01:15:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant_northamerica",
+     "lang": "en",
+     "official": true,
+     "label": "valorant_northamerica"
+    },
+    {
+     "type": "youtube",
+     "id": "rarg26orGHU",
+     "lang": "en",
+     "official": false,
+     "label": "YFP vs SRB - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Pl"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-shopify-rebellion-06-12-2026"
   },
   {
    "id": "bo3-134944",
@@ -948,53 +946,6 @@
    "url": "https://bo3.gg/matches/natus-vincere-vs-aurora-gaming-06-12-2026"
   },
   {
-   "id": "bo3-135282",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "SCARZ",
-   "teamB": "REJECT",
-   "logoA": "https://files.bo3.gg/uploads/team/6442/image/webp-2c0b273e1dede3053d5004ceac6fca57.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7063/image/webp-d2a827ce530df0a9e10fe284c79afda6.webp",
-   "scoreA": 2,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Pacific Kickoff: Japan - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-06T12:10:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "arii",
-     "lang": "en",
-     "official": false,
-     "label": "arii"
-    },
-    {
-     "type": "twitch",
-     "channel": "razziebinx",
-     "lang": "en",
-     "official": false,
-     "label": "razziebinx"
-    },
-    {
-     "type": "twitch",
-     "channel": "paperthinhere",
-     "lang": "en",
-     "official": false,
-     "label": "paperthinhere"
-    },
-    {
-     "type": "twitch",
-     "channel": "bijusan",
-     "lang": "en",
-     "official": false,
-     "label": "bijusan"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/scarz-vs-reject-06-12-2026"
-  },
-  {
    "id": "bo3-134462",
    "game": "CS2",
    "gameKey": "cs2",
@@ -1373,17 +1324,6 @@
  ],
  "tournaments": [
   {
-   "name": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "tier": "A",
-   "prize": null,
-   "start": "2026-11-21",
-   "end": "2026-12-07",
-   "status": "current",
-   "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-north-america-qualifier-playoffs"
-  },
-  {
    "name": "DreamLeague Season 30",
    "game": "Dota 2",
    "gameKey": "dota2",
@@ -1424,7 +1364,7 @@
    "prize": null,
    "start": "2026-12-07",
    "end": "2026-12-13",
-   "status": "upcoming",
+   "status": "current",
    "url": "https://bo3.gg/valorant/tournaments/vct-2027-pacific-kickoff-southeast-asia-qualifier-playoffs"
   },
   {
@@ -1547,6 +1487,17 @@
    "end": "2027-03-14",
    "status": "upcoming",
    "url": "https://bo3.gg/dota2/tournaments/pgl-wallachia-season-10"
+  },
+  {
+   "name": "ESL Pro League Season 25",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "tier": "S",
+   "prize": 1250000,
+   "start": "2027-03-06",
+   "end": "2027-03-14",
+   "status": "upcoming",
+   "url": "https://bo3.gg/tournaments/esl-pro-league-season-25"
   }
  ]
 }
