@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:38:13+03:00",
+  "updatedAt": "2026-12-07T18:45:17+03:00",
   "source": "steam-store-appdetails",
   "count": 39,
   "apps": [
@@ -420,7 +420,7 @@
     {
       "appid": "227300",
       "name": "Euro Truck Simulator 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796222631",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796640432",
       "genres": [
         "Инди",
         "Симуляторы"
@@ -437,7 +437,7 @@
     {
       "appid": "281990",
       "name": "Stellaris",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/fe615e9253a276211212ce6398199c68455850c9/header_alt_assets_15_russian.jpg?t=1795768358",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1796641421",
       "genres": [
         "Симуляторы",
         "Стратегии"
@@ -488,27 +488,11 @@
       "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
     },
     {
-      "appid": "5596640",
-      "name": "ART NOIRE: Christmas",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596640/12c7a2a4a3c3ecc7a462f9aa8c09abc1ac144166/header.jpg?t=1796544021",
+      "appid": "5499640",
+      "name": "坤坤商店大整理",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499640/86c867a0da9e5c0099d89f71701ed3d5c7d08886/header.jpg?t=1796602730",
       "genres": [
-        "Казуальные игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "ART NOIRE: Christmas: a relaxing, atmospheric ring puzzle game celebrating Christmas in cities around the world. Rotate concentric rings in 50 picture puzzles. Enjoy festive film noir art, soothing music, and a shift from black and white to full color. Play solo with a mouse."
-    },
-    {
-      "appid": "5609070",
-      "name": "Aim Trainer",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609070/7736ca54a61af63d5af9aad6b83aab6778838257/header.jpg?t=1796555579",
-      "genres": [
-        "Экшены",
+        "Казуальные игры",
         "Инди",
         "Симуляторы"
       ],
@@ -519,24 +503,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Aim Trainer is a 3D FPS aim training game that plays like your game. Match your exact sens and FOV, practice real recoil for VALORANT, CS2, Apex, Overwatch 2 and more, and climb five tiers against bots that strafe, peek and shoot back."
-    },
-    {
-      "appid": "5434890",
-      "name": "Zombies Idle Defense Tycoon",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434890/91a49a0f8b03a678c07a9c7b06b1be46ed28831e/header.jpg?t=1796558170",
-      "genres": [
-        "Казуальные игры",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Постройте свою крепость для выживания, чтобы защититься от зомби"
+      "short_description": "An organizing game made exclusively for IKUNs! After a chaotic &quot;Sing, Dance, Rap&quot; incident, 3400 KunKun figures are scattered everywhere. Sort all 30 types back onto their shelves, earn rewards, and unlock new skills. No timers, no quotas—pure relaxing fun!"
     },
     {
       "appid": "526870",
@@ -597,6 +564,23 @@
       "short_description": "Trade Rivals-Goblin Age — это многопользовательская игра для 4 человек, где вы управляете средневековой лавкой. Перехитрите соперников, устанавливая цены, привлекая клиентов и приспосабливаясь к меняющейся экономике. Станете самым популярным или последним, кто выстоит?"
     },
     {
+      "appid": "5622730",
+      "name": "Silent Hunt: Horror Escape",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622730/6146c164ad5c1ec58e15d6c718f8f7d3d6091f77/header.jpg?t=1796602882",
+      "genres": [
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Investigate a house marked by a massacre, solve puzzles, and uncover what lurks in the darkness. But be careful… you're not alone."
+    },
+    {
       "appid": "5275590",
       "name": "Dirt Town",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -654,7 +638,7 @@
     {
       "appid": "5417970",
       "name": "ConsoleMouse",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417970/2e7cd4425b501e47313825fac12d22919d254eed/header.jpg?t=1796571028",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417970/2e7cd4425b501e47313825fac12d22919d254eed/header.jpg?t=1796654368",
       "genres": [
         "Утилиты"
       ],
@@ -665,14 +649,34 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Play PS5 with mouse and keyboard, right from your Windows PC. ConsoleMouse turns mouse and keys into controller input for your PS5 over Remote Play. You build the layout for your game: pick a base profile for the genre, tune it, play. Picture on your TV or your PC screen. No adapter box."
+      "short_description": "Play PS5 and Xbox Series X|S (Beta) with mouse and keyboard, right from your Windows PC. ConsoleMouse turns mouse and keys into controller input over Remote Play. Build the layout for your game: pick a base profile, tune it, play. Picture on your TV or PC screen. No adapter box."
     },
     {
-      "appid": "4876370",
-      "name": "Gorgeous Mother & Daughter Submit to Me",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4876370/a27373f7350e90e02d75af2d8a6f8f3c1f7ede37/header.jpg?t=1796562664",
+      "appid": "5420410",
+      "name": "Lebamap",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420410/d216ff0d31acdd2aa3347011276809a255076bf0/header.jpg?t=1796645408",
       "genres": [
-        "Ролевые игры"
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "The open-world game of Lebanon, from the coast to the mountain tops, drawn in a bright, stylized look. Take the whole country with no rules in Sandbox: walk, drive, swim, dive, ski, fish and fly, alone or with your friends."
+    },
+    {
+      "appid": "5353020",
+      "name": "3D Printing Store Simulator",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353020/2f9b2d95eec86ff8063d805e2fb753cded083135/header.jpg?t=1796565529",
+      "genres": [
+        "Инди",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -681,14 +685,16 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "On a rainy night, Kruger, a low-level audio-video collector, is killed after filming the underground black market secrets of a monopoly group. He is reborn as a digital life fused with superpowers, and teams up with companions to fight against the evil conspiracy of FX."
+      "short_description": "Управляйте собственным магазином 3D-печати. Печатайте каждый товар слой за слоем, заполняйте полки, назначайте цены и обслуживайте клиентов. Нанимайте сотрудников, стройте трассы, где клиенты красят и гоняют свои машинки, и собирайте гигантские статуи из множества деталей."
     },
     {
-      "appid": "4857010",
-      "name": "Art Department Goddess Takes Invitation, Unaware Professor Is Killer",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4857010/6221f731520bf20bba925e19dfc99ba6060ad04d/header.jpg?t=1796562743",
+      "appid": "5427110",
+      "name": "Lost Bitcoin",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796594132",
       "genres": [
-        "Ролевые игры"
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -697,7 +703,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Art department goddess goes to a late-night private guidance appointment. The elegant professor drops his mask, pours trust into plaster, and turns her into an eternal, never-decaying collection."
+      "short_description": "Lost Bitcoin — игра о раскопках и автоматизации на гигантской свалке. Собирай металлолом, сжигай его ради монет, покупай улучшения и строй фабрику, которая работает на тебя. Вскрывай ящики и сейфы и проверяй каждую флешку, чтобы найти свой потерянный биткоин-кошелёк."
     }
   ]
 }
