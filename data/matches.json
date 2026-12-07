@@ -1,315 +1,7 @@
 {
- "updatedAt": "2026-12-06T21:18:25+03:00",
+ "updatedAt": "2026-12-07T03:41:44+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-135366",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Yellow Submarine",
-   "teamB": "Team Lynx",
-   "logoA": "https://files.bo3.gg/uploads/team/16486/image/webp-db8fb0a62365deefa26db24e4fb46f10.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/19913/image/webp-eb4baf0ea67469afd1b42b41ff2b0009.webp",
-   "scoreA": 1,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "live",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T17:40:00+03:00",
-   "streams": [
-    {
-     "type": "kick",
-     "channel": "esl_dota2earth",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2earth"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_maincast",
-     "lang": "uk",
-     "official": true,
-     "label": "dota2_maincast"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_paragon_ru4",
-     "lang": "ru",
-     "official": false,
-     "label": "dota2_paragon_ru4"
-    },
-    {
-     "type": "twitch",
-     "channel": "esl_dota2earth",
-     "lang": "en",
-     "official": false,
-     "label": "esl_dota2earth"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/yellow-submarine-vs-team-lynx-06-12-2026"
-  },
-  {
-   "id": "bo3-134796",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Mix My Miks",
-   "teamB": "No Org No Problem",
-   "logoA": "https://files.bo3.gg/uploads/team/25386/image/webp-b66ea632eb4fe4826248b90d789c3967.webp",
-   "logoB": "",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 5,
-   "status": "live",
-   "event": "VCT EMEA Kickoff MENA Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-06T19:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorantesports_ar",
-     "lang": "ar",
-     "official": true,
-     "label": "valorantesports_ar"
-    },
-    {
-     "type": "twitch",
-     "channel": "shadowza",
-     "lang": "ar",
-     "official": true,
-     "label": "shadowza"
-    },
-    {
-     "type": "youtube",
-     "id": "Fp9g5ZL3V_0",
-     "lang": "ar",
-     "official": true,
-     "label": "VCT EMEA Kickoff MENA Qualifier Final - NONP vs MMM"
-    },
-    {
-     "type": "twitch",
-     "channel": "neonquin",
-     "lang": "en",
-     "official": false,
-     "label": "neonquin"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/mix-my-miks-vs-no-org-no-problem-06-12-2026"
-  },
-  {
-   "id": "bo3-135373",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Team Spirit",
-   "teamB": "LEGION",
-   "logoA": "https://files.bo3.gg/uploads/team/16704/image/webp-d50909a064a4533a3b594ed059eebc42.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25401/image/webp-12311d6aa24e815ad6b9c3e66cc662d2.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T21:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2"
-    },
-    {
-     "type": "kick",
-     "channel": "esl_dota2",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2"
-    },
-    {
-     "type": "twitch",
-     "channel": "just_ns",
-     "lang": "ru",
-     "official": false,
-     "label": "just_ns"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_paragon_ru2",
-     "lang": "ru",
-     "official": false,
-     "label": "dota2_paragon_ru2"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/team-spirit-vs-legion_dota2-06-12-2026"
-  },
-  {
-   "id": "bo3-135371",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "GamerLegion",
-   "teamB": "Inner Circle x Insanity",
-   "logoA": "https://files.bo3.gg/uploads/team/22027/image/webp-ee0b8db9ff2c256d59eb11b6592e86f5.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/21641/image/webp-e425a03e86847c4fae7e2e1ddc715e24.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T21:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2storm",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2storm"
-    },
-    {
-     "type": "kick",
-     "channel": "esl_dota2storm",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2storm"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_maincast2",
-     "lang": "uk",
-     "official": true,
-     "label": "dota2_maincast2"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_paragon_ru3",
-     "lang": "ru",
-     "official": false,
-     "label": "dota2_paragon_ru3"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/gamerlegion-dota2-vs-inner-circle-06-12-2026"
-  },
-  {
-   "id": "bo3-135372",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "LGD Gaming",
-   "teamB": "CyberHero",
-   "logoA": "https://files.bo3.gg/uploads/team/16711/image/webp-d9e05f029b2d1655b3bdb967f5b6f62a.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25398/image/webp-8560e60c7b3b107d8fa95472b1bc5ee5.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T21:20:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2ember",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2ember"
-    },
-    {
-     "type": "kick",
-     "channel": "americaesportsdota2",
-     "lang": "es",
-     "official": true,
-     "label": "americaesportsdota2"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_paragon_ru",
-     "lang": "ru",
-     "official": false,
-     "label": "dota2_paragon_ru"
-    },
-    {
-     "type": "kick",
-     "channel": "esl_dota2ember",
-     "lang": "en",
-     "official": false,
-     "label": "esl_dota2ember"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/lgd-gaming-dota2-vs-cyberhero-06-12-2026"
-  },
-  {
-   "id": "bo3-135370",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Team Resilience",
-   "teamB": "Froglings",
-   "logoA": "https://files.bo3.gg/uploads/team/23196/image/webp-782a48a1c8295170e0057a1b1ad46776.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25665/image/webp-1e0c10ab6e99636475306cdaab3be0df.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T22:00:00+03:00",
-   "streams": [
-    {
-     "type": "kick",
-     "channel": "esl_dota2earth",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2earth"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_paragon_ru4",
-     "lang": "ru",
-     "official": false,
-     "label": "dota2_paragon_ru4"
-    },
-    {
-     "type": "twitch",
-     "channel": "esl_dota2earth",
-     "lang": "en",
-     "official": false,
-     "label": "esl_dota2earth"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/team-resilience-vs-froglings-06-12-2026"
-  },
-  {
-   "id": "bo3-134944",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "2GAME Esports",
-   "teamB": "Elevate",
-   "logoA": "https://files.bo3.gg/uploads/team/10171/image/webp-b915fcb9b6df5eef0e7e35c31d0c645a.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7764/image/webp-06d1b300aad7bcdcb0aa2dc1a8754816.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 5,
-   "status": "upcoming",
-   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-06T23:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant_br",
-     "lang": "pt",
-     "official": true,
-     "label": "valorant_br"
-    },
-    {
-     "type": "kick",
-     "channel": "valorant_br",
-     "lang": "pt",
-     "official": true,
-     "label": "valorant_br"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/2game-esports-vs-elevate-vlr-06-12-2026"
-  },
   {
    "id": "bo3-134928",
    "game": "Valorant",
@@ -318,13 +10,13 @@
    "teamB": "Shopify Rebellion Black",
    "logoA": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
    "logoB": "https://files.bo3.gg/uploads/team/6703/image/webp-5e9139313f6b470e1f45acd425fd77af.webp",
-   "scoreA": 0,
-   "scoreB": 0,
+   "scoreA": 1,
+   "scoreB": 1,
    "bo": 5,
-   "status": "upcoming",
+   "status": "live",
    "event": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
    "tier": "A",
-   "startsAt": "2026-12-07T01:00:00+03:00",
+   "startsAt": "2026-12-07T01:15:00+03:00",
    "streams": [
     {
      "type": "twitch",
@@ -332,6 +24,13 @@
      "lang": "en",
      "official": true,
      "label": "valorant_northamerica"
+    },
+    {
+     "type": "youtube",
+     "id": "rarg26orGHU",
+     "lang": "en",
+     "official": false,
+     "label": "YFP vs SRB - 2027 VCT Americas Kickoff NA Qualifiers x Red Bull Home Ground - Pl"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-shopify-rebellion-06-12-2026"
@@ -389,6 +88,186 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/godx-vs-oasis-gaming-07-12-2026"
+  },
+  {
+   "id": "bo3-135375",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Team Yandex",
+   "teamB": "1w Team",
+   "logoA": "https://files.bo3.gg/uploads/team/20951/image/webp-102aceac7404bd2093f9b559afcad7b6.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/15038/image/webp-9df00f89ea17c5d1512eff71fcbce70f.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T14:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/team-yandex-vs-1win-dota2-07-12-2026"
+  },
+  {
+   "id": "bo3-135374",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Natus Vincere",
+   "teamB": "Team Liquid",
+   "logoA": "https://files.bo3.gg/uploads/team/16676/image/webp-2738710d6606b200e541749870dd65a0.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/16721/image/webp-dad0330773871073290e08d7d5baa9dc.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T14:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/natus-vincere-dota2-vs-team-liquid-dota2-07-12-2026"
+  },
+  {
+   "id": "bo3-135377",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "RISE",
+   "teamB": "Team Lynx",
+   "logoA": "https://files.bo3.gg/uploads/team/25895/image/webp-8a07d5a70faa31a686f7986c438429e7.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/19913/image/webp-eb4baf0ea67469afd1b42b41ff2b0009.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T14:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/rise-my-vs-team-lynx-07-12-2026"
+  },
+  {
+   "id": "bo3-135376",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "PlayTime",
+   "teamB": "DO KONCA",
+   "logoA": "https://files.bo3.gg/uploads/team/22354/image/webp-f5f3c4896d1f5df9573053ef85802a38.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T14:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/playtime-vs-do-konca-07-12-2026"
+  },
+  {
+   "id": "bo3-135380",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Aurora Gaming",
+   "teamB": "Yellow Submarine",
+   "logoA": "https://files.bo3.gg/uploads/team/15143/image/webp-235f54dc6e1d478c8536240a49197cc4.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/16486/image/webp-db8fb0a62365deefa26db24e4fb46f10.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T17:30:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/aurora-vs-yellow-submarine-07-12-2026"
+  },
+  {
+   "id": "bo3-135378",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "OG",
+   "teamB": "Team Spirit",
+   "logoA": "https://files.bo3.gg/uploads/team/16714/image/webp-cd2e61b09557041544426a7b536a0856.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/16704/image/webp-d50909a064a4533a3b594ed059eebc42.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T17:30:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/og-dota2-vs-team-spirit-07-12-2026"
+  },
+  {
+   "id": "bo3-135379",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Team Tidebound",
+   "teamB": "Team Resilience",
+   "logoA": "https://files.bo3.gg/uploads/team/19053/image/webp-f51a3f358c97947da7eba75fc363796c.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/23196/image/webp-782a48a1c8295170e0057a1b1ad46776.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T17:30:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/team-tidebound-vs-team-resilience-07-12-2026"
+  },
+  {
+   "id": "bo3-135381",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "GamerLegion",
+   "teamB": "Team Nemesis",
+   "logoA": "https://files.bo3.gg/uploads/team/22027/image/webp-ee0b8db9ff2c256d59eb11b6592e86f5.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/20355/image/webp-3013ddfe8da8ee14d18085640590a9d7.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T17:30:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/gamerlegion-dota2-vs-team-nemesis-07-12-2026"
+  },
+  {
+   "id": "bo3-135382",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "PARIVISION",
+   "teamB": "LGD Gaming",
+   "logoA": "https://files.bo3.gg/uploads/team/18604/image/webp-6ff7974f420e977381734ce06515692b.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/16711/image/webp-d9e05f029b2d1655b3bdb967f5b6f62a.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T21:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/parivision-dota2-vs-lgd-gaming-dota2-07-12-2026"
+  },
+  {
+   "id": "bo3-135383",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Inner Circle x Insanity",
+   "teamB": "Froglings",
+   "logoA": "https://files.bo3.gg/uploads/team/21641/image/webp-e425a03e86847c4fae7e2e1ddc715e24.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25665/image/webp-1e0c10ab6e99636475306cdaab3be0df.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T21:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/inner-circle-vs-froglings-07-12-2026"
   },
   {
    "id": "bo3-135649",
@@ -580,6 +459,274 @@
    "url": "https://bo3.gg/matches/furia-vs-spirit-11-12-2026"
   },
   {
+   "id": "bo3-134944",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "2GAME Esports",
+   "teamB": "Elevate",
+   "logoA": "https://files.bo3.gg/uploads/team/10171/image/webp-b915fcb9b6df5eef0e7e35c31d0c645a.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7764/image/webp-06d1b300aad7bcdcb0aa2dc1a8754816.webp",
+   "scoreA": 3,
+   "scoreB": 1,
+   "bo": 5,
+   "status": "finished",
+   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-06T23:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant_br",
+     "lang": "pt",
+     "official": true,
+     "label": "valorant_br"
+    },
+    {
+     "type": "kick",
+     "channel": "valorant_br",
+     "lang": "pt",
+     "official": true,
+     "label": "valorant_br"
+    },
+    {
+     "type": "twitch",
+     "channel": "coreano",
+     "lang": "pt",
+     "official": false,
+     "label": "coreano"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/2game-esports-vs-elevate-vlr-06-12-2026"
+  },
+  {
+   "id": "bo3-135370",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Team Resilience",
+   "teamB": "Froglings",
+   "logoA": "https://files.bo3.gg/uploads/team/23196/image/webp-782a48a1c8295170e0057a1b1ad46776.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25665/image/webp-1e0c10ab6e99636475306cdaab3be0df.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-06T22:00:00+03:00",
+   "streams": [
+    {
+     "type": "kick",
+     "channel": "esl_dota2earth",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2earth"
+    },
+    {
+     "type": "twitch",
+     "channel": "dota2_paragon_ru4",
+     "lang": "ru",
+     "official": false,
+     "label": "dota2_paragon_ru4"
+    },
+    {
+     "type": "twitch",
+     "channel": "esl_dota2earth",
+     "lang": "en",
+     "official": false,
+     "label": "esl_dota2earth"
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/team-resilience-vs-froglings-06-12-2026"
+  },
+  {
+   "id": "bo3-135372",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "LGD Gaming",
+   "teamB": "CyberHero",
+   "logoA": "https://files.bo3.gg/uploads/team/16711/image/webp-d9e05f029b2d1655b3bdb967f5b6f62a.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25398/image/webp-8560e60c7b3b107d8fa95472b1bc5ee5.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-06T21:20:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "esl_dota2ember",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2ember"
+    },
+    {
+     "type": "twitch",
+     "channel": "pdsdoto",
+     "lang": "pt",
+     "official": true,
+     "label": "pdsdoto"
+    },
+    {
+     "type": "kick",
+     "channel": "americaesportsdota2",
+     "lang": "es",
+     "official": true,
+     "label": "americaesportsdota2"
+    },
+    {
+     "type": "twitch",
+     "channel": "9pasha",
+     "lang": "ru",
+     "official": false,
+     "label": "9pasha"
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/lgd-gaming-dota2-vs-cyberhero-06-12-2026"
+  },
+  {
+   "id": "bo3-135371",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "GamerLegion",
+   "teamB": "Inner Circle x Insanity",
+   "logoA": "https://files.bo3.gg/uploads/team/22027/image/webp-ee0b8db9ff2c256d59eb11b6592e86f5.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/21641/image/webp-e425a03e86847c4fae7e2e1ddc715e24.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-06T21:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "esl_dota2storm",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2storm"
+    },
+    {
+     "type": "kick",
+     "channel": "esl_dota2storm",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2storm"
+    },
+    {
+     "type": "twitch",
+     "channel": "dota2_maincast2",
+     "lang": "uk",
+     "official": true,
+     "label": "dota2_maincast2"
+    },
+    {
+     "type": "twitch",
+     "channel": "dota2_paragon_ru3",
+     "lang": "ru",
+     "official": false,
+     "label": "dota2_paragon_ru3"
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/gamerlegion-dota2-vs-inner-circle-06-12-2026"
+  },
+  {
+   "id": "bo3-135373",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Team Spirit",
+   "teamB": "LEGION",
+   "logoA": "https://files.bo3.gg/uploads/team/16704/image/webp-d50909a064a4533a3b594ed059eebc42.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25401/image/webp-12311d6aa24e815ad6b9c3e66cc662d2.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-06T21:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "esl_dota2",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2"
+    },
+    {
+     "type": "kick",
+     "channel": "esl_dota2",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2"
+    },
+    {
+     "type": "twitch",
+     "channel": "just_ns",
+     "lang": "ru",
+     "official": false,
+     "label": "just_ns"
+    },
+    {
+     "type": "twitch",
+     "channel": "dota2_paragon_ru2",
+     "lang": "ru",
+     "official": false,
+     "label": "dota2_paragon_ru2"
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/team-spirit-vs-legion_dota2-06-12-2026"
+  },
+  {
+   "id": "bo3-134796",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Mix My Miks",
+   "teamB": "No Org No Problem",
+   "logoA": "https://files.bo3.gg/uploads/team/25386/image/webp-b66ea632eb4fe4826248b90d789c3967.webp",
+   "logoB": "",
+   "scoreA": 3,
+   "scoreB": 2,
+   "bo": 5,
+   "status": "finished",
+   "event": "VCT EMEA Kickoff MENA Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-06T19:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorantesports_ar",
+     "lang": "ar",
+     "official": true,
+     "label": "valorantesports_ar"
+    },
+    {
+     "type": "twitch",
+     "channel": "shadowza",
+     "lang": "ar",
+     "official": true,
+     "label": "shadowza"
+    },
+    {
+     "type": "youtube",
+     "id": "Fp9g5ZL3V_0",
+     "lang": "ar",
+     "official": true,
+     "label": "VCT EMEA Kickoff MENA Qualifier Final - NONP vs MMM"
+    },
+    {
+     "type": "twitch",
+     "channel": "neonquin",
+     "lang": "en",
+     "official": false,
+     "label": "neonquin"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/mix-my-miks-vs-no-org-no-problem-06-12-2026"
+  },
+  {
    "id": "bo3-135078",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -627,138 +774,51 @@
    "url": "https://bo3.gg/valorant/matches/galatasaray-esports-vs-eternal-fire-1-06-12-2026"
   },
   {
-   "id": "bo3-135369",
+   "id": "bo3-135366",
    "game": "Dota 2",
    "gameKey": "dota2",
-   "teamA": "PARIVISION",
-   "teamB": "Aurora Gaming",
-   "logoA": "https://files.bo3.gg/uploads/team/18604/image/webp-6ff7974f420e977381734ce06515692b.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/15143/image/webp-235f54dc6e1d478c8536240a49197cc4.webp",
+   "teamA": "Yellow Submarine",
+   "teamB": "Team Lynx",
+   "logoA": "https://files.bo3.gg/uploads/team/16486/image/webp-db8fb0a62365deefa26db24e4fb46f10.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/19913/image/webp-eb4baf0ea67469afd1b42b41ff2b0009.webp",
    "scoreA": 2,
-   "scoreB": 0,
+   "scoreB": 1,
    "bo": 3,
    "status": "finished",
    "event": "DreamLeague Season 30",
    "tier": "S",
-   "startsAt": "2026-12-06T17:30:00+03:00",
+   "startsAt": "2026-12-06T17:40:00+03:00",
    "streams": [
     {
-     "type": "twitch",
-     "channel": "esl_dota2",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2"
-    },
-    {
      "type": "kick",
-     "channel": "esl_dota2",
+     "channel": "esl_dota2earth",
      "lang": "en",
      "official": true,
-     "label": "esl_dota2"
+     "label": "esl_dota2earth"
     },
     {
      "type": "twitch",
-     "channel": "dota2_maincast2",
+     "channel": "dota2_maincast",
      "lang": "uk",
      "official": true,
-     "label": "dota2_maincast2"
+     "label": "dota2_maincast"
     },
     {
      "type": "twitch",
-     "channel": "just_ns",
+     "channel": "dota2_paragon_ru4",
      "lang": "ru",
      "official": false,
-     "label": "just_ns"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/parivision-dota2-vs-aurora-06-12-2026"
-  },
-  {
-   "id": "bo3-135368",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "OG",
-   "teamB": "1w Team",
-   "logoA": "https://files.bo3.gg/uploads/team/16714/image/webp-cd2e61b09557041544426a7b536a0856.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/15038/image/webp-9df00f89ea17c5d1512eff71fcbce70f.webp",
-   "scoreA": 1,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T17:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2ember",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2ember"
-    },
-    {
-     "type": "kick",
-     "channel": "gorgc",
-     "lang": "en",
-     "official": true,
-     "label": "gorgc"
-    },
-    {
-     "type": "kick",
-     "channel": "americaesportsdota2",
-     "lang": "es",
-     "official": true,
-     "label": "americaesportsdota2"
+     "label": "dota2_paragon_ru4"
     },
     {
      "type": "twitch",
-     "channel": "ramzes",
-     "lang": "ru",
+     "channel": "esl_dota2earth",
+     "lang": "en",
      "official": false,
-     "label": "ramzes"
+     "label": "esl_dota2earth"
     }
    ],
-   "url": "https://bo3.gg/dota2/matches/og-dota2-vs-1win-dota2-06-12-2026"
-  },
-  {
-   "id": "bo3-135367",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "DO KONCA",
-   "teamB": "HULIGANI",
-   "logoA": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/15098/image/webp-c19b8494eb3fbc8d84d25b8dab49b883.webp",
-   "scoreA": 2,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "finished",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T17:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2storm",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2storm"
-    },
-    {
-     "type": "kick",
-     "channel": "esl_dota2storm",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2storm"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_paragon_ru3",
-     "lang": "ru",
-     "official": false,
-     "label": "dota2_paragon_ru3"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/do-konca-vs-l1ga-team-06-12-2026"
+   "url": "https://bo3.gg/dota2/matches/yellow-submarine-vs-team-lynx-06-12-2026"
   },
   {
    "id": "bo3-134464",
@@ -806,100 +866,6 @@
     }
    ],
    "url": "https://bo3.gg/matches/mouz-cs2-vs-spirit-06-12-2026"
-  },
-  {
-   "id": "bo3-135365",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Natus Vincere",
-   "teamB": "Xtreme Gaming",
-   "logoA": "https://files.bo3.gg/uploads/team/16676/image/webp-2738710d6606b200e541749870dd65a0.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/15776/image/webp-10e9cfcdcbb4a0192c4b328975ad6292.webp",
-   "scoreA": 2,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "finished",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T14:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2"
-    },
-    {
-     "type": "kick",
-     "channel": "esl_dota2",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_maincast",
-     "lang": "uk",
-     "official": true,
-     "label": "dota2_maincast"
-    },
-    {
-     "type": "twitch",
-     "channel": "ghostik",
-     "lang": "uk",
-     "official": true,
-     "label": "ghostik"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/natus-vincere-dota2-vs-xtreme-gaming-dota2-06-12-2026"
-  },
-  {
-   "id": "bo3-135364",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Team Liquid",
-   "teamB": "Team Yandex",
-   "logoA": "https://files.bo3.gg/uploads/team/16721/image/webp-dad0330773871073290e08d7d5baa9dc.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/20951/image/webp-102aceac7404bd2093f9b559afcad7b6.webp",
-   "scoreA": 0,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-06T14:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2ember",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2ember"
-    },
-    {
-     "type": "kick",
-     "channel": "gorgc",
-     "lang": "en",
-     "official": true,
-     "label": "gorgc"
-    },
-    {
-     "type": "kick",
-     "channel": "americaesportsdota2",
-     "lang": "es",
-     "official": true,
-     "label": "americaesportsdota2"
-    },
-    {
-     "type": "twitch",
-     "channel": "just_ns",
-     "lang": "ru",
-     "official": false,
-     "label": "just_ns"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/team-liquid-dota2-vs-team-yandex-06-12-2026"
   },
   {
    "id": "bo3-135646",
@@ -1027,58 +993,6 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/scarz-vs-reject-06-12-2026"
-  },
-  {
-   "id": "bo3-135248",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Nongshim RedForce",
-   "teamB": "VARREL",
-   "logoA": "https://files.bo3.gg/uploads/team/6445/image/webp-3c9b371e0c77fbf887738df808136bf9.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/8410/image/webp-c6baec277bab639f979a0fa1665647fe.webp",
-   "scoreA": 1,
-   "scoreB": 3,
-   "bo": 5,
-   "status": "finished",
-   "event": "VCT 2027: Pacific Kickoff: Korea - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-06T11:00:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "3zyMuS1LX0k",
-     "lang": "ko",
-     "official": true,
-     "label": "NS vs VL - VCT 퍼시픽 - 킥오프 퀄리파이어 코리아 - 플레이오프 - 최종 결승전"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/nongshim-redforce-vs-varrel-06-12-2026"
-  },
-  {
-   "id": "bo3-135281",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "REJECT",
-   "teamB": "FENNEL",
-   "logoA": "https://files.bo3.gg/uploads/team/7063/image/webp-d2a827ce530df0a9e10fe284c79afda6.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7067/image/webp-b9667fdbc468b78a40fe62611cba06f0.webp",
-   "scoreA": 2,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Pacific Kickoff: Japan - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-06T09:35:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "L9HYrOqtjsI",
-     "lang": "ja",
-     "official": false,
-     "label": "2027 VCT Pacific Kickoff Japan Qualifier - Playoffs - Day 5"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/reject-vs-fennel-06-12-2026"
   },
   {
    "id": "bo3-134462",
@@ -1459,17 +1373,6 @@
  ],
  "tournaments": [
   {
-   "name": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "tier": "A",
-   "prize": null,
-   "start": "2026-11-20",
-   "end": "2026-12-07",
-   "status": "current",
-   "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-brazil-qualifier-playoffs"
-  },
-  {
    "name": "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -1479,17 +1382,6 @@
    "end": "2026-12-07",
    "status": "current",
    "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-north-america-qualifier-playoffs"
-  },
-  {
-   "name": "VCT EMEA Kickoff MENA Qualifier Playoffs",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "tier": "A",
-   "prize": null,
-   "start": "2026-11-21",
-   "end": "2026-12-07",
-   "status": "current",
-   "url": "https://bo3.gg/valorant/tournaments/vct-emea-kickoff-mena-qualifier-playoffs"
   },
   {
    "name": "DreamLeague Season 30",
@@ -1633,6 +1525,28 @@
    "end": "2027-02-21",
    "status": "upcoming",
    "url": "https://bo3.gg/tournaments/pgl-cluj-napoca-2027"
+  },
+  {
+   "name": "First Stand 2027",
+   "game": "LoL",
+   "gameKey": "lol",
+   "tier": "S",
+   "prize": null,
+   "start": "2027-03-01",
+   "end": "2027-03-31",
+   "status": "upcoming",
+   "url": "https://bo3.gg/lol/tournaments/first-stand-2027"
+  },
+  {
+   "name": "PGL Wallachia Season 10",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "tier": "S",
+   "prize": 1000000,
+   "start": "2027-03-02",
+   "end": "2027-03-14",
+   "status": "upcoming",
+   "url": "https://bo3.gg/dota2/tournaments/pgl-wallachia-season-10"
   }
  ]
 }
