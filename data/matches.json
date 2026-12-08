@@ -1,33 +1,7 @@
 {
- "updatedAt": "2026-12-08T14:19:51+03:00",
+ "updatedAt": "2026-12-08T17:33:05+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-135650",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Jade Lions",
-   "teamB": "Sharper Esports",
-   "logoA": "https://files.bo3.gg/uploads/team/24073/image/webp-3c8006c183ac00f39eff0a7d328181f6.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7147/image/webp-1dfcd79ec0d647c916cf50175b7e5997.webp",
-   "scoreA": 1,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "live",
-   "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-08T12:00:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "pfe_uCG1ZtE",
-     "lang": "en",
-     "official": false,
-     "label": "2027 VCT Pacific Kickoff SEA Qualifier - Playoffs - Day 2"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/jade-lions-vs-sharper-esports-08-12-2026"
-  },
   {
    "id": "bo3-135651",
    "game": "Valorant",
@@ -36,10 +10,10 @@
    "teamB": "Oasis Gaming",
    "logoA": "https://files.bo3.gg/uploads/team/10410/image/webp-3f1b2a54f8629e91e86d76a663d622d9.webp",
    "logoB": "https://files.bo3.gg/uploads/team/7013/image/1aecc20d68c3e822416e6e9797fe04c9.png",
-   "scoreA": 0,
-   "scoreB": 0,
+   "scoreA": 1,
+   "scoreB": 1,
    "bo": 3,
-   "status": "upcoming",
+   "status": "live",
    "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
    "tier": "A",
    "startsAt": "2026-12-08T15:15:00+03:00",
@@ -53,6 +27,33 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/xipto-esports-vs-oasis-gaming-08-12-2026"
+  },
+  {
+   "id": "bo3-135652",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Fancy United",
+   "teamB": "Jade Lions",
+   "logoA": "https://files.bo3.gg/uploads/team/6812/image/webp-6b17ed3382f0c6fd81841397379f634d.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/24073/image/webp-3c8006c183ac00f39eff0a7d328181f6.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-09T09:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/fancy-united-vs-jade-lions-09-12-2026"
   },
   {
    "id": "bo3-135653",
@@ -80,6 +81,33 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/team-secret-x-boom-esports-vs-godx-09-12-2026"
+  },
+  {
+   "id": "bo3-135654",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "M&M",
+   "teamB": "Sharper Esports",
+   "logoA": "",
+   "logoB": "https://files.bo3.gg/uploads/team/7147/image/webp-1dfcd79ec0d647c916cf50175b7e5997.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-09T13:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/m-and-m-vs-sharper-esports-09-12-2026"
   },
   {
    "id": "bo3-135386",
@@ -238,7 +266,7 @@
    "id": "bo3-134466",
    "game": "CS2",
    "gameKey": "cs2",
-   "teamA": "1win",
+   "teamA": "1w Team",
    "teamB": "Vitality",
    "logoA": "https://files.bo3.gg/uploads/team/238/image/webp-6095482923ef3047986cef1e26fe80fa.webp",
    "logoB": "https://files.bo3.gg/uploads/team/667/image/webp-292c1f6c6dcfca35c7a52da7e02cef0a.webp",
@@ -287,6 +315,32 @@
     }
    ],
    "url": "https://bo3.gg/matches/furia-vs-spirit-11-12-2026"
+  },
+  {
+   "id": "bo3-135650",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Jade Lions",
+   "teamB": "Sharper Esports",
+   "logoA": "https://files.bo3.gg/uploads/team/24073/image/webp-3c8006c183ac00f39eff0a7d328181f6.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7147/image/webp-1dfcd79ec0d647c916cf50175b7e5997.webp",
+   "scoreA": 2,
+   "scoreB": 1,
+   "bo": 3,
+   "status": "finished",
+   "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-08T12:00:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "pfe_uCG1ZtE",
+     "lang": "en",
+     "official": false,
+     "label": "2027 VCT Pacific Kickoff SEA Qualifier - Playoffs - Day 2"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/jade-lions-vs-sharper-esports-08-12-2026"
   },
   {
    "id": "bo3-135649",
@@ -467,6 +521,53 @@
     },
     {
      "type": "kick",
+     "channel": "esl_dota2",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2"
+    },
+    {
+     "type": "kick",
+     "channel": "gorgc",
+     "lang": "en",
+     "official": true,
+     "label": "gorgc"
+    },
+    {
+     "type": "twitch",
+     "channel": "dota2_maincast2",
+     "lang": "uk",
+     "official": true,
+     "label": "dota2_maincast2"
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/parivision-dota2-vs-lgd-gaming-dota2-07-12-2026"
+  },
+  {
+   "id": "bo3-135378",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "OG",
+   "teamB": "Team Spirit",
+   "logoA": "https://files.bo3.gg/uploads/team/16714/image/webp-cd2e61b09557041544426a7b536a0856.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/16704/image/webp-d50909a064a4533a3b594ed059eebc42.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-07T17:30:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "esl_dota2",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2"
+    },
+    {
+     "type": "kick",
      "channel": "gorgc",
      "lang": "en",
      "official": true,
@@ -481,53 +582,13 @@
     },
     {
      "type": "twitch",
-     "channel": "dota2_maincast2",
+     "channel": "dota2_maincast",
      "lang": "uk",
      "official": true,
-     "label": "dota2_maincast2"
+     "label": "dota2_maincast"
     }
    ],
-   "url": "https://bo3.gg/dota2/matches/parivision-dota2-vs-lgd-gaming-dota2-07-12-2026"
-  },
-  {
-   "id": "bo3-135380",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Aurora Gaming",
-   "teamB": "Yellow Submarine",
-   "logoA": "https://files.bo3.gg/uploads/team/15143/image/webp-235f54dc6e1d478c8536240a49197cc4.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/16486/image/webp-db8fb0a62365deefa26db24e4fb46f10.webp",
-   "scoreA": 0,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-07T17:30:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2storm",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2storm"
-    },
-    {
-     "type": "kick",
-     "channel": "esl_dota2storm",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2storm"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_paragon_ru3",
-     "lang": "ru",
-     "official": false,
-     "label": "dota2_paragon_ru3"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/aurora-vs-yellow-submarine-07-12-2026"
+   "url": "https://bo3.gg/dota2/matches/og-dota2-vs-team-spirit-07-12-2026"
   },
   {
    "id": "bo3-135648",
@@ -613,46 +674,6 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-shopify-rebellion-06-12-2026"
-  },
-  {
-   "id": "bo3-134944",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "2GAME Esports",
-   "teamB": "Elevate",
-   "logoA": "https://files.bo3.gg/uploads/team/10171/image/webp-b915fcb9b6df5eef0e7e35c31d0c645a.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7764/image/webp-06d1b300aad7bcdcb0aa2dc1a8754816.webp",
-   "scoreA": 3,
-   "scoreB": 1,
-   "bo": 5,
-   "status": "finished",
-   "event": "VCT 2027: Americas Kickoff: Brazil - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-06T23:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant_br",
-     "lang": "pt",
-     "official": true,
-     "label": "valorant_br"
-    },
-    {
-     "type": "kick",
-     "channel": "valorant_br",
-     "lang": "pt",
-     "official": true,
-     "label": "valorant_br"
-    },
-    {
-     "type": "twitch",
-     "channel": "coreano",
-     "lang": "pt",
-     "official": false,
-     "label": "coreano"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/2game-esports-vs-elevate-vlr-06-12-2026"
   },
   {
    "id": "bo3-134464",
