@@ -1,6 +1,6 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-08T21:49:30+03:00",
+ "updatedAt": "2026-12-09T01:20:52+03:00",
  "posted": {
   "news": [
    "6146a564ae80",
@@ -685,7 +685,6 @@
    "epic-72bd05148adb4e2cacb8b2efaa4c0297:now"
   ],
   "esports": [
-   "result:bo3-132267",
    "live:bo3-132268",
    "live:bo3-132464",
    "result:bo3-132268",
@@ -1184,7 +1183,8 @@
    "result:bo3-135385",
    "digest:2026-12-08",
    "result:bo3-135381",
-   "result:bo3-135378"
+   "result:bo3-135378",
+   "digest:2026-12-09"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1882,16 +1882,15 @@
    "week:2026-W50",
    "day:2026-12-07:x-coral-island",
    "day:2026-12-08:4150720",
-   "day:2026-12-08:x-palia-nintendo-switch-2"
+   "day:2026-12-08:x-palia-nintendo-switch-2",
+   "day:2026-12-09:x-riders-republic",
+   "day:2026-12-09:3797790"
   ],
   "gotd": [
    "gotd:2026-09-24"
   ]
  },
  "matchPings": [
-  "2026-12-06T11:18+03:00",
-  "2026-12-06T15:07+03:00",
-  "2026-12-06T15:07+03:00",
   "2026-12-07T16:44+03:00"
  ],
  "weekly": {
