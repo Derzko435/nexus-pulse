@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T08:12:09+03:00",
+  "updatedAt": "2026-12-08T21:49:01+03:00",
   "source": "steam-store-appdetails",
-  "count": 39,
+  "count": 38,
   "apps": [
     {
       "appid": "730",
@@ -242,7 +242,7 @@
     {
       "appid": "739630",
       "name": "Phasmophobia",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/8fc6642a091321343695b2273f8f7137c5d26483/header_alt_assets_14.jpg?t=1795522435",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201",
       "genres": [
         "Экшены",
         "Инди",
@@ -452,12 +452,31 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
-      "appid": "243970",
-      "name": "Invisible, Inc.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/243970/header.jpg?t=1792788179",
+      "appid": "1449690",
+      "name": "The Walking Dead: The Telltale Definitive Series",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
+      "genres": [
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "The Walking Dead: The Telltale Definitive Series содержит все четыре сезона, дополнение 400 Days и The Walking Dead: Michonne — всего 23 уникальных эпизода, которые подарят игрокам более 50 часов игры."
+    },
+    {
+      "appid": "251570",
+      "name": "7 Days to Die",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
       "genres": [
         "Экшены",
+        "Приключенческие игры",
         "Инди",
+        "Ролевые игры",
+        "Симуляторы",
         "Стратегии"
       ],
       "is_free": false,
@@ -466,101 +485,54 @@
         "mac": true,
         "linux": true
       },
-      "metacritic": 82,
-      "short_description": "Примите на себя руководство агентами Invisible и внедряйтесь в самые опасные корпорации мира. Скрытность, точность и командная работа – вот что самое главное в сверхприбыльных миссиях с высокими ставками, где каждый шаг может стоить агенту жизни."
+      "metacritic": null,
+      "short_description": "7 Days to Die — это единственная в своем роде игра с открытым миром, сочетающая в себе элементы шутера от первого лица, хоррора на выживание, защиты замка и ролевой игры. Приобретите изменившую жанр RPG-песочницу с выживанием среди зомби, которая задала тон другим похожим играм. Вас ждет Невезган!"
     },
     {
-      "appid": "221100",
-      "name": "DayZ",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
+      "appid": "505460",
+      "name": "Foxhole",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/3b4805691c442e4bd87a8437ee9e8e486274c29c/header_alt_assets_0.jpg?t=1793798545",
       "genres": [
         "Экшены",
+        "Инди",
+        "Многопользовательские игры",
+        "Ролевые игры",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Foxhole - это многопользовательская интерактивная игра, в ходе которой вы и сотни других игроков сможете влиять на ход постоянной онлайн-войны. Это потрясающая тактико-стратегическая игра. Каждое ваше действие вносит Каждое ваше действие может значительно повлиять на огромный мир, который находится в состоянии войны."
+    },
+    {
+      "appid": "108600",
+      "name": "Project Zomboid",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "genres": [
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+    },
+    {
+      "appid": "4452870",
+      "name": "Harukuru. - Spring has come true?",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452870/f46372d061ce1a395205b39eba5155dc6832e73d/header.jpg?t=1796691312",
+      "genres": [
         "Приключенческие игры",
-        "Многопользовательские игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
-    },
-    {
-      "appid": "570940",
-      "name": "DARK SOULS™: REMASTERED",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
-      "genres": [
-        "Экшены"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 84,
-      "short_description": "…Затем появился огонь. Заново переживите события легендарной игры, с которой всё началось. В новом воплощении вас ждёт возвращение в Лордран, представленный в HD-графике с поддержкой 60 кадров/с."
-    },
-    {
-      "appid": "5580450",
-      "name": "牛马的涌现",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580450/548ef76b2fb6c48cc1b6c8ea9460f06b05e0c4e9/header.jpg?t=1796656272",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "A lightweight idle management game that lives along the bottom of your desktop. Hire quirky workers, pair them up to discover new offspring, collect breeds, traits and coats, decorate the office, and expand your company while you work."
-    },
-    {
-      "appid": "5295220",
-      "name": "ORI Voice",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295220/fa2521c5dfa308fbb33093fe09f72c70275ccfcc/header.jpg?t=1796650545",
-      "genres": [
-        "Утилиты"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Windows Voice Input: press a hotkey and speak to type at the cursor, with voice commands, AI correction, and AI voice chat. Offline recognition needs no internet or API key; connect a cloud engine with your own key for higher accuracy. Supports Steam Workshop."
-    },
-    {
-      "appid": "5330350",
-      "name": "Counting Sand in the Sahara",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330350/37e4e51e1c8d733157d9ab393dd8f3a5607e10bb/header.jpg?t=1796642351",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Just how many grains of sand are there in the Sahara? If you want to know it, then you’ll have to count it!"
-    },
-    {
-      "appid": "5023180",
-      "name": "Fary-Clary!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023180/b1e040f4e7e01d09cf865d06a92f47bbe98742bb/header.jpg?t=1796648101",
-      "genres": [
-        "Экшены",
         "Казуальные игры"
       ],
       "is_free": false,
@@ -570,7 +542,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "A brand-new arcade maze game imagined as a lost release from 1983. Guide Fary-Clary through Clee-Claa Forest, recover the scattered nectar, avoid the relentless Glaries, and chase the highest score!"
+      "short_description": "A Certain Situation. Of course, even if I put it that way there’s no way I can explain the situation I’m in… Thus is the start of a story unlike any other about a guy and 4 girls and the daily life they find themselves in."
     },
     {
       "appid": "686060",
@@ -593,12 +565,14 @@
       "short_description": "Соберите совершенную кошачью армию при помощи тактической селекции и отправьте её в смелые пошаговые бои. Множество способностей, предметов и манипуляций кошкогенами в игре создателей The Binding of Isaac и The End is Nigh."
     },
     {
-      "appid": "5238110",
-      "name": "Roll N' Rage",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238110/508f5c88a0ca1b8d56ac6a7b21407a483c360632/header.jpg?t=1796653511",
+      "appid": "5352940",
+      "name": "DUSKCRAWLER Minesweeper RPG",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352940/3d52d8b6a26bd6bf6b34d71fcf1b81730131c44c/header.jpg?t=1796702429",
       "genres": [
-        "Приключенческие игры",
-        "Инди"
+        "Казуальные игры",
+        "Инди",
+        "Ролевые игры",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
@@ -607,13 +581,14 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "A difficult physics-based platforming game about a golf ball's journey home. Roll, fall, rage, repeat... or quit. It's up to you."
+      "short_description": "Персонаж идёт по открытым вами клеткам, а монстры движутся вместе с ним — «Сапёр × RPG в подземелье», которого так не хватало! Чистая логика, никакой удачи. Под клетками спрятаны золото, сундуки и предметы. Побеждайте монстров, копите золото и становитесь сильнее на пути к дну всех 150 уровней!"
     },
     {
-      "appid": "5478910",
-      "name": "UNKNOWN PASSENGER 47",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478910/07716355d82b3c931da01742535e4780084ea5bb/header.jpg?t=1796655619",
+      "appid": "1030300",
+      "name": "Hollow Knight: Silksong",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
       "genres": [
+        "Экшены",
         "Приключенческие игры",
         "Инди"
       ],
@@ -621,28 +596,48 @@
       "platforms": {
         "windows": true,
         "mac": true,
-        "linux": false
+        "linux": true
       },
-      "metacritic": null,
-      "short_description": "47 lives lost. 48 bodies recovered. Identify the victims of a fictional plane crash in this text-based deduction mystery. Cross-reference body records, passenger lists, medical reports, and personal effects to give every person back their name."
+      "metacritic": 90,
+      "short_description": "Исследуйте огромное проклятое царство в Hollow Knight: Silksong! Открывайте его тайны, сражайтесь и боритесь за свою жизнь, поднимаясь к вершинам земель, где правят шёлк и песня."
     },
     {
-      "appid": "5275590",
-      "name": "Dirt Town",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "appid": "2886090",
+      "name": "Novice Dungeon Master",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886090/3d27e6bac55937593196cb3851e1d32dd55fd28e/header_alt_assets_0.jpg?t=1796697595",
       "genres": [
+        "Казуальные игры",
         "Инди",
+        "Ролевые игры",
         "Симуляторы",
-        "Ранний доступ"
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
+        "mac": false,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players"
+      "short_description": "Симулятор управления подземельем в фэнтезийном мире искателей приключений. Станьте хозяином Подземелья для новичков. Популярное место для героев или смертельная ловушка, полная монстров? Выбор за вами. Но у каждого выбора есть цена. Какой финал ждёт ваше подземелье?"
+    },
+    {
+      "appid": "5137660",
+      "name": "Let's Play Catch!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137660/67a980237433cda5a9980d161ea0c779f1028ed3/header.jpg?t=1796698486",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Спорт"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Бросай арбузы и даже машины – больше 200 предметов для броска. Онлайн с друзьями — до 4 игроков. Зарабатывай очки в игре и собирай коллекцию в гаче. Кроме перекидки – 8 мини-игр, например Битва шариков и Скачки. Можно и одному против компьютера."
     },
     {
       "appid": "1799840",
@@ -664,13 +659,11 @@
       "short_description": "Ретрофэнтезийная экшен-RPG с жестокими боями и упором на исследование мира. Отправьтесь на поиски своего отца, который исчез на таинственном острове Неасид, где силы зла набирают мощь, за каждым углом таится неизведанное, а пробуждение спящей королевы становится всё ближе..."
     },
     {
-      "appid": "5427110",
-      "name": "Lost Bitcoin",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796594132",
+      "appid": "4258930",
+      "name": "Modified Girl Eurie!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258930/e71048c946772fe4540ddbd0c575104454b84c60/header.jpg?t=1796691615",
       "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -679,23 +672,27 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Lost Bitcoin — игра о раскопках и автоматизации на гигантской свалке. Собирай металлолом, сжигай его ради монет, покупай улучшения и строй фабрику, которая работает на тебя. Вскрывай ящики и сейфы и проверяй каждую флешку, чтобы найти свой потерянный биткоин-кошелёк."
+      "short_description": "Modified Girl Eurie is dispatched to Tengetsu Town. Her mission is to rescue those who are powerless to fight and wipe out the monsters near the town."
     },
     {
-      "appid": "5279840",
-      "name": "SCRAPSCRAP",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796702274",
+      "appid": "4080200",
+      "name": "Once Upon a Swagman",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080200/de3ffc2a2bdf0a258a574945bfc579c20dace865/header.jpg?t=1796684471",
       "genres": [
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди",
+        "Ролевые игры",
         "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": true
+        "mac": true,
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "Вы — одинокий робот, оставленный убирать весь мусор человечества. Разбирайте мусор по частям и перерабатывайте его в инструменты, улучшения и команду роботов-помощников. Сложите мусор и верните планете чистоту в этой инкрементальной игре на физике. Играйте в одиночку или с 2 друзьями."
+      "short_description": "Расслабляющая игра на выживание: ты ставишь лагерь, рыбачишь и собираешь дары природы на пиксельном побережье. Тебя ждёт реалистичная симуляция прибрежного буша, ты услышишь звуки настоящего австралийского буша и узнаешь, что откроется в конце странствия."
     }
   ]
 }
