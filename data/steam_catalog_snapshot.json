@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:45:17+03:00",
+  "updatedAt": "2026-12-08T08:12:09+03:00",
   "source": "steam-store-appdetails",
   "count": 39,
   "apps": [
@@ -488,9 +488,25 @@
       "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
     },
     {
-      "appid": "5499640",
-      "name": "坤坤商店大整理",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499640/86c867a0da9e5c0099d89f71701ed3d5c7d08886/header.jpg?t=1796602730",
+      "appid": "570940",
+      "name": "DARK SOULS™: REMASTERED",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
+      "genres": [
+        "Экшены"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 84,
+      "short_description": "…Затем появился огонь. Заново переживите события легендарной игры, с которой всё началось. В новом воплощении вас ждёт возвращение в Лордран, представленный в HD-графике с поддержкой 60 кадров/с."
+    },
+    {
+      "appid": "5580450",
+      "name": "牛马的涌现",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580450/548ef76b2fb6c48cc1b6c8ea9460f06b05e0c4e9/header.jpg?t=1796656272",
       "genres": [
         "Казуальные игры",
         "Инди",
@@ -503,17 +519,14 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "An organizing game made exclusively for IKUNs! After a chaotic &quot;Sing, Dance, Rap&quot; incident, 3400 KunKun figures are scattered everywhere. Sort all 30 types back onto their shelves, earn rewards, and unlock new skills. No timers, no quotas—pure relaxing fun!"
+      "short_description": "A lightweight idle management game that lives along the bottom of your desktop. Hire quirky workers, pair them up to discover new offspring, collect breeds, traits and coats, decorate the office, and expand your company while you work."
     },
     {
-      "appid": "526870",
-      "name": "Satisfactory",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+      "appid": "5295220",
+      "name": "ORI Voice",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295220/fa2521c5dfa308fbb33093fe09f72c70275ccfcc/header.jpg?t=1796650545",
       "genres": [
-        "Приключенческие игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
+        "Утилиты"
       ],
       "is_free": false,
       "platforms": {
@@ -521,8 +534,43 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": 91,
-      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
+      "metacritic": null,
+      "short_description": "Windows Voice Input: press a hotkey and speak to type at the cursor, with voice commands, AI correction, and AI voice chat. Offline recognition needs no internet or API key; connect a cloud engine with your own key for higher accuracy. Supports Steam Workshop."
+    },
+    {
+      "appid": "5330350",
+      "name": "Counting Sand in the Sahara",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330350/37e4e51e1c8d733157d9ab393dd8f3a5607e10bb/header.jpg?t=1796642351",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Just how many grains of sand are there in the Sahara? If you want to know it, then you’ll have to count it!"
+    },
+    {
+      "appid": "5023180",
+      "name": "Fary-Clary!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023180/b1e040f4e7e01d09cf865d06a92f47bbe98742bb/header.jpg?t=1796648101",
+      "genres": [
+        "Экшены",
+        "Казуальные игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A brand-new arcade maze game imagined as a lost release from 1983. Guide Fary-Clary through Clee-Claa Forest, recover the scattered nectar, avoid the relentless Glaries, and chase the highest score!"
     },
     {
       "appid": "686060",
@@ -545,28 +593,9 @@
       "short_description": "Соберите совершенную кошачью армию при помощи тактической селекции и отправьте её в смелые пошаговые бои. Множество способностей, предметов и манипуляций кошкогенами в игре создателей The Binding of Isaac и The End is Nigh."
     },
     {
-      "appid": "3420920",
-      "name": "Trade Rivals - Goblin Age",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3420920/10905fc02daab3f50b6b7d6dff358b20dd315c25/header.jpg?t=1796566470",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Trade Rivals-Goblin Age — это многопользовательская игра для 4 человек, где вы управляете средневековой лавкой. Перехитрите соперников, устанавливая цены, привлекая клиентов и приспосабливаясь к меняющейся экономике. Станете самым популярным или последним, кто выстоит?"
-    },
-    {
-      "appid": "5622730",
-      "name": "Silent Hunt: Horror Escape",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622730/6146c164ad5c1ec58e15d6c718f8f7d3d6091f77/header.jpg?t=1796602882",
+      "appid": "5238110",
+      "name": "Roll N' Rage",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5238110/508f5c88a0ca1b8d56ac6a7b21407a483c360632/header.jpg?t=1796653511",
       "genres": [
         "Приключенческие игры",
         "Инди"
@@ -578,7 +607,24 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Investigate a house marked by a massacre, solve puzzles, and uncover what lurks in the darkness. But be careful… you're not alone."
+      "short_description": "A difficult physics-based platforming game about a golf ball's journey home. Roll, fall, rage, repeat... or quit. It's up to you."
+    },
+    {
+      "appid": "5478910",
+      "name": "UNKNOWN PASSENGER 47",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478910/07716355d82b3c931da01742535e4780084ea5bb/header.jpg?t=1796655619",
+      "genres": [
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "47 lives lost. 48 bodies recovered. Identify the victims of a fictional plane crash in this text-based deduction mystery. Cross-reference body records, passenger lists, medical reports, and personal effects to give every person back their name."
     },
     {
       "appid": "5275590",
@@ -597,24 +643,6 @@
       },
       "metacritic": null,
       "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players"
-    },
-    {
-      "appid": "4314170",
-      "name": "Jibbers",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
-      "genres": [
-        "Инди",
-        "Симуляторы",
-        "Спорт"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Physics-driven ski game with fully simulated bodies and flexible skis. No trick buttons. Control, timing, and motion earn every move. Full customization, tunable physics, community maps, multiplayer."
     },
     {
       "appid": "1799840",
@@ -636,58 +664,6 @@
       "short_description": "Ретрофэнтезийная экшен-RPG с жестокими боями и упором на исследование мира. Отправьтесь на поиски своего отца, который исчез на таинственном острове Неасид, где силы зла набирают мощь, за каждым углом таится неизведанное, а пробуждение спящей королевы становится всё ближе..."
     },
     {
-      "appid": "5417970",
-      "name": "ConsoleMouse",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417970/2e7cd4425b501e47313825fac12d22919d254eed/header.jpg?t=1796654368",
-      "genres": [
-        "Утилиты"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Play PS5 and Xbox Series X|S (Beta) with mouse and keyboard, right from your Windows PC. ConsoleMouse turns mouse and keys into controller input over Remote Play. Build the layout for your game: pick a base profile, tune it, play. Picture on your TV or PC screen. No adapter box."
-    },
-    {
-      "appid": "5420410",
-      "name": "Lebamap",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420410/d216ff0d31acdd2aa3347011276809a255076bf0/header.jpg?t=1796645408",
-      "genres": [
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "The open-world game of Lebanon, from the coast to the mountain tops, drawn in a bright, stylized look. Take the whole country with no rules in Sandbox: walk, drive, swim, dive, ski, fish and fly, alone or with your friends."
-    },
-    {
-      "appid": "5353020",
-      "name": "3D Printing Store Simulator",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353020/2f9b2d95eec86ff8063d805e2fb753cded083135/header.jpg?t=1796565529",
-      "genres": [
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Управляйте собственным магазином 3D-печати. Печатайте каждый товар слой за слоем, заполняйте полки, назначайте цены и обслуживайте клиентов. Нанимайте сотрудников, стройте трассы, где клиенты красят и гоняют свои машинки, и собирайте гигантские статуи из множества деталей."
-    },
-    {
       "appid": "5427110",
       "name": "Lost Bitcoin",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796594132",
@@ -704,6 +680,22 @@
       },
       "metacritic": null,
       "short_description": "Lost Bitcoin — игра о раскопках и автоматизации на гигантской свалке. Собирай металлолом, сжигай его ради монет, покупай улучшения и строй фабрику, которая работает на тебя. Вскрывай ящики и сейфы и проверяй каждую флешку, чтобы найти свой потерянный биткоин-кошелёк."
+    },
+    {
+      "appid": "5279840",
+      "name": "SCRAPSCRAP",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796702274",
+      "genres": [
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Вы — одинокий робот, оставленный убирать весь мусор человечества. Разбирайте мусор по частям и перерабатывайте его в инструменты, улучшения и команду роботов-помощников. Сложите мусор и верните планете чистоту в этой инкрементальной игре на физике. Играйте в одиночку или с 2 друзьями."
     }
   ]
 }
