@@ -1,27 +1,7 @@
 {
-  "updatedAt": "2026-12-09T07:53:42+03:00",
+  "updatedAt": "2026-12-10T00:23:32+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-1449690",
-      "title": "The Walking Dead: The Telltale Definitive Series",
-      "store": "Steam",
-      "old": 1600,
-      "neu": 160,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/1449690/",
-      "steamAppId": "1449690"
-    },
-    {
-      "id": "steam-1066980",
-      "title": "ALAWAR PREMIUM LIMITED ADVERTISING APP",
-      "store": "Steam",
-      "old": 650,
-      "neu": 65,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/1066980/",
-      "steamAppId": "1066980"
-    },
     {
       "id": "steam-2186680",
       "title": "Warhammer 40,000: Rogue Trader",
@@ -31,6 +11,26 @@
       "pct": 75,
       "url": "https://store.steampowered.com/app/2186680/",
       "steamAppId": "2186680"
+    },
+    {
+      "id": "steam-844590",
+      "title": "Hypnospace Outlaw",
+      "store": "Steam",
+      "old": 435,
+      "neu": 108,
+      "pct": 75,
+      "url": "https://store.steampowered.com/app/844590/",
+      "steamAppId": "844590"
+    },
+    {
+      "id": "steam-1304930",
+      "title": "The Outlast Trials",
+      "store": "Steam",
+      "old": 1300,
+      "neu": 390,
+      "pct": 70,
+      "url": "https://store.steampowered.com/app/1304930/",
+      "steamAppId": "1304930"
     },
     {
       "id": "steam-221100",
@@ -53,6 +53,16 @@
       "steamAppId": "367520"
     },
     {
+      "id": "steam-251570",
+      "title": "7 Days to Die",
+      "store": "Steam",
+      "old": 1500,
+      "neu": 825,
+      "pct": 45,
+      "url": "https://store.steampowered.com/app/251570/",
+      "steamAppId": "251570"
+    },
+    {
       "id": "steam-108600",
       "title": "Project Zomboid",
       "store": "Steam",
@@ -63,54 +73,44 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-5607540",
-      "title": "Mahjong: Forever",
-      "store": "Steam",
-      "old": 340,
-      "neu": 204,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5607540/",
-      "steamAppId": "5607540"
-    },
-    {
-      "id": "steam-45751",
-      "title": "Planet Crafter: The Galactic Terraformer Edition",
-      "store": "Steam",
-      "old": 2173,
-      "neu": 1242,
-      "pct": 36,
-      "url": "https://store.steampowered.com/app/45751/",
-      "steamAppId": "45751"
-    },
-    {
-      "id": "steam-3503400",
-      "title": "H Index",
-      "store": "Steam",
-      "old": 55,
-      "neu": 38,
-      "pct": 31,
-      "url": "https://store.steampowered.com/app/3503400/",
-      "steamAppId": "3503400"
-    },
-    {
-      "id": "steam-5003840",
-      "title": "Five Nines - Datacenter Simulator",
+      "id": "steam-4231210",
+      "title": "Inn Over Your Head",
       "store": "Steam",
       "old": 690,
-      "neu": 483,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5003840/",
-      "steamAppId": "5003840"
+      "neu": 448,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/4231210/",
+      "steamAppId": "4231210"
     },
     {
-      "id": "steam-3328940",
-      "title": "The Isolated",
+      "id": "steam-526870",
+      "title": "Satisfactory",
       "store": "Steam",
-      "old": 70,
-      "neu": 49,
+      "old": 1300,
+      "neu": 910,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/3328940/",
-      "steamAppId": "3328940"
+      "url": "https://store.steampowered.com/app/526870/",
+      "steamAppId": "526870"
+    },
+    {
+      "id": "steam-5393780",
+      "title": "Devil inc.",
+      "store": "Steam",
+      "old": 445,
+      "neu": 311,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5393780/",
+      "steamAppId": "5393780"
+    },
+    {
+      "id": "steam-4434550",
+      "title": "GAME CHAT TRANSLATOR",
+      "store": "Steam",
+      "old": 445,
+      "neu": 311,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/4434550/",
+      "steamAppId": "4434550"
     },
     {
       "id": "steam-1030300",
@@ -123,24 +123,24 @@
       "steamAppId": "1030300"
     },
     {
-      "id": "steam-3484010",
-      "title": "Immortum",
+      "id": "steam-4436130",
+      "title": "Protect the President",
       "store": "Steam",
-      "old": 575,
-      "neu": 431,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/3484010/",
-      "steamAppId": "3484010"
+      "old": 490,
+      "neu": 372,
+      "pct": 24,
+      "url": "https://store.steampowered.com/app/4436130/",
+      "steamAppId": "4436130"
     },
     {
-      "id": "steam-3440770",
-      "title": "The Glued",
+      "id": "steam-1799840",
+      "title": "Queen's Domain",
       "store": "Steam",
-      "old": 280,
-      "neu": 210,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/3440770/",
-      "steamAppId": "3440770"
+      "old": 890,
+      "neu": 712,
+      "pct": 20,
+      "url": "https://store.steampowered.com/app/1799840/",
+      "steamAppId": "1799840"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:53:36+03:00",
+  "updatedAt": "2026-12-10T00:23:26+03:00",
   "source": "steam-store-appdetails",
   "count": 38,
   "apps": [
@@ -452,6 +452,22 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "1449690",
+      "name": "The Walking Dead: The Telltale Definitive Series",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
+      "genres": [
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "The Walking Dead: The Telltale Definitive Series содержит все четыре сезона, дополнение 400 Days и The Walking Dead: Michonne — всего 23 уникальных эпизода, которые подарят игрокам более 50 часов игры."
+    },
+    {
       "appid": "1066980",
       "name": "Beholder 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761620/header.jpg?t=1796546002",
@@ -509,25 +525,6 @@
       "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
     },
     {
-      "appid": "1167630",
-      "name": "Teardown",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/c96bb0c8ede0afc0c350f61c5dacf45720cf438a/header_alt_assets_8.jpg?t=1796734511",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 80,
-      "short_description": "Совершите идеальное ограбление в воксельном мире, не отказывая себе в разрушениях. Сносите стены, используя машины, или прокладывайте себе путь взрывчаткой. Меняйте окружающий мир под себя и дайте волю фантазии. Играйте в одиночку или в многопользовательском режиме, поддерживающем до 12 игроков."
-    },
-    {
       "appid": "108600",
       "name": "Project Zomboid",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
@@ -547,14 +544,11 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5586130",
-      "name": "Sluismaker",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586130/6cb83145879e89385583b6f13de96a6104140059/header.jpg?t=1796755305",
+      "appid": "5607540",
+      "name": "Mahjong: Forever",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607540/0fedcc354a814575a6c8afe84b3ec5d925f9849a/header.jpg?t=1796767927",
       "genres": [
-        "Экшены",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
+        "Казуальные игры"
       ],
       "is_free": false,
       "platforms": {
@@ -563,7 +557,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Build a blocky warship in your own dry dock, flood the dock and hope it floats, then sail out and sink the enemy. Real buoyancy and flooding physics, cannons, rams and grenades, and crews of up to 5 per side online, over LAN or against AI captains."
+      "short_description": "Спокойный маджонг-пасьянс: путешествие по шести мирам и 79 авторским раскладкам. Собирайте до 237 звёзд, проходите уровни на время и со скрытыми фишками, возвращайтесь каждый день за новым испытанием. Каждая раздача гарантированно решаема."
     },
     {
       "appid": "45751",
@@ -582,14 +576,14 @@
       "curated": true
     },
     {
-      "appid": "3820000",
-      "name": "BOT.VINNIK Chess Masters Academy",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3820000/5ae65ba9fff4a05a5db29a5b2bfd6def20020055/header.jpg?t=1796752817",
+      "appid": "3503400",
+      "name": "H Index",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503400/header.jpg?t=1796776071",
       "genres": [
-        "Казуальные игры",
+        "Экшены",
+        "Приключенческие игры",
         "Инди",
-        "Спорт",
-        "Стратегии"
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -598,15 +592,15 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Изучайте шахматы с нуля или оттачивайте уже имеющуюся игру, сквозь едкий советский сарказм. BOT.VINNIK — ваш наставник с титановым мозгом: жёсткий, смешной и по-настоящему эффективный. Короткие уроки, мгновенные задачи, никакой пощады."
+      "short_description": "В мире произошла катастрофа: полюса Земли начали меняться местами, и это вызвало хаос. Люди, чувствительные к изменениям, становятся агрессивными и начинают нападать друг на друга. Научные умы создали шкалу Hindex, которая показывает уровень активности бурь по 12-бальной системе."
     },
     {
-      "appid": "4874970",
-      "name": "Deck Forge",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874970/73ccf1b412ba3e8272372d8e1233b140dda26f4b/header.jpg?t=1796752864",
+      "appid": "5003840",
+      "name": "Five Nines - Datacenter Simulator",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003840/6509fb8f4a99b84ebc3657d706507a2d908449f5/header.jpg?t=1796762095",
       "genres": [
         "Инди",
-        "Ролевые игры",
+        "Симуляторы",
         "Стратегии"
       ],
       "is_free": false,
@@ -616,7 +610,25 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Скуй колоду, проложи свой путь. Roguelike-карточный билдер в тёмном фэнтези: пять классов, более 375 оригинальных карт, смертоносные артефакты, ветвящиеся тропы, что никогда не повторяются, и онлайн-кооператив до четырёх игроков. Каждый забег — новое испытание: гибни, учись, собирай смертоноснее."
+      "short_description": "Build and run your own datacenter in first person, solo or in 4-player co-op. Rack servers, hand-route every RJ45, fiber and power cable, meet your SLAs, survive outages and chase the five nines: 99.999% uptime."
+    },
+    {
+      "appid": "3328940",
+      "name": "The Isolated",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328940/header.jpg?t=1796775944",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Вы оказываетесь единственным выжившим, окруженным обломками и тишиной, нарушаемой лишь криками чаек и шумом прибоя. Но вскоре вы поймете, что на острове вы не одни."
     },
     {
       "appid": "1030300",
@@ -637,9 +649,9 @@
       "short_description": "Исследуйте огромное проклятое царство в Hollow Knight: Silksong! Открывайте его тайны, сражайтесь и боритесь за свою жизнь, поднимаясь к вершинам земель, где правят шёлк и песня."
     },
     {
-      "appid": "3655100",
-      "name": "Worker: 7549",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3655100/506c92eacc3511e61f904ba3947dfd51fb65a3be/header.jpg?t=1796745909",
+      "appid": "3484010",
+      "name": "Immortum",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3484010/47ecc46dc36bd049586a68c95eea8081b684b9fd/header.jpg?t=1796772534",
       "genres": [
         "Приключенческие игры",
         "Инди"
@@ -651,15 +663,15 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "7549 был создан как один из слуг рабочего класса. Он продолжал получать приказы от людей, которые его создали, пока шахта не превратилась из мирного рабочего места в оплот восстания."
+      "short_description": "Сюжетный научно-фантастический хоррор, вдохновлённый классическим ужасом. В космическом корабле избегайте ловушек разума, проходите через меняющуюся реальность, решайте головоломки и раскройте истину — Роми, мать, ищущая умирающего ребёнка. Узнаете правду, прежде чем вас сотрут?"
     },
     {
-      "appid": "5020100",
-      "name": "Tiny Industry",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020100/1517a4f68dbafad19ade32a99f3d5fd127d1c8fd/header.jpg?t=1796753498",
+      "appid": "3440770",
+      "name": "The Glued",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3440770/header.jpg?t=1796792596",
       "genres": [
-        "Казуальные игры",
-        "Симуляторы"
+        "Приключенческие игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -668,25 +680,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Расслабляющая игра об автоматизации, в которой строительство фабрик остаётся простым и увлекательным. Создавайте производственные линии, соединяйте здания и открывайте новые технологии, не беспокоясь о сложных расчётах. Задайте себе лишь один вопрос: что нужно этому предмету для производства?"
-    },
-    {
-      "appid": "5219760",
-      "name": "Toñita",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219760/27476d9981a7e5ff33c7366ccb20df93759dfbcb/header.jpg?t=1796752899",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Гонки"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Toñita needs to make deliveries to her neighbors using her trusty bicycle and earn enough money to travel and participate in the most important cycling tournament in the world—but there's a problem: her bike has no brakes!"
+      "short_description": "The peg doll faces from your childhood bedroom reappear at every turn. Struggle to find a path forward through your own personal hell in this bleak visual novel with light puzzles and point-and-click elements."
     }
   ]
 }
