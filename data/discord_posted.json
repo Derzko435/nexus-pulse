@@ -1,29 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-09T15:03:21+03:00",
+ "updatedAt": "2026-12-10T00:23:56+03:00",
  "posted": {
   "news": [
-   "4b4d463e083e",
-   "d003be030ed8",
-   "8e113b20615d",
-   "35aea40cda1d",
-   "38837d05b1aa",
-   "f5367bfd1394",
-   "425f83ab04dc",
-   "abad1fc38a69",
-   "e5767d032bc3",
-   "f81b950a427c",
-   "2a94be48d67b",
-   "2b57f0fec6aa",
-   "4f8a363c272d",
-   "9c7ee2e479bb",
-   "a7e8d84764e0",
-   "32b04fca422e",
-   "d254b9d35b2d",
-   "c7b453b154c1",
-   "0b2be6825032",
-   "4389e8d93f6e",
-   "1edfaf5beb18",
    "aaf6d47e8a91",
    "d075008c66fa",
    "3ad25425762c",
@@ -502,7 +481,28 @@
    "f17f33e98ecc",
    "5185a4c73443",
    "baf4b3661c29",
-   "370fd0feaa5f"
+   "370fd0feaa5f",
+   "2abe1115d4d6",
+   "2b86ce10d7fc",
+   "9b6ddc8bc198",
+   "a5ae1c9042ad",
+   "b616ed259129",
+   "f1fae69f9f2c",
+   "19c148f3f06f",
+   "e41a321195bd",
+   "e40ed3d3cda7",
+   "1d320bb8b171",
+   "d577e701cec8",
+   "0d235d9e4d28",
+   "fabd638a3398",
+   "2adcc0c3a371",
+   "8663fea24ecc",
+   "9478d50f5c74",
+   "644007017879",
+   "0398f50ad3a8",
+   "9410e63bf7ac",
+   "69444554e08a",
+   "e0735bbe5c1d"
   ],
   "deals": [
    "steam-246420:90",
@@ -651,7 +651,8 @@
    "steam-546560:75",
    "steam-243970:75",
    "steam-367520:50",
-   "steam-1066980:90"
+   "steam-1066980:90",
+   "steam-844590:75"
   ],
   "freebies": [
    "epic-7ae00c3e89174012b175cc73b4737723:soon",
@@ -685,9 +686,6 @@
    "epic-72bd05148adb4e2cacb8b2efaa4c0297:now"
   ],
   "esports": [
-   "result:bo3-132268",
-   "result:bo3-132277",
-   "live:bo3-130794",
    "live:bo3-132278",
    "result:bo3-130801",
    "result:bo3-130796",
@@ -1184,7 +1182,10 @@
    "result:bo3-135378",
    "digest:2026-12-09",
    "live:bo3-135386",
-   "live:bo3-135654"
+   "live:bo3-135654",
+   "result:bo3-135386",
+   "result:bo3-135387",
+   "digest:2026-12-10"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1253,17 +1254,10 @@
    "rivals:2026-12-03",
    "rust:2026-12-03",
    "dota2:2026-12-08",
-   "helldivers2:2026-12-08"
+   "helldivers2:2026-12-08",
+   "lol:2026-12-08"
   ],
   "videos": [
-   "uKnGCEQeseU",
-   "eapXY1SlDrM",
-   "228B9kvO_G4",
-   "iEZUY04k3eQ",
-   "Ys5914f54mY",
-   "-_QdrD0_DUI",
-   "1S_rgL7Ypco",
-   "OdiUTh1YHuM",
    "KIbH58bFaJc",
    "61K7kbc_EEE",
    "enGnEY2-YTQ",
@@ -1755,7 +1749,15 @@
    "kLd9kBH1ReY",
    "k6bAjYY5iYg",
    "oVxp-WFBshk",
-   "lPWd5L0tmGs"
+   "lPWd5L0tmGs",
+   "K3MQVDd8PGM",
+   "xCSmvuFKgaM",
+   "4gMeIcHApfg",
+   "GRlgpMO5v50",
+   "K7rDWkvSMr0",
+   "Ctez5nji2to",
+   "4ioilpQwK68",
+   "XjdmuKkZpjM"
   ],
   "releases": [
    "week:2026-W39",
@@ -1884,14 +1886,17 @@
    "day:2026-12-08:4150720",
    "day:2026-12-08:x-palia-nintendo-switch-2",
    "day:2026-12-09:x-riders-republic",
-   "day:2026-12-09:3797790"
+   "day:2026-12-09:3797790",
+   "day:2026-12-10:x-arctic-eggs",
+   "day:2026-12-10:2828020",
+   "day:2026-12-10:3384600",
+   "day:2026-12-10:4452700"
   ],
   "gotd": [
    "gotd:2026-09-24"
   ]
  },
  "matchPings": [
-  "2026-12-07T16:44+03:00",
   "2026-12-09T15:03+03:00"
  ],
  "weekly": {
@@ -1914,8 +1919,8 @@
   }
  },
  "dealPosts": [
-  "2026-12-07T00:58+03:00",
   "2026-12-08T08:12+03:00",
-  "2026-12-08T21:49+03:00"
+  "2026-12-08T21:49+03:00",
+  "2026-12-10T00:23+03:00"
  ]
 }
