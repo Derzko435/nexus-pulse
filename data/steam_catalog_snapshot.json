@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:49:01+03:00",
+  "updatedAt": "2026-12-09T07:53:36+03:00",
   "source": "steam-store-appdetails",
   "count": 38,
   "apps": [
@@ -452,30 +452,12 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
-      "appid": "1449690",
-      "name": "The Walking Dead: The Telltale Definitive Series",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
+      "appid": "1066980",
+      "name": "Beholder 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761620/header.jpg?t=1796546002",
       "genres": [
-        "Приключенческие игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "The Walking Dead: The Telltale Definitive Series содержит все четыре сезона, дополнение 400 Days и The Walking Dead: Michonne — всего 23 уникальных эпизода, которые подарят игрокам более 50 часов игры."
-    },
-    {
-      "appid": "251570",
-      "name": "7 Days to Die",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
-      "genres": [
-        "Экшены",
         "Приключенческие игры",
         "Инди",
-        "Ролевые игры",
         "Симуляторы",
         "Стратегии"
       ],
@@ -485,19 +467,37 @@
         "mac": true,
         "linux": true
       },
-      "metacritic": null,
-      "short_description": "7 Days to Die — это единственная в своем роде игра с открытым миром, сочетающая в себе элементы шутера от первого лица, хоррора на выживание, защиты замка и ролевой игры. Приобретите изменившую жанр RPG-песочницу с выживанием среди зомби, которая задала тон другим похожим играм. Вас ждет Невезган!"
+      "metacritic": 76,
+      "short_description": "Вы стажёр Министерства тоталитарного государства. Плетите интриги, шпионьте за начальством и пробирайтесь сквозь бюрократию в погоне за повышением. Или восстаньте против системы и разоблачите правительство. Выбор только за вами!"
     },
     {
-      "appid": "505460",
-      "name": "Foxhole",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/3b4805691c442e4bd87a8437ee9e8e486274c29c/header_alt_assets_0.jpg?t=1793798545",
+      "appid": "2186680",
+      "name": "Warhammer 40,000: Rogue Trader",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
       "genres": [
         "Экшены",
+        "Приключенческие игры",
         "Инди",
-        "Многопользовательские игры",
         "Ролевые игры",
         "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Начните свое путешествие в первой cRPG в мрачной вселенной 41-го тысячелетия. Станьте Вольным Торговцем - наследником древней династии дерзких каперов, правящих собственной торговой империей и исследующих границы Империума с благословения Бога-Императора Человечества."
+    },
+    {
+      "appid": "221100",
+      "name": "DayZ",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Многопользовательские игры"
       ],
       "is_free": false,
       "platforms": {
@@ -506,7 +506,26 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Foxhole - это многопользовательская интерактивная игра, в ходе которой вы и сотни других игроков сможете влиять на ход постоянной онлайн-войны. Это потрясающая тактико-стратегическая игра. Каждое ваше действие вносит Каждое ваше действие может значительно повлиять на огромный мир, который находится в состоянии войны."
+      "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
+    },
+    {
+      "appid": "1167630",
+      "name": "Teardown",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/c96bb0c8ede0afc0c350f61c5dacf45720cf438a/header_alt_assets_8.jpg?t=1796734511",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 80,
+      "short_description": "Совершите идеальное ограбление в воксельном мире, не отказывая себе в разрушениях. Сносите стены, используя машины, или прокладывайте себе путь взрывчаткой. Меняйте окружающий мир под себя и дайте волю фантазии. Играйте в одиночку или в многопользовательском режиме, поддерживающем до 12 игроков."
     },
     {
       "appid": "108600",
@@ -528,30 +547,12 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "4452870",
-      "name": "Harukuru. - Spring has come true?",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452870/f46372d061ce1a395205b39eba5155dc6832e73d/header.jpg?t=1796691312",
+      "appid": "5586130",
+      "name": "Sluismaker",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586130/6cb83145879e89385583b6f13de96a6104140059/header.jpg?t=1796755305",
       "genres": [
-        "Приключенческие игры",
-        "Казуальные игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "A Certain Situation. Of course, even if I put it that way there’s no way I can explain the situation I’m in… Thus is the start of a story unlike any other about a guy and 4 girls and the daily life they find themselves in."
-    },
-    {
-      "appid": "686060",
-      "name": "Mewgenics",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg?t=1788661023",
-      "genres": [
-        "Приключенческие игры",
+        "Экшены",
         "Инди",
-        "Ролевые игры",
         "Симуляторы",
         "Стратегии"
       ],
@@ -561,15 +562,49 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": 88,
-      "short_description": "Соберите совершенную кошачью армию при помощи тактической селекции и отправьте её в смелые пошаговые бои. Множество способностей, предметов и манипуляций кошкогенами в игре создателей The Binding of Isaac и The End is Nigh."
+      "metacritic": null,
+      "short_description": "Build a blocky warship in your own dry dock, flood the dock and hope it floats, then sail out and sink the enemy. Real buoyancy and flooding physics, cannons, rams and grenades, and crews of up to 5 per side online, over LAN or against AI captains."
     },
     {
-      "appid": "5352940",
-      "name": "DUSKCRAWLER Minesweeper RPG",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352940/3d52d8b6a26bd6bf6b34d71fcf1b81730131c44c/header.jpg?t=1796702429",
+      "appid": "45751",
+      "name": "Steam App 45751",
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/45751/header.jpg",
+      "genres": [],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "",
+      "catalogId": null,
+      "curated": true
+    },
+    {
+      "appid": "3820000",
+      "name": "BOT.VINNIK Chess Masters Academy",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3820000/5ae65ba9fff4a05a5db29a5b2bfd6def20020055/header.jpg?t=1796752817",
       "genres": [
         "Казуальные игры",
+        "Инди",
+        "Спорт",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Изучайте шахматы с нуля или оттачивайте уже имеющуюся игру, сквозь едкий советский сарказм. BOT.VINNIK — ваш наставник с титановым мозгом: жёсткий, смешной и по-настоящему эффективный. Короткие уроки, мгновенные задачи, никакой пощады."
+    },
+    {
+      "appid": "4874970",
+      "name": "Deck Forge",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874970/73ccf1b412ba3e8272372d8e1233b140dda26f4b/header.jpg?t=1796752864",
+      "genres": [
         "Инди",
         "Ролевые игры",
         "Стратегии"
@@ -581,7 +616,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Персонаж идёт по открытым вами клеткам, а монстры движутся вместе с ним — «Сапёр × RPG в подземелье», которого так не хватало! Чистая логика, никакой удачи. Под клетками спрятаны золото, сундуки и предметы. Побеждайте монстров, копите золото и становитесь сильнее на пути к дну всех 150 уровней!"
+      "short_description": "Скуй колоду, проложи свой путь. Roguelike-карточный билдер в тёмном фэнтези: пять классов, более 375 оригинальных карт, смертоносные артефакты, ветвящиеся тропы, что никогда не повторяются, и онлайн-кооператив до четырёх игроков. Каждый забег — новое испытание: гибни, учись, собирай смертоноснее."
     },
     {
       "appid": "1030300",
@@ -602,97 +637,56 @@
       "short_description": "Исследуйте огромное проклятое царство в Hollow Knight: Silksong! Открывайте его тайны, сражайтесь и боритесь за свою жизнь, поднимаясь к вершинам земель, где правят шёлк и песня."
     },
     {
-      "appid": "2886090",
-      "name": "Novice Dungeon Master",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886090/3d27e6bac55937593196cb3851e1d32dd55fd28e/header_alt_assets_0.jpg?t=1796697595",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Симулятор управления подземельем в фэнтезийном мире искателей приключений. Станьте хозяином Подземелья для новичков. Популярное место для героев или смертельная ловушка, полная монстров? Выбор за вами. Но у каждого выбора есть цена. Какой финал ждёт ваше подземелье?"
-    },
-    {
-      "appid": "5137660",
-      "name": "Let's Play Catch!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137660/67a980237433cda5a9980d161ea0c779f1028ed3/header.jpg?t=1796698486",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Спорт"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Бросай арбузы и даже машины – больше 200 предметов для броска. Онлайн с друзьями — до 4 игроков. Зарабатывай очки в игре и собирай коллекцию в гаче. Кроме перекидки – 8 мини-игр, например Битва шариков и Скачки. Можно и одному против компьютера."
-    },
-    {
-      "appid": "1799840",
-      "name": "Queen's Domain",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1796296483",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 90,
-      "short_description": "Ретрофэнтезийная экшен-RPG с жестокими боями и упором на исследование мира. Отправьтесь на поиски своего отца, который исчез на таинственном острове Неасид, где силы зла набирают мощь, за каждым углом таится неизведанное, а пробуждение спящей королевы становится всё ближе..."
-    },
-    {
-      "appid": "4258930",
-      "name": "Modified Girl Eurie!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258930/e71048c946772fe4540ddbd0c575104454b84c60/header.jpg?t=1796691615",
-      "genres": [
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Modified Girl Eurie is dispatched to Tengetsu Town. Her mission is to rescue those who are powerless to fight and wipe out the monsters near the town."
-    },
-    {
-      "appid": "4080200",
-      "name": "Once Upon a Swagman",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080200/de3ffc2a2bdf0a258a574945bfc579c20dace865/header.jpg?t=1796684471",
+      "appid": "3655100",
+      "name": "Worker: 7549",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3655100/506c92eacc3511e61f904ba3947dfd51fb65a3be/header.jpg?t=1796745909",
       "genres": [
         "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "7549 был создан как один из слуг рабочего класса. Он продолжал получать приказы от людей, которые его создали, пока шахта не превратилась из мирного рабочего места в оплот восстания."
+    },
+    {
+      "appid": "5020100",
+      "name": "Tiny Industry",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020100/1517a4f68dbafad19ade32a99f3d5fd127d1c8fd/header.jpg?t=1796753498",
+      "genres": [
         "Казуальные игры",
-        "Инди",
-        "Ролевые игры",
         "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
+        "mac": false,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Расслабляющая игра на выживание: ты ставишь лагерь, рыбачишь и собираешь дары природы на пиксельном побережье. Тебя ждёт реалистичная симуляция прибрежного буша, ты услышишь звуки настоящего австралийского буша и узнаешь, что откроется в конце странствия."
+      "short_description": "Расслабляющая игра об автоматизации, в которой строительство фабрик остаётся простым и увлекательным. Создавайте производственные линии, соединяйте здания и открывайте новые технологии, не беспокоясь о сложных расчётах. Задайте себе лишь один вопрос: что нужно этому предмету для производства?"
+    },
+    {
+      "appid": "5219760",
+      "name": "Toñita",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219760/27476d9981a7e5ff33c7366ccb20df93759dfbcb/header.jpg?t=1796752899",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Гонки"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Toñita needs to make deliveries to her neighbors using her trusty bicycle and earn enough money to travel and participate in the most important cycling tournament in the world—but there's a problem: her bike has no brakes!"
     }
   ]
 }

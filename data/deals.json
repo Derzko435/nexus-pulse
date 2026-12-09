@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-08T21:49:07+03:00",
+  "updatedAt": "2026-12-09T07:53:42+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1449690",
+      "title": "The Walking Dead: The Telltale Definitive Series",
+      "store": "Steam",
+      "old": 1600,
+      "neu": 160,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1449690/",
+      "steamAppId": "1449690"
+    },
     {
       "id": "steam-1066980",
       "title": "ALAWAR PREMIUM LIMITED ADVERTISING APP",
@@ -33,16 +43,6 @@
       "steamAppId": "221100"
     },
     {
-      "id": "steam-1167630",
-      "title": "Teardown",
-      "store": "Steam",
-      "old": 1399,
-      "neu": 699,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/1167630/",
-      "steamAppId": "1167630"
-    },
-    {
       "id": "steam-367520",
       "title": "Hollow Knight",
       "store": "Steam",
@@ -63,14 +63,14 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-5586130",
-      "title": "Sluismaker",
+      "id": "steam-5607540",
+      "title": "Mahjong: Forever",
       "store": "Steam",
-      "old": 245,
-      "neu": 147,
+      "old": 340,
+      "neu": 204,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5586130/",
-      "steamAppId": "5586130"
+      "url": "https://store.steampowered.com/app/5607540/",
+      "steamAppId": "5607540"
     },
     {
       "id": "steam-45751",
@@ -83,24 +83,34 @@
       "steamAppId": "45751"
     },
     {
-      "id": "steam-3820000",
-      "title": "BOT.VINNIK Chess Masters Academy",
+      "id": "steam-3503400",
+      "title": "H Index",
       "store": "Steam",
-      "old": 690,
-      "neu": 448,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/3820000/",
-      "steamAppId": "3820000"
+      "old": 55,
+      "neu": 38,
+      "pct": 31,
+      "url": "https://store.steampowered.com/app/3503400/",
+      "steamAppId": "3503400"
     },
     {
-      "id": "steam-4874970",
-      "title": "Deck Forge",
+      "id": "steam-5003840",
+      "title": "Five Nines - Datacenter Simulator",
       "store": "Steam",
-      "old": 445,
-      "neu": 311,
+      "old": 690,
+      "neu": 483,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/4874970/",
-      "steamAppId": "4874970"
+      "url": "https://store.steampowered.com/app/5003840/",
+      "steamAppId": "5003840"
+    },
+    {
+      "id": "steam-3328940",
+      "title": "The Isolated",
+      "store": "Steam",
+      "old": 70,
+      "neu": 49,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/3328940/",
+      "steamAppId": "3328940"
     },
     {
       "id": "steam-1030300",
@@ -113,34 +123,24 @@
       "steamAppId": "1030300"
     },
     {
-      "id": "steam-3655100",
-      "title": "Worker: 7549",
+      "id": "steam-3484010",
+      "title": "Immortum",
       "store": "Steam",
-      "old": 360,
-      "neu": 270,
+      "old": 575,
+      "neu": 431,
       "pct": 25,
-      "url": "https://store.steampowered.com/app/3655100/",
-      "steamAppId": "3655100"
+      "url": "https://store.steampowered.com/app/3484010/",
+      "steamAppId": "3484010"
     },
     {
-      "id": "steam-5020100",
-      "title": "Tiny Industry",
+      "id": "steam-3440770",
+      "title": "The Glued",
       "store": "Steam",
-      "old": 320,
-      "neu": 240,
+      "old": 280,
+      "neu": 210,
       "pct": 25,
-      "url": "https://store.steampowered.com/app/5020100/",
-      "steamAppId": "5020100"
-    },
-    {
-      "id": "steam-5219760",
-      "title": "Toñita",
-      "store": "Steam",
-      "old": 170,
-      "neu": 127,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/5219760/",
-      "steamAppId": "5219760"
+      "url": "https://store.steampowered.com/app/3440770/",
+      "steamAppId": "3440770"
     }
   ]
 }
