@@ -1,52 +1,6 @@
 {
- "updatedAt": "2026-12-09T19:56:33+03:00",
+ "updatedAt": "2026-12-10T21:26:30+03:00",
  "items": [
-  {
-   "appid": "x-riders-republic",
-   "title": "Riders Republic",
-   "date": "2026-12-09",
-   "image": "https://upload.wikimedia.org/wikipedia/en/8/8d/Riders_Republic_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "desc": "Riders Republic — спортивная видеоигра 2021 года, разработанная Ubisoft Annecy и изданная Ubisoft. В игре игроки могут участвовать в четырех основных экстремальных видах спорта, таких как катание на горных велосипедах, катание на лыжах, сноуборде и полеты в вингсьюте, в открытом мире, объединяющем несколько локаций...",
-   "genres": [
-    "Гонки",
-    "Спорт"
-   ],
-   "platforms": [
-    "Switch"
-   ],
-   "stores": [],
-   "developer": "Ubisoft Annecy",
-   "price": "",
-   "url": "https://en.wikipedia.org/wiki/Riders_Republic",
-   "links": {
-    "wiki": "https://en.wikipedia.org/wiki/Riders_Republic"
-   },
-   "source": "wiki"
-  },
-  {
-   "appid": 3797790,
-   "title": "Ювелир Бездны",
-   "date": "2026-12-09",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796728665",
-   "desc": "Готический симулятор управления, действие которого происходит в подземном мегаполисе в викторианском стиле. Оценивайте сырьевые руды, ограняйте изысканные драгоценные камни и создавайте уникальные украшения для странных клиентов. Некоторые камни стоят целое состояние. Другие смотрят в ответ.",
-   "genres": [
-    "Инди",
-    "Ролевые игры",
-    "Симуляторы"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Light Worm",
-   "price": "",
-   "url": "https://store.steampowered.com/app/3797790/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/3797790/"
-   }
-  },
   {
    "appid": "x-arctic-eggs",
    "title": "Arctic Eggs",
@@ -68,30 +22,6 @@
     "wiki": "https://en.wikipedia.org/wiki/Arctic_Eggs"
    },
    "source": "wiki"
-  },
-  {
-   "appid": 2828020,
-   "title": "Citystate Metropolis",
-   "date": "2026-12-10",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796422819",
-   "desc": "Творческий, прагматичный и безграничный градостроительный симулятор. Спроектируйте шедевр городского дизайна, небольшой экологичный городок или футуристический мегаполис. Благодаря процедурной генерации зданий, зонированию без сетки и мощным инструментам редактора всё можно настроить: город — ваш.",
-   "genres": [
-    "Казуальные игры",
-    "Инди",
-    "Симуляторы"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Andy Sztark",
-   "price": "",
-   "url": "https://store.steampowered.com/app/2828020/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/2828020/"
-   }
   },
   {
    "appid": 3384600,
@@ -122,12 +52,12 @@
   },
   {
    "appid": 4452700,
-   "title": "STAGE TOUR",
+   "title": "Stage Tour",
    "date": "2026-12-10",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1796740266",
-   "desc": "Создайте свою группу, выходите на сцену и отправляйтесь в турне в Stage Tour, новой эволюции музыкальных ритм-игр. Слушайте более 90 официально лицензированных треков, разблокируйте более 180 аутентичных гитар Gibson®, Epiphone® и Kramer® и испытайте пять игровых режимов, включая совершенно новый режим рогалика Tour.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1796885758",
+   "desc": "Stage Tour — это ритм-игра, разработанная и изданная RedOctane Games для ПК, Xbox Series X/S, PlayStation 5 и Nintendo Switch 2, которая выступает духовным преемником Guitar Hero и Rock Band.\nПервоначально анонсированный к выпуску осенью 2026 года, Stage Tour был выпущен 10 декабря 2026 года.…",
    "genres": [
-    "Экшены"
+    "Ритм-игра"
    ],
    "platforms": [
     "PC",
@@ -136,16 +66,16 @@
     "Switch"
    ],
    "stores": [
-    "Steam",
-    "Epic"
+    "Steam"
    ],
    "developer": "RedOctane Games",
-   "price": "2898 руб.",
+   "price": "3220 руб.",
    "url": "https://store.steampowered.com/app/4452700/",
    "links": {
     "steam": "https://store.steampowered.com/app/4452700/",
-    "epic": "https://store.epicgames.com/ru/p/stagetour-ac5b2f"
-   }
+    "wiki": "https://en.wikipedia.org/wiki/Stage_Tour"
+   },
+   "source": "wiki"
   },
   {
    "appid": 5246700,
@@ -196,7 +126,7 @@
    "appid": 3216520,
    "title": "Sandcastle",
    "date": "2026-12-15",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg?t=1796490461",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg?t=1796897280",
    "desc": "Нежьтесь на солнце и стройте замок из песка на тропическом пляже. Ройте рвы, возводите стены и башни, украшайте своё творение веточками, камешками, раковинами и водорослями. Шёпот прибоя, барашки волн и успокаивающие цвета помогут расслабиться и погрузиться в процесс.",
    "genres": [
     "Казуальные игры",
@@ -460,7 +390,7 @@
     "Steam"
    ],
    "developer": "Grimlore Games",
-   "price": "1999 руб.",
+   "price": "1319 руб.",
    "url": "https://store.steampowered.com/app/1154030/",
    "links": {
     "steam": "https://store.steampowered.com/app/1154030/",
@@ -469,10 +399,38 @@
    "source": "wiki"
   },
   {
+   "appid": "x-storyteller-special",
+   "title": "Storyteller: Special Edition",
+   "date": "2027-01-20",
+   "image": "https://cdn1.epicgames.com/spt-assets/b77c9e9da5a445f4851c2b1f7fa9de24/storyteller-special-edition-9vz0w.jpg",
+   "desc": "Storyteller – знаменитая игра-головоломка о создании историй. Выбирайте название, обстоятельства действия и героев, а потом придумывайте подходящую историю. Играйте с сюжетами о любви, кознях, преступлениях, чудовищах, предательствах и многом другом!",
+   "genres": [
+    "Головоломка",
+    "Приключение"
+   ],
+   "platforms": [
+    "PC",
+    "PlayStation",
+    "Xbox",
+    "Switch"
+   ],
+   "stores": [
+    "Epic"
+   ],
+   "developer": "Daniel Benmergui",
+   "price": "",
+   "url": "https://store.epicgames.com/ru/p/storyteller-6b321a",
+   "links": {
+    "epic": "https://store.epicgames.com/ru/p/storyteller-6b321a",
+    "wiki": "https://en.wikipedia.org/wiki/Storyteller_%28video_game%29"
+   },
+   "source": "wiki"
+  },
+  {
    "appid": 3438920,
    "title": "VOID DIVER: Escape from the Abyss",
    "date": "2027-01-20",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438920/566f35d41371a2c6102fb92632edb430948aaa9a/header.jpg?t=1796289890",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438920/64beb7cf5a77d080f3409006c230365f4aaff3d5/header.jpg?t=1796900322",
    "desc": "Погрузитесь в город, поглощенный Бездной. Убивайте аберрации, собирайте артефакты и выживайте, пока не появится Дайвинг-будка. Ролевая игра с 2,5D-пиксельной графикой и возможностью совместной игры до 3 игроков. Управляйте антикварным магазином «БАЛУША» и раскройте тайны города.",
    "genres": [
     "Экшены",
@@ -640,7 +598,7 @@
    "appid": 2975260,
    "title": "PRISON OF HUSKS",
    "date": "2027-01-27",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975260/a2d7147668ccf811747a0d49e31127144c3e4b20/header.jpg?t=1795695898",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975260/a2d7147668ccf811747a0d49e31127144c3e4b20/header.jpg?t=1796843672",
    "desc": "Пробудитесь в теле куклы и отправляйтесь на поиски своей возлюбленной. В этой ностальгической игре, созданной по канонам серии Souls, вам предстоит исследовать нарисованный загробный мир: вас ждут богатые событиями уровни — связанные друг с другом, полные секретов и коротких путей.",
    "genres": [
     "Экшены",
@@ -840,10 +798,58 @@
    "source": "wiki"
   },
   {
+   "appid": 2365790,
+   "title": "Let's Build a Dungeon",
+   "date": "2027-02-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365790/571d930eb0c001f3ddf00b98978e1e2e0f64061a/header.jpg?t=1796896152",
+   "desc": "Управляйте студией по разработке игр и создайте лучшую MMORPG в мире. Нанимайте дизайнеров, программистов и тестеров! Создайте мир фэнтези для сотен виртуальных игроков. Если игра им наскучит, они отменят подписку, а ваши инвесторы придут по вашу голову! Вы и сами можете поиграть в свою игру.",
+   "genres": [
+    "Инди",
+    "Ролевые игры",
+    "Симуляторы"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Springloaded",
+   "price": "",
+   "url": "https://store.steampowered.com/app/2365790/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/2365790/"
+   }
+  },
+  {
+   "appid": 3895110,
+   "title": "The Road of Dust and Sorrow",
+   "date": "2027-02-19",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3895110/8b2f5aaa7e2a06ff809f055a399d03025d9a7adb/header.jpg?t=1794426365",
+   "desc": "«Дорога пыли и печали» — это напряженный сюжетный пиксельный хоррор, вдохновленный классикой 90-х. Выживите в мире, который пошел не так, и защитите самое главное: свою дочь.",
+   "genres": [
+    "Экшены",
+    "Приключенческие игры",
+    "Инди"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Painted Black Games",
+   "price": "",
+   "url": "https://store.steampowered.com/app/3895110/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/3895110/"
+   }
+  },
+  {
    "appid": 2769570,
    "title": "Fable",
    "date": "2027-02-23",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/d2ffd7e15a91f3e5485601d3d876988ba3a859d7/header.jpg?t=1796070095",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/d2ffd7e15a91f3e5485601d3d876988ba3a859d7/header.jpg?t=1796847027",
    "desc": "Fable — будущая компьютерная игра в жанре ролевого экшена, разрабатываемая Playground Games в сотрудничестве с Eidos Montreal и Blizzard Entertainment и издаваемая Xbox Game Studios. Игра станет перезапуском серии Fable и будет выпущена для Windows, Xbox Series X/S и PlayStation 5. Релиз игры…",
    "genres": [
     "Экшен-RPG"
@@ -1044,6 +1050,29 @@
     "wiki": "https://en.wikipedia.org/wiki/Super_Battle_Golf"
    },
    "source": "wiki"
+  },
+  {
+   "appid": 3211720,
+   "title": "Erosion",
+   "date": "2027-04-02",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211720/0015c8cda29ef3a45def0a8a5613b242e7097732/header.jpg?t=1796723930",
+   "desc": "Вашу дочь похитили. Каждая смерть стоит вам десяти лет жизни. В этом «рогалике» поступки меняют саму временную линию. Вступите в секту, угоните машину или играйте на чеддер. Вас ждут разрушаемые воксельные подземелья и более 100 видов оружия и способностей. Спасите ее, пока время на вашей стороне.",
+   "genres": [
+    "Экшены",
+    "Приключенческие игры"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Plot Twist",
+   "price": "",
+   "url": "https://store.steampowered.com/app/3211720/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/3211720/"
+   }
   },
   {
    "appid": 4354570,
