@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T21:23:29+03:00",
+ "updatedAt": "2026-12-10T21:58:54+03:00",
  "source": "bo3.gg",
  "matches": [
   {
@@ -10,7 +10,7 @@
    "teamB": "Team Liquid",
    "logoA": "https://files.bo3.gg/uploads/team/16676/image/webp-2738710d6606b200e541749870dd65a0.webp",
    "logoB": "https://files.bo3.gg/uploads/team/16721/image/webp-dad0330773871073290e08d7d5baa9dc.webp",
-   "scoreA": 0,
+   "scoreA": 1,
    "scoreB": 0,
    "bo": 3,
    "status": "live",
@@ -19,6 +19,32 @@
    "startsAt": "2026-12-10T21:00:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/dota2/matches/natus-vincere-dota2-vs-team-liquid-dota2-10-12-2026"
+  },
+  {
+   "id": "bo3-135785",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "LOUD",
+   "teamB": "Sentinels",
+   "logoA": "https://files.bo3.gg/uploads/team/6874/image/webp-d2c298a09e3bc0540c8f33699a94f4c7.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7346/image/webp-1ab70abaf5ccacb98dab3f97815f8562.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "live",
+   "event": "Red Bull Home Ground 2026",
+   "tier": "A",
+   "startsAt": "2026-12-10T21:00:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "vuAMo912m_w",
+     "lang": "en",
+     "official": false,
+     "label": "Group Stage Day 1 | Red Bull Home Ground World Final 2026"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/loud-vs-sentinels-10-12-2026"
   },
   {
    "id": "bo3-135784",
@@ -47,7 +73,7 @@
    "logoA": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
    "logoB": "https://files.bo3.gg/uploads/team/7323/image/webp-a6b33ebec05ea1ac47e1e6bea746bdfc.webp",
    "scoreA": 0,
-   "scoreB": 0,
+   "scoreB": 1,
    "bo": 3,
    "status": "live",
    "event": "Red Bull Home Ground 2026",
@@ -63,32 +89,6 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-g2-esports-10-12-2026"
-  },
-  {
-   "id": "bo3-135785",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "LOUD",
-   "teamB": "Sentinels",
-   "logoA": "https://files.bo3.gg/uploads/team/6874/image/webp-d2c298a09e3bc0540c8f33699a94f4c7.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7346/image/webp-1ab70abaf5ccacb98dab3f97815f8562.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-10T21:00:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "vuAMo912m_w",
-     "lang": "en",
-     "official": false,
-     "label": "Group Stage Day 1 | Red Bull Home Ground World Final 2026"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/loud-vs-sentinels-10-12-2026"
   },
   {
    "id": "bo3-135795",
