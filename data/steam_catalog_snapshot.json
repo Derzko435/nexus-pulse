@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:23:26+03:00",
+  "updatedAt": "2026-12-10T13:31:36+03:00",
   "source": "steam-store-appdetails",
   "count": 38,
   "apps": [
@@ -24,7 +24,7 @@
     {
       "appid": "570",
       "name": "Dota 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796325005",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
       "genres": [
         "Экшены",
         "Стратегии",
@@ -452,41 +452,6 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
-      "appid": "1449690",
-      "name": "The Walking Dead: The Telltale Definitive Series",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
-      "genres": [
-        "Приключенческие игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "The Walking Dead: The Telltale Definitive Series содержит все четыре сезона, дополнение 400 Days и The Walking Dead: Michonne — всего 23 уникальных эпизода, которые подарят игрокам более 50 часов игры."
-    },
-    {
-      "appid": "1066980",
-      "name": "Beholder 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761620/header.jpg?t=1796546002",
-      "genres": [
-        "Приключенческие игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": 76,
-      "short_description": "Вы стажёр Министерства тоталитарного государства. Плетите интриги, шпионьте за начальством и пробирайтесь сквозь бюрократию в погоне за повышением. Или восстаньте против системы и разоблачите правительство. Выбор только за вами!"
-    },
-    {
       "appid": "2186680",
       "name": "Warhammer 40,000: Rogue Trader",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
@@ -507,6 +472,40 @@
       "short_description": "Начните свое путешествие в первой cRPG в мрачной вселенной 41-го тысячелетия. Станьте Вольным Торговцем - наследником древней династии дерзких каперов, правящих собственной торговой империей и исследующих границы Империума с благословения Бога-Императора Человечества."
     },
     {
+      "appid": "844590",
+      "name": "Hypnospace Outlaw",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844590/header.jpg?t=1755257643",
+      "genres": [
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": 83,
+      "short_description": "Greetings Enforcer, and thank you for enlisting in the Hypnospace Patrol Department! As the world falls into its slumber, Hypnospace becomes a bustling global village. These virtual streets aren't going to police themselves!"
+    },
+    {
+      "appid": "1304930",
+      "name": "The Outlast Trials",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796657607",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
+    },
+    {
       "appid": "221100",
       "name": "DayZ",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
@@ -523,6 +522,27 @@
       },
       "metacritic": null,
       "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
+    },
+    {
+      "appid": "251570",
+      "name": "7 Days to Die",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "7 Days to Die — это единственная в своем роде игра с открытым миром, сочетающая в себе элементы шутера от первого лица, хоррора на выживание, защиты замка и ролевой игры. Приобретите изменившую жанр RPG-песочницу с выживанием среди зомби, которая задала тон другим похожим играм. Вас ждет Невезган!"
     },
     {
       "appid": "108600",
@@ -544,62 +564,10 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5607540",
-      "name": "Mahjong: Forever",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607540/0fedcc354a814575a6c8afe84b3ec5d925f9849a/header.jpg?t=1796767927",
+      "appid": "4231210",
+      "name": "Inn Over Your Head",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231210/450c154e896f301b207c81903d618149f0d116bf/header.jpg?t=1796835632",
       "genres": [
-        "Казуальные игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Спокойный маджонг-пасьянс: путешествие по шести мирам и 79 авторским раскладкам. Собирайте до 237 звёзд, проходите уровни на время и со скрытыми фишками, возвращайтесь каждый день за новым испытанием. Каждая раздача гарантированно решаема."
-    },
-    {
-      "appid": "45751",
-      "name": "Steam App 45751",
-      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/45751/header.jpg",
-      "genres": [],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "",
-      "catalogId": null,
-      "curated": true
-    },
-    {
-      "appid": "3503400",
-      "name": "H Index",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3503400/header.jpg?t=1796776071",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "В мире произошла катастрофа: полюса Земли начали меняться местами, и это вызвало хаос. Люди, чувствительные к изменениям, становятся агрессивными и начинают нападать друг на друга. Научные умы создали шкалу Hindex, которая показывает уровень активности бурь по 12-бальной системе."
-    },
-    {
-      "appid": "5003840",
-      "name": "Five Nines - Datacenter Simulator",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003840/6509fb8f4a99b84ebc3657d706507a2d908449f5/header.jpg?t=1796762095",
-      "genres": [
-        "Инди",
         "Симуляторы",
         "Стратегии"
       ],
@@ -610,16 +578,52 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Build and run your own datacenter in first person, solo or in 4-player co-op. Rack servers, hand-route every RJ45, fiber and power cable, meet your SLAs, survive outages and chase the five nines: 99.999% uptime."
+      "short_description": "Инкрементальная игра, где вы управляете таверной со смертельным секретом под ней. Подавайте эль, расширяйте таверну, копайте глубже в подземелье и заманивайте искателей приключений на их погибель неотразимыми сокровищами. Затем собирайте их души, чтобы начать всё заново. Готовы с головой уйти в свою таверну?"
     },
     {
-      "appid": "3328940",
-      "name": "The Isolated",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3328940/header.jpg?t=1796775944",
+      "appid": "526870",
+      "name": "Satisfactory",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
       "genres": [
-        "Экшены",
         "Приключенческие игры",
-        "Симуляторы"
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 91,
+      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
+    },
+    {
+      "appid": "5393780",
+      "name": "Devil inc.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393780/88ed623b5a50caae0c4f32678362428263146fc1/header.jpg?t=1796846923",
+      "genres": [
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Devil inc. — стратегия-симулятор противостояния добра и зла. Исследуй развитие цивилизаций, слабости общества и последствия своих решений. Наблюдай, как твой выбор меняет мир."
+    },
+    {
+      "appid": "4434550",
+      "name": "GAME CHAT TRANSLATOR",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4434550/246e5533b7192c5c4e08fb455cddf01dc52b057d/header.jpg?t=1796862413",
+      "genres": [
+        "Инди",
+        "Утилиты"
       ],
       "is_free": false,
       "platforms": {
@@ -628,7 +632,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Вы оказываетесь единственным выжившим, окруженным обломками и тишиной, нарушаемой лишь криками чаек и шумом прибоя. Но вскоре вы поймете, что на острове вы не одни."
+      "short_description": "Инструмент для игроков: играй онлайн с людьми из других стран, не зная их языка. Ты говоришь на своём, они слышат на своём. Их слова приходят к тебе голосом или субтитрами поверх игры. Переводит голосовой и текстовый чат в матчах и Discord твоей группы. 18 языков."
     },
     {
       "appid": "1030300",
@@ -649,29 +653,32 @@
       "short_description": "Исследуйте огромное проклятое царство в Hollow Knight: Silksong! Открывайте его тайны, сражайтесь и боритесь за свою жизнь, поднимаясь к вершинам земель, где правят шёлк и песня."
     },
     {
-      "appid": "3484010",
-      "name": "Immortum",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3484010/47ecc46dc36bd049586a68c95eea8081b684b9fd/header.jpg?t=1796772534",
+      "appid": "4436130",
+      "name": "Protect the President",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4436130/4a0708de23b9cbef7173a970a4b798bc29e713a3/header.jpg?t=1796845141",
       "genres": [
-        "Приключенческие игры",
-        "Инди"
+        "Экшены",
+        "Инди",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
+        "mac": true,
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Сюжетный научно-фантастический хоррор, вдохновлённый классическим ужасом. В космическом корабле избегайте ловушек разума, проходите через меняющуюся реальность, решайте головоломки и раскройте истину — Роми, мать, ищущая умирающего ребёнка. Узнаете правду, прежде чем вас сотрут?"
+      "short_description": "Ночной tower-defense с автобоем, где Президента нужно защитить любой ценой. Выбирайте карточки, чтобы развернуть оборону, переключайтесь на ночное видение или тепловизор, берите орудие под управление и стреляйте сами, а между забегами укрепляйте командование."
     },
     {
-      "appid": "3440770",
-      "name": "The Glued",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3440770/header.jpg?t=1796792596",
+      "appid": "1799840",
+      "name": "Queen's Domain",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1796296483",
       "genres": [
+        "Экшены",
         "Приключенческие игры",
-        "Инди"
+        "Инди",
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -679,8 +686,8 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": null,
-      "short_description": "The peg doll faces from your childhood bedroom reappear at every turn. Struggle to find a path forward through your own personal hell in this bleak visual novel with light puzzles and point-and-click elements."
+      "metacritic": 90,
+      "short_description": "Ретрофэнтезийная экшен-RPG с жестокими боями и упором на исследование мира. Отправьтесь на поиски своего отца, который исчез на таинственном острове Неасид, где силы зла набирают мощь, за каждым углом таится неизведанное, а пробуждение спящей королевы становится всё ближе..."
     }
   ]
 }

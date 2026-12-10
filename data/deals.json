@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-10T00:23:32+03:00",
+  "updatedAt": "2026-12-10T13:31:41+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1449690",
+      "title": "The Walking Dead: The Telltale Definitive Series",
+      "store": "Steam",
+      "old": 1600,
+      "neu": 160,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1449690/",
+      "steamAppId": "1449690"
+    },
     {
       "id": "steam-2186680",
       "title": "Warhammer 40,000: Rogue Trader",
@@ -23,14 +33,14 @@
       "steamAppId": "844590"
     },
     {
-      "id": "steam-1304930",
-      "title": "The Outlast Trials",
+      "id": "steam-275850",
+      "title": "No Man's Sky",
       "store": "Steam",
-      "old": 1300,
-      "neu": 390,
-      "pct": 70,
-      "url": "https://store.steampowered.com/app/1304930/",
-      "steamAppId": "1304930"
+      "old": 1900,
+      "neu": 760,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/275850/",
+      "steamAppId": "275850"
     },
     {
       "id": "steam-221100",
@@ -53,16 +63,6 @@
       "steamAppId": "367520"
     },
     {
-      "id": "steam-251570",
-      "title": "7 Days to Die",
-      "store": "Steam",
-      "old": 1500,
-      "neu": 825,
-      "pct": 45,
-      "url": "https://store.steampowered.com/app/251570/",
-      "steamAppId": "251570"
-    },
-    {
       "id": "steam-108600",
       "title": "Project Zomboid",
       "store": "Steam",
@@ -73,44 +73,44 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-4231210",
-      "title": "Inn Over Your Head",
+      "id": "steam-5090120",
+      "title": "NICO DRAW",
       "store": "Steam",
-      "old": 690,
-      "neu": 448,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/4231210/",
-      "steamAppId": "4231210"
+      "old": 195,
+      "neu": 117,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5090120/",
+      "steamAppId": "5090120"
     },
     {
-      "id": "steam-526870",
-      "title": "Satisfactory",
+      "id": "steam-5050000",
+      "title": "Raceway Sparks",
       "store": "Steam",
-      "old": 1300,
-      "neu": 910,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/526870/",
-      "steamAppId": "526870"
+      "old": 51,
+      "neu": 35,
+      "pct": 31,
+      "url": "https://store.steampowered.com/app/5050000/",
+      "steamAppId": "5050000"
     },
     {
-      "id": "steam-5393780",
-      "title": "Devil inc.",
+      "id": "steam-5574140",
+      "title": "Reverse TD",
       "store": "Steam",
-      "old": 445,
-      "neu": 311,
+      "old": 245,
+      "neu": 171,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/5393780/",
-      "steamAppId": "5393780"
+      "url": "https://store.steampowered.com/app/5574140/",
+      "steamAppId": "5574140"
     },
     {
-      "id": "steam-4434550",
-      "title": "GAME CHAT TRANSLATOR",
+      "id": "steam-5146330",
+      "title": "Fate Dungeon",
       "store": "Steam",
-      "old": 445,
-      "neu": 311,
+      "old": 195,
+      "neu": 136,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/4434550/",
-      "steamAppId": "4434550"
+      "url": "https://store.steampowered.com/app/5146330/",
+      "steamAppId": "5146330"
     },
     {
       "id": "steam-1030300",
@@ -123,24 +123,24 @@
       "steamAppId": "1030300"
     },
     {
-      "id": "steam-4436130",
-      "title": "Protect the President",
+      "id": "steam-4603100",
+      "title": "ASANA Visual Novel",
       "store": "Steam",
-      "old": 490,
-      "neu": 372,
-      "pct": 24,
-      "url": "https://store.steampowered.com/app/4436130/",
-      "steamAppId": "4436130"
+      "old": 350,
+      "neu": 262,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/4603100/",
+      "steamAppId": "4603100"
     },
     {
-      "id": "steam-1799840",
-      "title": "Queen's Domain",
+      "id": "steam-5275590",
+      "title": "Dirt Town",
       "store": "Steam",
-      "old": 890,
-      "neu": 712,
+      "old": 1150,
+      "neu": 920,
       "pct": 20,
-      "url": "https://store.steampowered.com/app/1799840/",
-      "steamAppId": "1799840"
+      "url": "https://store.steampowered.com/app/5275590/",
+      "steamAppId": "5275590"
     }
   ]
 }
