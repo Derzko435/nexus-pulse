@@ -1,20 +1,19 @@
 {
-  "updatedAt": "2026-12-04T00:38:15+03:00",
+  "updatedAt": "2026-12-11T08:59:38+03:00",
   "source": "epic-promotions-api+curated",
   "note": "Epic Free Games API (RU) + кураторский Steam/GOG/Prime (Amazon Luna).",
   "items": [
     {
-      "id": "epic-72bd05148adb4e2cacb8b2efaa4c0297",
+      "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
       "store": "Epic Games",
-      "title": "Strange Antiquities",
-      "until": "2026-12-10",
-      "claimUrl": "https://store.epicgames.com/ru/p/strange-antiquities-e37660",
-      "note": "Текущая раздача Epic",
-      "status": "now",
-      "startsAt": "2026-12-03T19:00:00+03:00",
-      "endsAt": "2026-12-10T19:00:00+03:00",
-      "price_rub": 539,
-      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
+      "title": "Mystery Game 2 - Holiday Sale 2026",
+      "until": "2026-12-18",
+      "claimUrl": "https://store.epicgames.com/ru/free-games",
+      "note": "Скоро бесплатно на Epic",
+      "status": "upcoming",
+      "startsAt": "2026-12-17T19:00:00+03:00",
+      "endsAt": "2026-12-18T19:00:00+03:00",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
     },
     {
       "id": "steam-f2p-always",

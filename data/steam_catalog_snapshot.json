@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:31:36+03:00",
+  "updatedAt": "2026-12-11T08:59:32+03:00",
   "source": "steam-store-appdetails",
   "count": 38,
   "apps": [
@@ -452,6 +452,22 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "1449690",
+      "name": "The Walking Dead: The Telltale Definitive Series",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
+      "genres": [
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "The Walking Dead: The Telltale Definitive Series содержит все четыре сезона, дополнение 400 Days и The Walking Dead: Michonne — всего 23 уникальных эпизода, которые подарят игрокам более 50 часов игры."
+    },
+    {
       "appid": "2186680",
       "name": "Warhammer 40,000: Rogue Trader",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
@@ -488,22 +504,21 @@
       "short_description": "Greetings Enforcer, and thank you for enlisting in the Hypnospace Patrol Department! As the world falls into its slumber, Hypnospace becomes a bustling global village. These virtual streets aren't going to police themselves!"
     },
     {
-      "appid": "1304930",
-      "name": "The Outlast Trials",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796657607",
+      "appid": "275850",
+      "name": "No Man's Sky",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
-        "Инди"
+        "Приключенческие игры"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": false
       },
-      "metacritic": null,
-      "short_description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
+      "metacritic": 61,
+      "short_description": "No Man's Sky является научно-фантастической игрой об исследованиях и выживании в бесконечной, процедурно генерируемой вселенной."
     },
     {
       "appid": "221100",
@@ -522,27 +537,6 @@
       },
       "metacritic": null,
       "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
-    },
-    {
-      "appid": "251570",
-      "name": "7 Days to Die",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "7 Days to Die — это единственная в своем роде игра с открытым миром, сочетающая в себе элементы шутера от первого лица, хоррора на выживание, защиты замка и ролевой игры. Приобретите изменившую жанр RPG-песочницу с выживанием среди зомби, которая задала тон другим похожим играм. Вас ждет Невезган!"
     },
     {
       "appid": "108600",
@@ -564,11 +558,45 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "4231210",
-      "name": "Inn Over Your Head",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231210/450c154e896f301b207c81903d618149f0d116bf/header.jpg?t=1796835632",
+      "appid": "5090120",
+      "name": "NICO DRAW",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5090120/c6a29ff2cf0237aa8563bb3d32b12852925dae9d/header.jpg?t=1796897911",
       "genres": [
-        "Симуляторы",
+        "Экшены"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Нарисуй героя ограниченным запасом чернил и пройди 45 уровней рисованного 2D-платформера с головоломками. Соло доступно; рекомендуем кооператив на 2–4 игроков (2 за одним ПК, до 4 по сети). Некоторые уровни сложны в одиночку."
+    },
+    {
+      "appid": "5050000",
+      "name": "Raceway Sparks",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050000/ba5ecec50b540b302f106a88476e1ad4110355ba/header.jpg?t=1796887042",
+      "genres": [
+        "Инди",
+        "Гонки",
+        "Спорт"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Гоночная игра в безумном мире с футуристическими автомобилями и ботами с искусственным интеллектом"
+    },
+    {
+      "appid": "5574140",
+      "name": "Reverse TD",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574140/d07e6482bca321ec4c48b8617515dcf1f6b9da43/header.jpg?t=1796898512",
+      "genres": [
+        "Инди",
         "Стратегии"
       ],
       "is_free": false,
@@ -578,52 +606,15 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Инкрементальная игра, где вы управляете таверной со смертельным секретом под ней. Подавайте эль, расширяйте таверну, копайте глубже в подземелье и заманивайте искателей приключений на их погибель неотразимыми сокровищами. Затем собирайте их души, чтобы начать всё заново. Готовы с головой уйти в свою таверну?"
+      "short_description": "Tower defense, где башни не стреляют по врагам, а усиливают твою армию. А ещё руны, карты с плюсами и минусами и постоянные улучшения между забегами. Кооператив до 4 игроков или режим «Каждый за себя» до 8 игроков."
     },
     {
-      "appid": "526870",
-      "name": "Satisfactory",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+      "appid": "5146330",
+      "name": "Fate Dungeon",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146330/39879a540ade70fbb3453c694d2e2a856da73f63/header.jpg?t=1796966453",
       "genres": [
         "Приключенческие игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 91,
-      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
-    },
-    {
-      "appid": "5393780",
-      "name": "Devil inc.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393780/88ed623b5a50caae0c4f32678362428263146fc1/header.jpg?t=1796846923",
-      "genres": [
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Devil inc. — стратегия-симулятор противостояния добра и зла. Исследуй развитие цивилизаций, слабости общества и последствия своих решений. Наблюдай, как твой выбор меняет мир."
-    },
-    {
-      "appid": "4434550",
-      "name": "GAME CHAT TRANSLATOR",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4434550/246e5533b7192c5c4e08fb455cddf01dc52b057d/header.jpg?t=1796862413",
-      "genres": [
-        "Инди",
-        "Утилиты"
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -632,7 +623,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Инструмент для игроков: играй онлайн с людьми из других стран, не зная их языка. Ты говоришь на своём, они слышат на своём. Их слова приходят к тебе голосом или субтитрами поверх игры. Переводит голосовой и текстовый чат в матчах и Discord твоей группы. 18 языков."
+      "short_description": "Fate Dungeon is a first-person Chinese folk horror Liar's Dice game with a single-player story mode and Steam 1v1 Friends Versus. Outbluff eerie rivals over poisoned wine, search a haunted manor for clues, and uncover a haunting truth—zero jumpscares, zero loud screams."
     },
     {
       "appid": "1030300",
@@ -653,13 +644,13 @@
       "short_description": "Исследуйте огромное проклятое царство в Hollow Knight: Silksong! Открывайте его тайны, сражайтесь и боритесь за свою жизнь, поднимаясь к вершинам земель, где правят шёлк и песня."
     },
     {
-      "appid": "4436130",
-      "name": "Protect the President",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4436130/4a0708de23b9cbef7173a970a4b798bc29e713a3/header.jpg?t=1796845141",
+      "appid": "4603100",
+      "name": "ASANA Visual Novel",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4603100/78b4c36bd96ae1770154069af660992bf5670eff/header.jpg?t=1796915468",
       "genres": [
-        "Экшены",
-        "Инди",
-        "Стратегии"
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -668,26 +659,25 @@
         "linux": true
       },
       "metacritic": null,
-      "short_description": "Ночной tower-defense с автобоем, где Президента нужно защитить любой ценой. Выбирайте карточки, чтобы развернуть оборону, переключайтесь на ночное видение или тепловизор, берите орудие под управление и стреляйте сами, а между забегами укрепляйте командование."
+      "short_description": "Ты — капитан. Корабельный кот не согласен. Он — N.E.K.O., богоподобный ИИ, и не запустит дрон, пока ты его не переспоришь. Доводы печатаешь сама. Научно-фантастическая визуальная новелла в жанре чёрной комедии. Где бы ты ни появилась, взрываются планеты. Эту тему он не обсуждает."
     },
     {
-      "appid": "1799840",
-      "name": "Queen's Domain",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1796296483",
+      "appid": "5275590",
+      "name": "Dirt Town",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
       "genres": [
-        "Экшены",
-        "Приключенческие игры",
         "Инди",
-        "Ролевые игры"
+        "Симуляторы",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": false
       },
-      "metacritic": 90,
-      "short_description": "Ретрофэнтезийная экшен-RPG с жестокими боями и упором на исследование мира. Отправьтесь на поиски своего отца, который исчез на таинственном острове Неасид, где силы зла набирают мощь, за каждым углом таится неизведанное, а пробуждение спящей королевы становится всё ближе..."
+      "metacritic": null,
+      "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players"
     }
   ]
 }
