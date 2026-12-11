@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-11T10:35:29+03:00",
+  "updatedAt": "2026-12-12T02:45:27+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1282100",
+      "title": "REMNANT II",
+      "store": "Steam",
+      "old": 2869,
+      "neu": 286,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1282100/",
+      "steamAppId": "1282100"
+    },
     {
       "id": "steam-361420",
       "title": "ASTRONEER",
@@ -11,16 +21,6 @@
       "pct": 90,
       "url": "https://store.steampowered.com/app/361420/",
       "steamAppId": "361420"
-    },
-    {
-      "id": "steam-333600",
-      "title": "NEKOPARA Vol. 1",
-      "store": "Steam",
-      "old": 385,
-      "neu": 115,
-      "pct": 70,
-      "url": "https://store.steampowered.com/app/333600/",
-      "steamAppId": "333600"
     },
     {
       "id": "steam-261550",
@@ -33,14 +33,14 @@
       "steamAppId": "261550"
     },
     {
-      "id": "steam-91583",
-      "title": "Gothic Franchise Bundle",
+      "id": "steam-636480",
+      "title": "Ravenfield",
       "store": "Steam",
-      "old": 7178,
-      "neu": 2239,
-      "pct": 59,
-      "url": "https://store.steampowered.com/app/91583/",
-      "steamAppId": "91583"
+      "old": 650,
+      "neu": 260,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/636480/",
+      "steamAppId": "636480"
     },
     {
       "id": "steam-1888160",
@@ -63,14 +63,14 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5316870",
-      "title": "Futa World: The Big-Cocked OL",
+      "id": "steam-367520",
+      "title": "Hollow Knight",
       "store": "Steam",
-      "old": 78,
-      "neu": 46,
-      "pct": 41,
-      "url": "https://store.steampowered.com/app/5316870/",
-      "steamAppId": "5316870"
+      "old": 550,
+      "neu": 275,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/367520/",
+      "steamAppId": "367520"
     },
     {
       "id": "steam-1297900",
@@ -93,14 +93,44 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-2288340",
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "id": "steam-5556120",
+      "title": "不動産王になろう",
       "store": "Steam",
-      "old": 4999,
-      "neu": 3499,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/2288340/",
-      "steamAppId": "2288340"
+      "old": 330,
+      "neu": 198,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5556120/",
+      "steamAppId": "5556120"
+    },
+    {
+      "id": "steam-5586370",
+      "title": "Strange Plains",
+      "store": "Steam",
+      "old": 245,
+      "neu": 147,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5586370/",
+      "steamAppId": "5586370"
+    },
+    {
+      "id": "steam-3241660",
+      "title": "R.E.P.O.",
+      "store": "Steam",
+      "old": 424,
+      "neu": 275,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/3241660/",
+      "steamAppId": "3241660"
+    },
+    {
+      "id": "steam-2663170",
+      "title": "Jolly Good: Tea and Scones",
+      "store": "Steam",
+      "old": 660,
+      "neu": 442,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/2663170/",
+      "steamAppId": "2663170"
     },
     {
       "id": "steam-3156770",
@@ -111,36 +141,6 @@
       "pct": 30,
       "url": "https://store.steampowered.com/app/3156770/",
       "steamAppId": "3156770"
-    },
-    {
-      "id": "steam-5367790",
-      "title": "STEEL WING: WEAVEBREAKER",
-      "store": "Steam",
-      "old": 840,
-      "neu": 588,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5367790/",
-      "steamAppId": "5367790"
-    },
-    {
-      "id": "steam-1030300",
-      "title": "Hollow Knight: Silksong",
-      "store": "Steam",
-      "old": 710,
-      "neu": 532,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/1030300/",
-      "steamAppId": "1030300"
-    },
-    {
-      "id": "steam-5129730",
-      "title": "家出少女といっしょ。～ダウナーゲーマーJKとイチャラブ同棲生活～",
-      "store": "Steam",
-      "old": 855,
-      "neu": 684,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/5129730/",
-      "steamAppId": "5129730"
     }
   ]
 }

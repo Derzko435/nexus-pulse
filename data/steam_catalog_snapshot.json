@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:35:23+03:00",
+  "updatedAt": "2026-12-12T02:45:22+03:00",
   "source": "steam-store-appdetails",
   "count": 38,
   "apps": [
@@ -488,7 +488,7 @@
     {
       "appid": "261550",
       "name": "Mount & Blade II: Bannerlord",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
       "genres": [
         "Экшены",
         "Инди",
@@ -596,23 +596,6 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5335860",
-      "name": "Onions are Life",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335860/502b603e4442d0c72e37790ce77b9f99ec740daa/header.jpg?t=1796968221",
-      "genres": [
-        "Казуальные игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "The greatest onion game you'll ever play! Plant onions, grow onions, harvest onions, love onions, become onions, in this incremental onion-farming sim!"
-    },
-    {
       "appid": "2288340",
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
@@ -631,7 +614,7 @@
     {
       "appid": "3156770",
       "name": "Witchfire",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796952743",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
       "genres": [
         "Экшены",
         "Ранний доступ"
@@ -665,7 +648,7 @@
     {
       "appid": "1030300",
       "name": "Hollow Knight: Silksong",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
       "genres": [
         "Экшены",
         "Приключенческие игры",
@@ -679,6 +662,23 @@
       },
       "metacritic": 90,
       "short_description": "Исследуйте огромное проклятое царство в Hollow Knight: Silksong! Открывайте его тайны, сражайтесь и боритесь за свою жизнь, поднимаясь к вершинам земель, где правят шёлк и песня."
+    },
+    {
+      "appid": "5129730",
+      "name": "家出少女といっしょ。～ダウナーゲーマーJKとイチャラブ同棲生活～",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129730/06db2074d80bae1fedf4cd50dfa313ecc5cdfafd/header.jpg?t=1796965219",
+      "genres": [
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Your cousin, a lowkey high school girl Hikariko, ran away from home and came to live with you! Have a chat, get lap pillows, sleep side-by-side! Enjoy a cool yet super sweet, affectionate yet nonchalant, lovey-dovey cohabit simulator with Hikariko♪"
     }
   ]
 }
