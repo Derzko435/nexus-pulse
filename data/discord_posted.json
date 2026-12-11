@@ -1,31 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-11T08:59:59+03:00",
+ "updatedAt": "2026-12-11T14:13:03+03:00",
  "posted": {
   "news": [
-   "25587d2eb806",
-   "a8133c83feb3",
-   "0d130d4910b1",
-   "204430fe734f",
-   "e506e80b2add",
-   "cf6d9f52ef1b",
-   "d98551364128",
-   "cbe811377295",
-   "7b16fa2303fa",
-   "e3308b315397",
-   "da4458f81af7",
-   "43579816d035",
-   "7a844a2a6a82",
-   "961551cc51aa",
-   "02357900e8b4",
-   "e3a11443f814",
-   "86c131bc030a",
-   "7bd37143994e",
-   "ea72c1ad413f",
-   "b0307cbdefaa",
-   "dc4b023da2c0",
-   "b531939e1535",
-   "93d04ce37aba",
    "af4033eccefb",
    "f02e32e40fc4",
    "85c08162852e",
@@ -502,7 +479,30 @@
    "02dd07d280f9",
    "31b6cf19ec70",
    "b12187b130a1",
-   "ac566aa787ec"
+   "ac566aa787ec",
+   "7fdb9a541926",
+   "bf93c05320d4",
+   "1ac3326777dd",
+   "aec468818c34",
+   "62f6af24dc04",
+   "ab71f36caf5c",
+   "b7104032258a",
+   "4c044258c91d",
+   "c022c7e97df8",
+   "8a89fff05ad3",
+   "59bbd065081d",
+   "930ec810003f",
+   "0a5ec480291c",
+   "22487ae8f3e9",
+   "2d96a000ca22",
+   "99e0834c7560",
+   "4a734c73260c",
+   "5b7446b640ce",
+   "290fc28365bb",
+   "4babcfab4464",
+   "4c4158a7a5cd",
+   "2e474a90b69a",
+   "a3d2b98e76a3"
   ],
   "deals": [
    "steam-246420:90",
@@ -691,10 +691,6 @@
    "epic-b5d4165634b946f2a40e5162a7b6288f:soon"
   ],
   "esports": [
-   "result:bo3-132152",
-   "result:bo3-130797",
-   "result:bo3-130795",
-   "result:bo3-130799",
    "live:bo3-130800",
    "result:bo3-132172",
    "result:bo3-132173",
@@ -1190,7 +1186,11 @@
    "result:bo3-134467",
    "result:bo3-135389",
    "result:bo3-134468",
-   "digest:2026-12-11"
+   "digest:2026-12-11",
+   "result:bo3-135391",
+   "live:bo3-134466",
+   "live:bo3-135679",
+   "live:bo3-135658"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1266,20 +1266,6 @@
    "helldivers2:2026-12-10"
   ],
   "videos": [
-   "PnYhNJtEtc8",
-   "1nrTXTkItjk",
-   "rXr5Cu6SIus",
-   "Pc_TiVKpOcw",
-   "AXV5clGMQYA",
-   "xDfP2DVtNI8",
-   "9OP6QcOf2P4",
-   "pG3v_8sbCe8",
-   "37kvk3ctUPU",
-   "w9_WAl4WCrM",
-   "ktr8ywWRdlc",
-   "Kp2ThVRcEok",
-   "Hhw5YxvloNE",
-   "tUzuII3Htug",
    "bxVx8AAkOno",
    "LFBNujtKgRg",
    "A9fifS608C8",
@@ -1765,7 +1751,21 @@
    "sNmju72eDKA",
    "z8AaYSWPUfo",
    "BRjaPm_MSh8",
-   "JAQS4UHoVgw"
+   "JAQS4UHoVgw",
+   "E2QTqYFP3_c",
+   "S2vLc--xeOM",
+   "LSYioXtnWmo",
+   "BkipNeYQitA",
+   "abNEWpZYOGc",
+   "ndjQ7H1lAgI",
+   "QE1aox9mc3k",
+   "OtEpPJTBTVQ",
+   "A3R3bxqp798",
+   "oWtHGZV5BxI",
+   "SUa-ixDWYDw",
+   "PtEco7MW4Lo",
+   "kJ6KhKotfuc",
+   "NKjMTKxrLCA"
   ],
   "releases": [
    "week:2026-W39",
@@ -1906,7 +1906,8 @@
  },
  "matchPings": [
   "2026-12-09T15:03+03:00",
-  "2026-12-10T21:30+03:00"
+  "2026-12-10T21:30+03:00",
+  "2026-12-11T14:13+03:00"
  ],
  "weekly": {
   "gamenight": {
