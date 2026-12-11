@@ -1,12 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-10T21:30:12+03:00",
+ "updatedAt": "2026-12-11T08:59:59+03:00",
  "posted": {
   "news": [
-   "075b16ae1fb3",
-   "35da58c07d55",
-   "25d78c722b95",
-   "d64d2faa5f18",
    "25587d2eb806",
    "a8133c83feb3",
    "0d130d4910b1",
@@ -502,7 +498,11 @@
    "65f9456f288f",
    "60337d563097",
    "835a43e00459",
-   "7508e74b4adc"
+   "7508e74b4adc",
+   "02dd07d280f9",
+   "31b6cf19ec70",
+   "b12187b130a1",
+   "ac566aa787ec"
   ],
   "deals": [
    "steam-246420:90",
@@ -652,7 +652,11 @@
    "steam-243970:75",
    "steam-367520:50",
    "steam-1066980:90",
-   "steam-844590:75"
+   "steam-844590:75",
+   "steam-1888160:50",
+   "steam-261550:60",
+   "steam-333600:70",
+   "steam-361420:90"
   ],
   "freebies": [
    "epic-7ae00c3e89174012b175cc73b4737723:soon",
@@ -683,10 +687,10 @@
    "epic-1f9a12b06b4f437790b6913ad136a08c:now",
    "epic-72bd05148adb4e2cacb8b2efaa4c0297:soon",
    "epic-0623017cf9f341efbe07557f46beb4e8:now",
-   "epic-72bd05148adb4e2cacb8b2efaa4c0297:now"
+   "epic-72bd05148adb4e2cacb8b2efaa4c0297:now",
+   "epic-b5d4165634b946f2a40e5162a7b6288f:soon"
   ],
   "esports": [
-   "result:bo3-130798",
    "result:bo3-132152",
    "result:bo3-130797",
    "result:bo3-130795",
@@ -1185,7 +1189,8 @@
    "result:bo3-135388",
    "result:bo3-134467",
    "result:bo3-135389",
-   "result:bo3-134468"
+   "result:bo3-134468",
+   "digest:2026-12-11"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1261,7 +1266,6 @@
    "helldivers2:2026-12-10"
   ],
   "videos": [
-   "jRskZbYd0So",
    "PnYhNJtEtc8",
    "1nrTXTkItjk",
    "rXr5Cu6SIus",
@@ -1760,7 +1764,8 @@
    "uzTB5rhqLl8",
    "sNmju72eDKA",
    "z8AaYSWPUfo",
-   "BRjaPm_MSh8"
+   "BRjaPm_MSh8",
+   "JAQS4UHoVgw"
   ],
   "releases": [
    "week:2026-W39",
@@ -1923,8 +1928,7 @@
   }
  },
  "dealPosts": [
-  "2026-12-08T08:12+03:00",
-  "2026-12-08T21:49+03:00",
-  "2026-12-10T00:23+03:00"
+  "2026-12-10T00:23+03:00",
+  "2026-12-11T08:59+03:00"
  ]
 }
