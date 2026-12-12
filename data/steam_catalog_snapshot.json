@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T02:45:22+03:00",
+  "updatedAt": "2026-12-12T17:56:13+03:00",
   "source": "steam-store-appdetails",
-  "count": 38,
+  "count": 36,
   "apps": [
     {
       "appid": "730",
@@ -469,23 +469,6 @@
       "short_description": "Меняйте новые странные миры и лепите их, как глину. Постройте базу, освойте управление ресурсами, автоматизируйте производственные линии и разгадайте тайны вселенной в одиночку или с друзьями."
     },
     {
-      "appid": "333600",
-      "name": "NEKOPARA Vol. 1",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333600/header.jpg?t=1656892670",
-      "genres": [
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "What's NEKOPARA? Why, it's a cat paradise! Kashou Minaduki, the son of a long line of Japanese confection makers moved out to open his own shop &quot;La Soleil&quot; as a patisserie."
-    },
-    {
       "appid": "261550",
       "name": "Mount & Blade II: Bannerlord",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
@@ -506,20 +489,22 @@
       "short_description": "Это стратегическая ролевая игра. Ваш персонаж будет плести интриги, заниматься ремеслами, торговать и воевать в огромной средневековой «песочнице». Командуйте воинами в режиме реального времени. Сражайтесь с видом от первого или третьего лица, осваивая интуитивно понятную систему боевых навыков."
     },
     {
-      "appid": "91583",
-      "name": "Steam App 91583",
-      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/91583/header.jpg",
-      "genres": [],
+      "appid": "636480",
+      "name": "Ravenfield",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/636480/header.jpg?t=1791381747",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Ранний доступ"
+      ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
+        "mac": true,
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "",
-      "catalogId": null,
-      "curated": true
+      "short_description": "Fight upon the Ravenfield together with your Eagle allies! Take down those pesky Ravens using helicopters, tanks, guns, and active ragdoll physics!"
     },
     {
       "appid": "252490",
@@ -540,24 +525,6 @@
       },
       "metacritic": 69,
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
-    },
-    {
-      "appid": "5316870",
-      "name": "Futa World: The Big-Cocked OL",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316870/215591368595eeadb61e63f2be55b7078e1f43f5/header.jpg?t=1796955022",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "В городе, где среди людей ходят футанари, желание — это бомба с часовым механизмом. Днем они обычные офисные работницы. Ночью они превращаются в зверей, одержимых бесконечным, раздувающимся голодом."
     },
     {
       "appid": "1297900",
@@ -596,11 +563,11 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "2288340",
-      "name": "ACE COMBAT 8: WINGS OF THEVE",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
+      "appid": "5556120",
+      "name": "不動産王になろう",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556120/c6c5e72636700174b81327f9d6570ce5791faebb/header.jpg?t=1797027784",
       "genres": [
-        "Экшены"
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -609,7 +576,60 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Займите свое место среди лучших пилотов. Примите участие в динамичных воздушных боях, где требуется мастерство и решимость, а мощное вооружение дает преимущество. Погрузитесь в кампанию, полную опасных миссий, непростых решений и личных историй отряда."
+      "short_description": "Развивайте свой бизнес на рынке недвижимости. Сравнивайте 300 объектов в трёх городах, собирайте арендную плату и управляйте кредитами по фиксированной ставке. Договаривайтесь с 20 соперницами и поднимайтесь в рейтинге по чистым активам."
+    },
+    {
+      "appid": "5586370",
+      "name": "Strange Plains",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586370/9d9c6db03e6e17fd84d610ac28fff8539a2d4ba9/header.jpg?t=1797012282",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Roam as a buffalo through seven strange eras in this single-player action roguelite. Graze to survive, restore the prairie, and protect a growing herd. Face hunters, cryptids and visitors from above, then carry your surviving family home to the Wallow."
+    },
+    {
+      "appid": "3241660",
+      "name": "R.E.P.O.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+      "genres": [
+        "Экшены",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
+    },
+    {
+      "appid": "2663170",
+      "name": "Jolly Good: Tea and Scones",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2663170/1d4342d777ee172b9949abbcb2f0ea023287a38e/header.jpg?t=1797023029",
+      "genres": [
+        "Приключенческие игры",
+        "Инди",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "In this comedy of manners, fix your family's problems by causing larger ones! Mischief, mix-ups, and bewilderingly urgent capers at your ancestral estate. An irresponsibly huge text-based interactive novel, millions of words and thousands of choices, without graphics or sound effects."
     },
     {
       "appid": "3156770",
@@ -627,58 +647,6 @@
       },
       "metacritic": null,
       "short_description": "Witchfire — это ролевой шутер от первого лица в мире темного фэнтези, в котором вы играете за нечестивого грешника, ставшего охотником на ведьм и отправляющегося в свою последнюю миссию, чтобы обрести спасение."
-    },
-    {
-      "appid": "5367790",
-      "name": "STEEL WING: WEAVEBREAKER",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367790/042851ef7c59ce54e7ba7ff39ddb65eb05fcd68a/header.jpg?t=1796951038",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "In 2091, the military AI Weave has taken the skies. Three pilots fight on three lanes at once — and back aboard the carrier, they share the hours away from the battlefield with you. Every word you say quietly changes where you stand with them."
-    },
-    {
-      "appid": "1030300",
-      "name": "Hollow Knight: Silksong",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": 90,
-      "short_description": "Исследуйте огромное проклятое царство в Hollow Knight: Silksong! Открывайте его тайны, сражайтесь и боритесь за свою жизнь, поднимаясь к вершинам земель, где правят шёлк и песня."
-    },
-    {
-      "appid": "5129730",
-      "name": "家出少女といっしょ。～ダウナーゲーマーJKとイチャラブ同棲生活～",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129730/06db2074d80bae1fedf4cd50dfa313ecc5cdfafd/header.jpg?t=1796965219",
-      "genres": [
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Your cousin, a lowkey high school girl Hikariko, ran away from home and came to live with you! Have a chat, get lap pillows, sleep side-by-side! Enjoy a cool yet super sweet, affectionate yet nonchalant, lovey-dovey cohabit simulator with Hikariko♪"
     }
   ]
 }
