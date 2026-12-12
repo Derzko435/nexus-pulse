@@ -1,17 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-12T21:29:21+03:00",
+ "updatedAt": "2026-12-13T01:47:28+03:00",
  "posted": {
   "news": [
-   "9f715548b228",
-   "89a25edb881e",
-   "744930cee2c1",
-   "9ef7674eb3d4",
-   "ba1f8d78d531",
-   "62e2777a0151",
-   "06a1ee7eb639",
-   "f1a09d2e3d0f",
-   "ffaa8e748476",
    "df1364bfac08",
    "aa0757742d7b",
    "aeea8291ea12",
@@ -502,7 +493,16 @@
    "a03ecf15a9f0",
    "e779aa19842d",
    "b2498a452eaf",
-   "aa9ee2dec6a5"
+   "aa9ee2dec6a5",
+   "107e509f192d",
+   "e7ecb78fb6bf",
+   "b4f8421320e6",
+   "09b542bd4a51",
+   "0d0632a7560f",
+   "89bd28fb8ccc",
+   "0dbc2e878773",
+   "231abd8d9dcb",
+   "413e88dc467e"
   ],
   "deals": [
    "steam-246420:90",
@@ -692,9 +692,6 @@
    "epic-b5d4165634b946f2a40e5162a7b6288f:soon"
   ],
   "esports": [
-   "result:bo3-132279",
-   "result:bo3-132176",
-   "result:bo3-132177",
    "result:bo3-130808",
    "result:bo3-132280",
    "result:bo3-132153",
@@ -1191,7 +1188,10 @@
    "result:bo3-134469",
    "result:bo3-135396",
    "live:bo3-135397",
-   "result:bo3-135394"
+   "result:bo3-135394",
+   "result:bo3-135397",
+   "live:bo3-135804",
+   "digest:2026-12-13"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1268,13 +1268,6 @@
    "apex:2026-12-11"
   ],
   "videos": [
-   "IyvqAS4QIq4",
-   "U3vfDjKSOKQ",
-   "7PLhEMgXdQs",
-   "4gLuiOwwAR4",
-   "HDO9OTNlptw",
-   "5xGsiOB2nc8",
-   "nMD6WHdV9ss",
    "_oWCZWKP_IU",
    "NVCyiNJqO1U",
    "uzAGtzL0-5Y",
@@ -1767,7 +1760,14 @@
    "WlP5FshC528",
    "FcEc58KJBBk",
    "aERkCPSFaW0",
-   "QmvVAtuFRTY"
+   "QmvVAtuFRTY",
+   "NhXZODldf8Q",
+   "R3JpzgKtuKQ",
+   "IY1xrx0Glug",
+   "8p0_ecECbI8",
+   "A2irdPhMUxQ",
+   "pTHKPJO3VBQ",
+   "r4hGJRSq5oo"
   ],
   "releases": [
    "week:2026-W39",
@@ -1907,7 +1907,6 @@
   ]
  },
  "matchPings": [
-  "2026-12-10T21:30+03:00",
   "2026-12-11T14:13+03:00",
   "2026-12-11T22:48+03:00",
   "2026-12-12T21:29+03:00"
@@ -1932,7 +1931,6 @@
   }
  },
  "dealPosts": [
-  "2026-12-10T00:23+03:00",
   "2026-12-11T08:59+03:00",
   "2026-12-12T02:45+03:00"
  ]
