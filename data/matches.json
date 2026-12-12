@@ -1,203 +1,7 @@
 {
- "updatedAt": "2026-12-11T22:42:58+03:00",
+ "updatedAt": "2026-12-12T09:11:13+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-135789",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Shopify Rebellion Black",
-   "teamB": "LOUD",
-   "logoA": "https://files.bo3.gg/uploads/team/6703/image/webp-5e9139313f6b470e1f45acd425fd77af.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6874/image/webp-d2c298a09e3bc0540c8f33699a94f4c7.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-11T21:00:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "N0S9zj9gBCw",
-     "lang": "en",
-     "official": true,
-     "label": "Red Bull Home Ground 2026 - Day 2 Stream C"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/shopify-rebellion-vs-loud-11-12-2026"
-  },
-  {
-   "id": "bo3-135799",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "ENVY",
-   "teamB": "YFP",
-   "logoA": "https://files.bo3.gg/uploads/team/7348/image/webp-2cfc6405da3ba515f20239b74c699e71.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
-   "scoreA": 0,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "live",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-11T21:00:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "PqMsZPmaRCc",
-     "lang": "en",
-     "official": true,
-     "label": "Red Bull Home Ground World Final - Day 2 Stream B"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/team-envy-vs-yfp-gaming-11-12-2026"
-  },
-  {
-   "id": "bo3-135394",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Natus Vincere",
-   "teamB": "DO KONCA",
-   "logoA": "https://files.bo3.gg/uploads/team/16676/image/webp-2738710d6606b200e541749870dd65a0.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-11T21:30:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/dota2/matches/natus-vincere-dota2-vs-do-konca-11-12-2026"
-  },
-  {
-   "id": "bo3-135801",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "T1",
-   "teamB": "Fnatic",
-   "logoA": "https://files.bo3.gg/uploads/team/7283/image/webp-b7659fc50c020d8e66081f8ed0767d52.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7324/image/webp-2e465885fc41de569616cfec94f5df0c.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-12T00:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/t1-vs-fnatic-1-11-12-2026"
-  },
-  {
-   "id": "bo3-135790",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "100 Thieves",
-   "teamB": "Sentinels",
-   "logoA": "https://files.bo3.gg/uploads/team/7298/image/webp-84f36fa520c3fb0bac0f97297ae2859e.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7346/image/webp-1ab70abaf5ccacb98dab3f97815f8562.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-12T00:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/100-thieves-1-vs-sentinels-11-12-2026"
-  },
-  {
-   "id": "bo3-135792",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "ZETA DIVISION",
-   "teamB": "LOUD",
-   "logoA": "https://files.bo3.gg/uploads/team/7030/image/webp-0522a905cf3b75308acfaf5c79494967.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6874/image/webp-d2c298a09e3bc0540c8f33699a94f4c7.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-12T03:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/zeta-division-vs-loud-12-12-2026"
-  },
-  {
-   "id": "bo3-135791",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Shopify Rebellion Black",
-   "teamB": "Sentinels",
-   "logoA": "https://files.bo3.gg/uploads/team/6703/image/webp-5e9139313f6b470e1f45acd425fd77af.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7346/image/webp-1ab70abaf5ccacb98dab3f97815f8562.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-12T03:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/shopify-rebellion-vs-sentinels-12-12-2026"
-  },
-  {
-   "id": "bo3-135802",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "ENVY",
-   "teamB": "G2 Esports",
-   "logoA": "https://files.bo3.gg/uploads/team/7348/image/webp-2cfc6405da3ba515f20239b74c699e71.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7323/image/webp-a6b33ebec05ea1ac47e1e6bea746bdfc.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-12T03:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/team-envy-vs-g2-esports-12-12-2026"
-  },
-  {
-   "id": "bo3-135793",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "ZETA DIVISION",
-   "teamB": "100 Thieves",
-   "logoA": "https://files.bo3.gg/uploads/team/7030/image/webp-0522a905cf3b75308acfaf5c79494967.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7298/image/webp-84f36fa520c3fb0bac0f97297ae2859e.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-12T06:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/zeta-division-vs-100-thieves-1-12-12-2026"
-  },
-  {
-   "id": "bo3-135803",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "T1",
-   "teamB": "YFP",
-   "logoA": "https://files.bo3.gg/uploads/team/7283/image/webp-b7659fc50c020d8e66081f8ed0767d52.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Red Bull Home Ground 2026",
-   "tier": "A",
-   "startsAt": "2026-12-12T06:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/t1-vs-yfp-gaming-12-12-2026"
-  },
   {
    "id": "bo3-135285",
    "game": "Valorant",
@@ -209,21 +13,46 @@
    "scoreA": 0,
    "scoreB": 0,
    "bo": 5,
-   "status": "upcoming",
+   "status": "live",
    "event": "VCT 2027: Pacific Kickoff: Japan - Qualifier Playoffs",
    "tier": "A",
-   "startsAt": "2026-12-12T08:00:00+03:00",
+   "startsAt": "2026-12-12T08:10:00+03:00",
    "streams": [
     {
-     "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
-     "official": true,
-     "label": "valorant",
-     "fallback": true
+     "type": "youtube",
+     "id": "klLTkpO52Bw",
+     "lang": "ja",
+     "official": false,
+     "label": "2027 VCT Pacific Kickoff Japan Qualifier - Finals - Grand Final"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/qt-dig-vs-murash-12-12-2026"
+  },
+  {
+   "id": "bo3-135659",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Fancy United",
+   "teamB": "Sharper Esports",
+   "logoA": "https://files.bo3.gg/uploads/team/6812/image/webp-6b17ed3382f0c6fd81841397379f634d.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7147/image/webp-1dfcd79ec0d647c916cf50175b7e5997.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 5,
+   "status": "upcoming",
+   "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "tier": "A",
+   "startsAt": "2026-12-12T11:00:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "kGuqjfR67sg",
+     "lang": "en",
+     "official": false,
+     "label": "2027 VCT Pacific Kickoff SEA Qualifier - Playoffs - Day 6"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/fancy-united-vs-sharper-esports-12-12-2026"
   },
   {
    "id": "bo3-134470",
@@ -251,6 +80,33 @@
     }
    ],
    "url": "https://bo3.gg/matches/g2-vs-natus-vincere-12-12-2026"
+  },
+  {
+   "id": "bo3-135680",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Leviatán",
+   "teamB": "All Gamers",
+   "logoA": "https://files.bo3.gg/uploads/team/7180/image/webp-0dea53216f7f047b0a1dd38ce83e48dd.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7194/image/webp-cfc58d1578d704e05731fde9726e7f0d.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 5,
+   "status": "upcoming",
+   "event": "VALORANT Radiant International Invitational 2026",
+   "tier": "A",
+   "startsAt": "2026-12-12T12:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/leviatan-esports-1-vs-all-gamers-12-12-2026"
   },
   {
    "id": "bo3-135395",
@@ -316,22 +172,215 @@
    "url": "https://bo3.gg/dota2/matches/team-yandex-vs-team-liquid-dota2-12-12-2026"
   },
   {
-   "id": "bo3-135800",
+   "id": "bo3-135804",
    "game": "Valorant",
    "gameKey": "valorant",
-   "teamA": "Fnatic",
-   "teamB": "G2 Esports",
-   "logoA": "https://files.bo3.gg/uploads/team/7324/image/webp-2e465885fc41de569616cfec94f5df0c.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7323/image/webp-a6b33ebec05ea1ac47e1e6bea746bdfc.webp",
-   "scoreA": 2,
+   "teamA": "LOUD",
+   "teamB": "ENVY",
+   "logoA": "https://files.bo3.gg/uploads/team/6874/image/webp-d2c298a09e3bc0540c8f33699a94f4c7.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7348/image/webp-2cfc6405da3ba515f20239b74c699e71.webp",
+   "scoreA": 0,
    "scoreB": 0,
+   "bo": 1,
+   "status": "upcoming",
+   "event": "Red Bull Home Ground 2026",
+   "tier": "A",
+   "startsAt": "2026-12-13T01:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/valorant/matches/loud-vs-team-envy-12-12-2026"
+  },
+  {
+   "id": "bo3-135805",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "G2 Esports",
+   "teamB": "ZETA DIVISION",
+   "logoA": "https://files.bo3.gg/uploads/team/7323/image/webp-a6b33ebec05ea1ac47e1e6bea746bdfc.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7030/image/webp-0522a905cf3b75308acfaf5c79494967.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 1,
+   "status": "upcoming",
+   "event": "Red Bull Home Ground 2026",
+   "tier": "A",
+   "startsAt": "2026-12-13T02:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/valorant/matches/g2-esports-vs-zeta-division-12-12-2026"
+  },
+  {
+   "id": "bo3-135719",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "9z Team",
+   "teamB": "Leones",
+   "logoA": "https://files.bo3.gg/uploads/team/7200/image/webp-e758c4164c376651a87677ee94c45933.webp",
+   "logoB": "",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 5,
+   "status": "upcoming",
+   "event": "VCT 2027: Americas Kickoff - LATAM Final",
+   "tier": "A",
+   "startsAt": "2026-12-16T23:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant",
+     "lang": "en",
+     "official": true,
+     "label": "valorant",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/9z-team-vs-leones-16-12-2026"
+  },
+  {
+   "id": "bo3-135793",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "ZETA DIVISION",
+   "teamB": "100 Thieves",
+   "logoA": "https://files.bo3.gg/uploads/team/7030/image/webp-0522a905cf3b75308acfaf5c79494967.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7298/image/webp-84f36fa520c3fb0bac0f97297ae2859e.webp",
+   "scoreA": 2,
+   "scoreB": 1,
    "bo": 3,
    "status": "finished",
    "event": "Red Bull Home Ground 2026",
    "tier": "A",
-   "startsAt": "2026-12-11T21:00:00+03:00",
+   "startsAt": "2026-12-12T04:10:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "PqMsZPmaRCc",
+     "lang": "en",
+     "official": true,
+     "label": "Red Bull Home Ground World Final - Day 2 Stream B"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/zeta-division-vs-100-thieves-1-12-12-2026"
+  },
+  {
+   "id": "bo3-135803",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "T1",
+   "teamB": "YFP",
+   "logoA": "https://files.bo3.gg/uploads/team/7283/image/webp-b7659fc50c020d8e66081f8ed0767d52.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
+   "scoreA": 2,
+   "scoreB": 1,
+   "bo": 3,
+   "status": "finished",
+   "event": "Red Bull Home Ground 2026",
+   "tier": "A",
+   "startsAt": "2026-12-12T03:20:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "DO4lM5szHYk",
+     "lang": "en",
+     "official": false,
+     "label": "Group Stage Day 2 | Red Bull Home Ground World Final 2026"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/t1-vs-yfp-gaming-12-12-2026"
+  },
+  {
+   "id": "bo3-135802",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "ENVY",
+   "teamB": "G2 Esports",
+   "logoA": "https://files.bo3.gg/uploads/team/7348/image/webp-2cfc6405da3ba515f20239b74c699e71.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7323/image/webp-a6b33ebec05ea1ac47e1e6bea746bdfc.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "Red Bull Home Ground 2026",
+   "tier": "A",
+   "startsAt": "2026-12-12T01:50:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "PqMsZPmaRCc",
+     "lang": "en",
+     "official": true,
+     "label": "Red Bull Home Ground World Final - Day 2 Stream B"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/team-envy-vs-g2-esports-11-12-2026"
+  },
+  {
+   "id": "bo3-135791",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Shopify Rebellion Black",
+   "teamB": "Sentinels",
+   "logoA": "https://files.bo3.gg/uploads/team/6703/image/webp-5e9139313f6b470e1f45acd425fd77af.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7346/image/webp-1ab70abaf5ccacb98dab3f97815f8562.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "Red Bull Home Ground 2026",
+   "tier": "A",
+   "startsAt": "2026-12-12T01:40:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "N0S9zj9gBCw",
+     "lang": "en",
+     "official": true,
+     "label": "Red Bull Home Ground 2026 - Day 2 Stream C"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/shopify-rebellion-vs-sentinels-11-12-2026"
+  },
+  {
+   "id": "bo3-135792",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "ZETA DIVISION",
+   "teamB": "LOUD",
+   "logoA": "https://files.bo3.gg/uploads/team/7030/image/webp-0522a905cf3b75308acfaf5c79494967.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/6874/image/webp-d2c298a09e3bc0540c8f33699a94f4c7.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "Red Bull Home Ground 2026",
+   "tier": "A",
+   "startsAt": "2026-12-12T01:00:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "PqMsZPmaRCc",
+     "lang": "en",
+     "official": true,
+     "label": "Red Bull Home Ground World Final - Day 2 Stream B"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/zeta-division-vs-loud-11-12-2026"
+  },
+  {
+   "id": "bo3-135394",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Natus Vincere",
+   "teamB": "DO KONCA",
+   "logoA": "https://files.bo3.gg/uploads/team/16676/image/webp-2738710d6606b200e541749870dd65a0.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-11T21:30:00+03:00",
    "streams": [],
-   "url": "https://bo3.gg/valorant/matches/fnatic-1-vs-g2-esports-11-12-2026"
+   "url": "https://bo3.gg/dota2/matches/natus-vincere-dota2-vs-do-konca-11-12-2026"
   },
   {
    "id": "bo3-135393",
@@ -417,32 +466,6 @@
    "url": "https://bo3.gg/dota2/matches/do-konca-vs-xtreme-gaming-dota2-11-12-2026"
   },
   {
-   "id": "bo3-135658",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "GODX",
-   "teamB": "Sharper Esports",
-   "logoA": "https://files.bo3.gg/uploads/team/25743/image/webp-fc1ca8a0bd4dccaaf100a4f25a90d9c0.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7147/image/webp-1dfcd79ec0d647c916cf50175b7e5997.webp",
-   "scoreA": 1,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-11T13:50:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "KBumqKT7Ct8",
-     "lang": "en",
-     "official": false,
-     "label": "2027 VCT Pacific Kickoff SEA Qualifier - Playoffs - Day 5"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/godx-vs-sharper-esports-11-12-2026"
-  },
-  {
    "id": "bo3-134466",
    "game": "CS2",
    "gameKey": "cs2",
@@ -488,84 +511,6 @@
     }
    ],
    "url": "https://bo3.gg/matches/1w-team-vs-vitality-11-12-2026"
-  },
-  {
-   "id": "bo3-135679",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "All Gamers",
-   "teamB": "Team Vitality",
-   "logoA": "https://files.bo3.gg/uploads/team/7194/image/webp-cfc58d1578d704e05731fde9726e7f0d.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7254/image/webp-846a1a854b768a066e986fc99c45cf39.webp",
-   "scoreA": 3,
-   "scoreB": 2,
-   "bo": 5,
-   "status": "finished",
-   "event": "VALORANT Radiant International Invitational 2026",
-   "tier": "A",
-   "startsAt": "2026-12-11T12:00:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "Q4oRZd-kbjY",
-     "lang": "zh",
-     "official": false,
-     "label": "AG vs VIT - Day 5 - 2026 VALORANT Radiant International Invitational"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/all-gamers-vs-team-vitality-11-12-2026"
-  },
-  {
-   "id": "bo3-135657",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Xipto Esports",
-   "teamB": "Fancy United",
-   "logoA": "https://files.bo3.gg/uploads/team/10410/image/webp-3f1b2a54f8629e91e86d76a663d622d9.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6812/image/webp-6b17ed3382f0c6fd81841397379f634d.webp",
-   "scoreA": 2,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-11T11:10:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "KBumqKT7Ct8",
-     "lang": "en",
-     "official": false,
-     "label": "2027 VCT Pacific Kickoff SEA Qualifier - Playoffs - Day 5"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/xipto-esports-vs-fancy-united-11-12-2026"
-  },
-  {
-   "id": "bo3-135284",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "MURASH GAMING",
-   "teamB": "SCARZ",
-   "logoA": "https://files.bo3.gg/uploads/team/6388/image/webp-0438f452feacf2a06c0123f98668e715.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6442/image/webp-2c0b273e1dede3053d5004ceac6fca57.webp",
-   "scoreA": 2,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Pacific Kickoff: Japan - Qualifier Playoffs",
-   "tier": "A",
-   "startsAt": "2026-12-11T10:10:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "K1haixf-sGs",
-     "lang": "ja",
-     "official": false,
-     "label": "2027 VCT Pacific Kickoff Japan Qualifier - Finals - Upper Final / Lower Final"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/murash-vs-scarz-11-12-2026"
   },
   {
    "id": "bo3-135391",
@@ -673,53 +618,6 @@
    "url": "https://bo3.gg/matches/fut-cs2-vs-natus-vincere-10-12-2026"
   },
   {
-   "id": "bo3-135389",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Team Liquid",
-   "teamB": "LGD Gaming",
-   "logoA": "https://files.bo3.gg/uploads/team/16721/image/webp-dad0330773871073290e08d7d5baa9dc.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/16711/image/webp-d9e05f029b2d1655b3bdb967f5b6f62a.webp",
-   "scoreA": 2,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "finished",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-10T14:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "sysman_",
-     "lang": "ru",
-     "official": true,
-     "label": "sysman_"
-    },
-    {
-     "type": "twitch",
-     "channel": "esl_dota2",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_maincast",
-     "lang": "uk",
-     "official": true,
-     "label": "dota2_maincast"
-    },
-    {
-     "type": "twitch",
-     "channel": "just_ns",
-     "lang": "ru",
-     "official": false,
-     "label": "just_ns"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/team-liquid-dota2-vs-lgd-gaming-dota2-10-12-2026"
-  },
-  {
    "id": "bo3-134467",
    "game": "CS2",
    "gameKey": "cs2",
@@ -802,6 +700,17 @@
    "url": "https://bo3.gg/valorant/tournaments/vct-2027-pacific-kickoff-japan-qualifier-playoffs"
   },
   {
+   "name": "VCT 2027: Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "tier": "A",
+   "prize": null,
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "status": "current",
+   "url": "https://bo3.gg/valorant/tournaments/vct-2027-pacific-kickoff-southeast-asia-qualifier-playoffs"
+  },
+  {
    "name": "Red Bull Home Ground 2026",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -811,6 +720,28 @@
    "end": "2026-12-14",
    "status": "current",
    "url": "https://bo3.gg/valorant/tournaments/red-bull-home-ground-2026"
+  },
+  {
+   "name": "VALORANT Radiant International Invitational 2026",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "tier": "A",
+   "prize": 0,
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "status": "current",
+   "url": "https://bo3.gg/valorant/tournaments/valorant-radiant-international-invitational-2026"
+  },
+  {
+   "name": "VCT 2027: Americas Kickoff - LATAM Final",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "tier": "A",
+   "prize": null,
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "status": "upcoming",
+   "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-latam-final"
   },
   {
    "name": "VCT 2027: Pacific Kickoff",
@@ -910,39 +841,6 @@
    "end": "2027-01-31",
    "status": "upcoming",
    "url": "https://bo3.gg/dota2/tournaments/dreamleague-season-31"
-  },
-  {
-   "name": "Intel Extreme Masters Kraków 2027",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "tier": "S",
-   "prize": 1250000,
-   "start": "2027-01-27",
-   "end": "2027-02-07",
-   "status": "upcoming",
-   "url": "https://bo3.gg/tournaments/intel-extreme-masters-krakow-2027"
-  },
-  {
-   "name": "PGL Cluj-Napoca 2027",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "tier": "S",
-   "prize": 1000000,
-   "start": "2027-02-11",
-   "end": "2027-02-21",
-   "status": "upcoming",
-   "url": "https://bo3.gg/tournaments/pgl-cluj-napoca-2027"
-  },
-  {
-   "name": "First Stand 2027",
-   "game": "LoL",
-   "gameKey": "lol",
-   "tier": "S",
-   "prize": null,
-   "start": "2027-03-01",
-   "end": "2027-03-31",
-   "status": "upcoming",
-   "url": "https://bo3.gg/lol/tournaments/first-stand-2027"
   }
  ]
 }
