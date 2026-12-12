@@ -1,54 +1,7 @@
 {
- "updatedAt": "2026-12-12T21:23:22+03:00",
+ "updatedAt": "2026-12-13T01:46:21+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-135397",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "DO KONCA",
-   "teamB": "1w Team",
-   "logoA": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/15038/image/webp-9df00f89ea17c5d1512eff71fcbce70f.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "live",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-12T21:20:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2"
-    },
-    {
-     "type": "youtube",
-     "id": "IY1xrx0Glug",
-     "lang": "en",
-     "official": true,
-     "label": "ESL Dota 2"
-    },
-    {
-     "type": "kick",
-     "channel": "gorgc",
-     "lang": "en",
-     "official": true,
-     "label": "gorgc"
-    },
-    {
-     "type": "twitch",
-     "channel": "dota2_maincast",
-     "lang": "uk",
-     "official": true,
-     "label": "dota2_maincast"
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/do-konca-vs-1win-dota2-12-12-2026"
-  },
   {
    "id": "bo3-135804",
    "game": "Valorant",
@@ -60,11 +13,19 @@
    "scoreA": 0,
    "scoreB": 0,
    "bo": 1,
-   "status": "upcoming",
+   "status": "live",
    "event": "Red Bull Home Ground 2026",
    "tier": "A",
-   "startsAt": "2026-12-13T01:00:00+03:00",
-   "streams": [],
+   "startsAt": "2026-12-13T01:15:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "BoxO-giXsSg",
+     "lang": "en",
+     "official": false,
+     "label": "Playoffs | Red Bull Home Ground World Final 2026"
+    }
+   ],
    "url": "https://bo3.gg/valorant/matches/loud-vs-team-envy-12-12-2026"
   },
   {
@@ -82,7 +43,15 @@
    "event": "Red Bull Home Ground 2026",
    "tier": "A",
    "startsAt": "2026-12-13T02:00:00+03:00",
-   "streams": [],
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "BoxO-giXsSg",
+     "lang": "en",
+     "official": false,
+     "label": "Playoffs | Red Bull Home Ground World Final 2026"
+    }
+   ],
    "url": "https://bo3.gg/valorant/matches/g2-esports-vs-zeta-division-12-12-2026"
   },
   {
@@ -106,8 +75,28 @@
      "channel": "pgl",
      "lang": "en",
      "official": true,
-     "label": "pgl",
-     "fallback": true
+     "label": "pgl"
+    },
+    {
+     "type": "twitch",
+     "channel": "trottah",
+     "lang": "en",
+     "official": true,
+     "label": "trottah"
+    },
+    {
+     "type": "kick",
+     "channel": "pgl",
+     "lang": "en",
+     "official": true,
+     "label": "pgl"
+    },
+    {
+     "type": "twitch",
+     "channel": "cs2_maincast",
+     "lang": "uk",
+     "official": true,
+     "label": "cs2_maincast"
     }
    ],
    "url": "https://bo3.gg/matches/g2-vs-1w-team-13-12-2026"
@@ -167,6 +156,24 @@
    "url": "https://bo3.gg/matches/natus-vincere-vs-furia-13-12-2026"
   },
   {
+   "id": "bo3-135398",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Team Liquid",
+   "teamB": "1w Team",
+   "logoA": "https://files.bo3.gg/uploads/team/16721/image/webp-dad0330773871073290e08d7d5baa9dc.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/15038/image/webp-9df00f89ea17c5d1512eff71fcbce70f.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-13T14:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/team-liquid-dota2-vs-1win-dota2-13-12-2026"
+  },
+  {
    "id": "bo3-135719",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -219,6 +226,53 @@
     }
    ],
    "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-elevate-vlr-17-12-2026"
+  },
+  {
+   "id": "bo3-135397",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "DO KONCA",
+   "teamB": "1w Team",
+   "logoA": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/15038/image/webp-9df00f89ea17c5d1512eff71fcbce70f.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "DreamLeague Season 30",
+   "tier": "S",
+   "startsAt": "2026-12-12T21:20:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "esl_dota2",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2"
+    },
+    {
+     "type": "youtube",
+     "id": "IY1xrx0Glug",
+     "lang": "en",
+     "official": true,
+     "label": "ESL Dota 2"
+    },
+    {
+     "type": "kick",
+     "channel": "gorgc",
+     "lang": "en",
+     "official": true,
+     "label": "gorgc"
+    },
+    {
+     "type": "twitch",
+     "channel": "dota2_maincast",
+     "lang": "uk",
+     "official": true,
+     "label": "dota2_maincast"
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/do-konca-vs-1win-dota2-12-12-2026"
   },
   {
    "id": "bo3-135396",
@@ -641,24 +695,6 @@
     }
    ],
    "url": "https://bo3.gg/matches/furia-vs-spirit-11-12-2026"
-  },
-  {
-   "id": "bo3-135392",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Xtreme Gaming",
-   "teamB": "DO KONCA",
-   "logoA": "https://files.bo3.gg/uploads/team/15776/image/webp-10e9cfcdcbb4a0192c4b328975ad6292.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25700/image/webp-5cf16cbb4a04ab7b1f3e8158ec335d56.webp",
-   "scoreA": 0,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "DreamLeague Season 30",
-   "tier": "S",
-   "startsAt": "2026-12-11T14:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/dota2/matches/do-konca-vs-xtreme-gaming-dota2-11-12-2026"
   },
   {
    "id": "bo3-134466",
