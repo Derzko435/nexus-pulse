@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:56:19+03:00",
+  "updatedAt": "2026-12-13T09:31:11+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -13,6 +13,16 @@
       "steamAppId": "361420"
     },
     {
+      "id": "steam-1309710",
+      "title": "The Stone of Madness",
+      "store": "Steam",
+      "old": 1100,
+      "neu": 275,
+      "pct": 75,
+      "url": "https://store.steampowered.com/app/1309710/",
+      "steamAppId": "1309710"
+    },
+    {
       "id": "steam-261550",
       "title": "Mount & Blade II: Bannerlord",
       "store": "Steam",
@@ -21,16 +31,6 @@
       "pct": 60,
       "url": "https://store.steampowered.com/app/261550/",
       "steamAppId": "261550"
-    },
-    {
-      "id": "steam-636480",
-      "title": "Ravenfield",
-      "store": "Steam",
-      "old": 650,
-      "neu": 260,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/636480/",
-      "steamAppId": "636480"
     },
     {
       "id": "steam-252490",
@@ -53,6 +53,16 @@
       "steamAppId": "367520"
     },
     {
+      "id": "steam-5648870",
+      "title": "HOLE.",
+      "store": "Steam",
+      "old": 64,
+      "neu": 38,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5648870/",
+      "steamAppId": "5648870"
+    },
+    {
       "id": "steam-1297900",
       "title": "Gothic 1 Remake",
       "store": "Steam",
@@ -73,44 +83,14 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-5116290",
-      "title": "AeonDeck",
+      "id": "steam-5578850",
+      "title": "Rizz The Goth Girl 🖤🔞",
       "store": "Steam",
-      "old": 855,
-      "neu": 513,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5116290/",
-      "steamAppId": "5116290"
-    },
-    {
-      "id": "steam-2971390",
-      "title": "Roll Five",
-      "store": "Steam",
-      "old": 420,
-      "neu": 252,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/2971390/",
-      "steamAppId": "2971390"
-    },
-    {
-      "id": "steam-5423650",
-      "title": "九幽卷",
-      "store": "Steam",
-      "old": 280,
-      "neu": 168,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5423650/",
-      "steamAppId": "5423650"
-    },
-    {
-      "id": "steam-5361240",
-      "title": "SMASH EDEN",
-      "store": "Steam",
-      "old": 245,
-      "neu": 147,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5361240/",
-      "steamAppId": "5361240"
+      "old": 556,
+      "neu": 339,
+      "pct": 39,
+      "url": "https://store.steampowered.com/app/5578850/",
+      "steamAppId": "5578850"
     },
     {
       "id": "steam-4157840",
@@ -133,14 +113,34 @@
       "steamAppId": "3241660"
     },
     {
-      "id": "steam-5167150",
-      "title": "Super Marble Machine",
+      "id": "steam-5493110",
+      "title": "PewPew Live 2",
       "store": "Steam",
-      "old": 170,
-      "neu": 113,
-      "pct": 34,
-      "url": "https://store.steampowered.com/app/5167150/",
-      "steamAppId": "5167150"
+      "old": 320,
+      "neu": 208,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/5493110/",
+      "steamAppId": "5493110"
+    },
+    {
+      "id": "steam-3156770",
+      "title": "Witchfire",
+      "store": "Steam",
+      "old": 1699,
+      "neu": 1189,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/3156770/",
+      "steamAppId": "3156770"
+    },
+    {
+      "id": "steam-4294030",
+      "title": "Tavernia",
+      "store": "Steam",
+      "old": 320,
+      "neu": 224,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/4294030/",
+      "steamAppId": "4294030"
     }
   ]
 }

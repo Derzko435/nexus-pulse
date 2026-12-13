@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T17:56:13+03:00",
+  "updatedAt": "2026-12-13T09:31:06+03:00",
   "source": "steam-store-appdetails",
-  "count": 36,
+  "count": 38,
   "apps": [
     {
       "appid": "730",
@@ -563,11 +563,12 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5556120",
-      "name": "不動産王になろう",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556120/c6c5e72636700174b81327f9d6570ce5791faebb/header.jpg?t=1797027784",
+      "appid": "5116290",
+      "name": "AeonDeck",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116290/2ea50c6ab918d8293c08a3c5175d5199925046cc/header.jpg?t=1797049277",
       "genres": [
-        "Симуляторы"
+        "Работа со звуком",
+        "Утилиты"
       ],
       "is_free": false,
       "platforms": {
@@ -576,25 +577,76 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Развивайте свой бизнес на рынке недвижимости. Сравнивайте 300 объектов в трёх городах, собирайте арендную плату и управляйте кредитами по фиксированной ставке. Договаривайтесь с 20 соперницами и поднимайтесь в рейтинге по чистым активам."
+      "short_description": "Take control of Windows audio and system actions with AeonDeck. A lightweight command mixer featuring per-app routing, customizable macro and endpoint shortcuts, dynamic tray gestures, and seamless Serial/LAN synchronization for DIY hardware faders."
     },
     {
-      "appid": "5586370",
-      "name": "Strange Plains",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586370/9d9c6db03e6e17fd84d610ac28fff8539a2d4ba9/header.jpg?t=1797012282",
+      "appid": "2971390",
+      "name": "Roll Five",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971390/header.jpg?t=1797073232",
+      "genres": [
+        "Казуальные игры",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Roll Five is a thrilling dice-based roguelike. Explore a medieval fantasy map packed with deadly dangers, compose overpowered dice figures, and use your absurd luck to deal shocking damage to monsters until you free Fortuna."
+    },
+    {
+      "appid": "5423650",
+      "name": "九幽卷",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423650/21925d1901f8dcb86c178255fa2989a0efd60c3d/header.jpg?t=1797041037",
+      "genres": [
+        "Приключенческие игры",
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "An ink-wash roguelike deckbuilder with five modes: a 20-floor run, a story mode, Challenge, a Daily Arena and the brand-new Duel, where both sides plan three moves in secret and guess where the other will play. Your enemies play cards too. Five heroes, 454 cards to build with."
+    },
+    {
+      "appid": "5361240",
+      "name": "SMASH EDEN",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361240/ac22da31c23bad92226a666bf9f6c6f7994ea12a/header.jpg?t=1797129925",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
-        "Инди"
+        "Инди",
+        "Спорт"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "В SMASH EDEN всё просто: разбей барьер и забей мяч в пролом. Не нужно крушить всё — один удар может перевернуть матч. Поколениями эта игра определяла, кому достанется трон королевства Eden. Теперь король мёртв, и восемь придворных мастеров мяча вступают в борьбу за престол."
+    },
+    {
+      "appid": "4157840",
+      "name": "Chuzzle 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4157840/d0586aec91caedb64ae8eab97a4c82d2e734fbcb/header.jpg?t=1797076468",
+      "genres": [
+        "Казуальные игры"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
         "mac": true,
-        "linux": false
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Roam as a buffalo through seven strange eras in this single-player action roguelite. Graze to survive, restore the prairie, and protect a growing herd. Face hunters, cryptids and visitors from above, then carry your surviving family home to the Wallow."
+      "short_description": "Slide and match colorful chuzzles, put three together, and watch them sneeze, shiver and explode with delight! But watch out for locks and other dangers as you take on dozens of Chuzzle challenges in your quest to funkify the universe!"
     },
     {
       "appid": "3241660",
@@ -614,30 +666,12 @@
       "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
     },
     {
-      "appid": "2663170",
-      "name": "Jolly Good: Tea and Scones",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2663170/1d4342d777ee172b9949abbcb2f0ea023287a38e/header.jpg?t=1797023029",
+      "appid": "5167150",
+      "name": "Super Marble Machine",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167150/387562fc78f396494f30aa701ca7de8452332669/header.jpg?t=1797041041",
       "genres": [
-        "Приключенческие игры",
-        "Инди",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "In this comedy of manners, fix your family's problems by causing larger ones! Mischief, mix-ups, and bewilderingly urgent capers at your ancestral estate. An irresponsibly huge text-based interactive novel, millions of words and thousands of choices, without graphics or sound effects."
-    },
-    {
-      "appid": "3156770",
-      "name": "Witchfire",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
-      "genres": [
-        "Экшены",
-        "Ранний доступ"
+        "Казуальные игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -646,7 +680,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Witchfire — это ролевой шутер от первого лица в мире темного фэнтези, в котором вы играете за нечестивого грешника, ставшего охотником на ведьм и отправляющегося в свою последнюю миссию, чтобы обрести спасение."
+      "short_description": "Super Marble Machine is a marble-shooting Roguelite. Collect unique Marble Cores, customize your own marble board, and combine different items and marbles to create powerful builds and chase massive scores! Forget your worries, fire away, and challenge your high score!"
     }
   ]
 }
