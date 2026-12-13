@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-13T09:31:11+03:00",
+  "updatedAt": "2026-12-14T02:55:24+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1282100",
+      "title": "REMNANT II",
+      "store": "Steam",
+      "old": 2869,
+      "neu": 286,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1282100/",
+      "steamAppId": "1282100"
+    },
     {
       "id": "steam-361420",
       "title": "ASTRONEER",
@@ -13,24 +23,24 @@
       "steamAppId": "361420"
     },
     {
-      "id": "steam-1309710",
-      "title": "The Stone of Madness",
+      "id": "steam-681280",
+      "title": "Descenders",
       "store": "Steam",
-      "old": 1100,
-      "neu": 275,
+      "old": 459,
+      "neu": 114,
       "pct": 75,
-      "url": "https://store.steampowered.com/app/1309710/",
-      "steamAppId": "1309710"
+      "url": "https://store.steampowered.com/app/681280/",
+      "steamAppId": "681280"
     },
     {
-      "id": "steam-261550",
-      "title": "Mount & Blade II: Bannerlord",
+      "id": "steam-1925530",
+      "title": "Medusa Frontier",
       "store": "Steam",
-      "old": 2799,
-      "neu": 1119,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/261550/",
-      "steamAppId": "261550"
+      "old": 99,
+      "neu": 49,
+      "pct": 51,
+      "url": "https://store.steampowered.com/app/1925530/",
+      "steamAppId": "1925530"
     },
     {
       "id": "steam-252490",
@@ -53,16 +63,6 @@
       "steamAppId": "367520"
     },
     {
-      "id": "steam-5648870",
-      "title": "HOLE.",
-      "store": "Steam",
-      "old": 64,
-      "neu": 38,
-      "pct": 41,
-      "url": "https://store.steampowered.com/app/5648870/",
-      "steamAppId": "5648870"
-    },
-    {
       "id": "steam-1297900",
       "title": "Gothic 1 Remake",
       "store": "Steam",
@@ -83,24 +83,34 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-5578850",
-      "title": "Rizz The Goth Girl 🖤🔞",
+      "id": "steam-5557100",
+      "title": "フィルネティアの魔法雑貨店",
       "store": "Steam",
-      "old": 556,
-      "neu": 339,
-      "pct": 39,
-      "url": "https://store.steampowered.com/app/5578850/",
-      "steamAppId": "5578850"
+      "old": 360,
+      "neu": 216,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5557100/",
+      "steamAppId": "5557100"
     },
     {
-      "id": "steam-4157840",
-      "title": "Chuzzle 2",
+      "id": "steam-5540650",
+      "title": "Охота на Лис",
       "store": "Steam",
-      "old": 690,
-      "neu": 448,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/4157840/",
-      "steamAppId": "4157840"
+      "old": 149,
+      "neu": 89,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5540650/",
+      "steamAppId": "5540650"
+    },
+    {
+      "id": "steam-3079720",
+      "title": "Wonderful Handhelds",
+      "store": "Steam",
+      "old": 99,
+      "neu": 59,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/3079720/",
+      "steamAppId": "3079720"
     },
     {
       "id": "steam-3241660",
@@ -113,16 +123,6 @@
       "steamAppId": "3241660"
     },
     {
-      "id": "steam-5493110",
-      "title": "PewPew Live 2",
-      "store": "Steam",
-      "old": 320,
-      "neu": 208,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/5493110/",
-      "steamAppId": "5493110"
-    },
-    {
       "id": "steam-3156770",
       "title": "Witchfire",
       "store": "Steam",
@@ -133,14 +133,14 @@
       "steamAppId": "3156770"
     },
     {
-      "id": "steam-4294030",
-      "title": "Tavernia",
+      "id": "steam-526870",
+      "title": "Satisfactory",
       "store": "Steam",
-      "old": 320,
-      "neu": 224,
+      "old": 1300,
+      "neu": 910,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/4294030/",
-      "steamAppId": "4294030"
+      "url": "https://store.steampowered.com/app/526870/",
+      "steamAppId": "526870"
     }
   ]
 }
