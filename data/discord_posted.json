@@ -1,20 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-13T16:56:24+03:00",
+ "updatedAt": "2026-12-13T20:59:31+03:00",
  "posted": {
   "news": [
-   "1d86cd3bc289",
-   "b06624f21847",
-   "df5627992cc6",
-   "f190a1c89137",
-   "30369a9d607f",
-   "1d6a9be88fa7",
-   "fa7bff11d865",
-   "28e167bc7bf4",
-   "e836efe4b4ff",
-   "3c967b965835",
-   "abfc21b2abad",
-   "de575a8502fe",
    "cccec0037673",
    "9c53a1c5307c",
    "486f9786ec6f",
@@ -502,7 +490,19 @@
    "a1365903dd65",
    "8a8a08c3a2ed",
    "a29ccbd4211c",
-   "5e0305b98f48"
+   "5e0305b98f48",
+   "48ed38921bd9",
+   "474c4d1b43a1",
+   "395b06f0f51e",
+   "55a358a33a25",
+   "db00cffab5c7",
+   "916acba8d8d8",
+   "110e2b643151",
+   "ecb302ecdb28",
+   "1e47157fb398",
+   "404c1a844a53",
+   "5fa72a0ad3ef",
+   "439d129c574d"
   ],
   "deals": [
    "steam-246420:90",
@@ -693,9 +693,6 @@
    "epic-b5d4165634b946f2a40e5162a7b6288f:soon"
   ],
   "esports": [
-   "result:bo3-130803",
-   "result:bo3-132154",
-   "result:bo3-130807",
    "result:bo3-130804",
    "live:bo3-130802",
    "result:bo3-132225",
@@ -1192,7 +1189,10 @@
    "digest:2026-12-13",
    "result:bo3-134471",
    "live:bo3-134472",
-   "live:bo3-135398"
+   "live:bo3-135398",
+   "result:bo3-134472",
+   "result:bo3-135398",
+   "live:bo3-135399"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1269,15 +1269,6 @@
    "apex:2026-12-11"
   ],
   "videos": [
-   "qa3vZLNrmU0",
-   "yGdoKHi4XIg",
-   "ncVRcvzCtiA",
-   "K37f2vnBDRk",
-   "sLGD_Wb07uA",
-   "WgcNN62w-zo",
-   "qVH7_2F7dcU",
-   "WsAqMlP8PgI",
-   "E2ocAP67VU0",
    "sWMBjhF5Z24",
    "JWop6V0sKGQ",
    "DrmTMGp7O6U",
@@ -1768,7 +1759,16 @@
    "-jMxat8yBPA",
    "7PaONwXBhD8",
    "SI8Xqxv8HbU",
-   "46rF9XLm4N0"
+   "46rF9XLm4N0",
+   "1fcD-aVO6-A",
+   "hE5jCoePmGo",
+   "qdlUy_l83TQ",
+   "itEm7s4T5XQ",
+   "6TInC-zUQW8",
+   "9RyvWMKINoM",
+   "UGUvQMJ4u7k",
+   "TIJtak4XU94",
+   "pSGT8o1Dbak"
   ],
   "releases": [
    "week:2026-W39",
@@ -1912,7 +1912,8 @@
   "2026-12-11T22:48+03:00",
   "2026-12-12T21:29+03:00",
   "2026-12-13T16:56+03:00",
-  "2026-12-13T16:56+03:00"
+  "2026-12-13T16:56+03:00",
+  "2026-12-13T20:59+03:00"
  ],
  "weekly": {
   "gamenight": {
