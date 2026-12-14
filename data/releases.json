@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-13T20:56:00+03:00",
+ "updatedAt": "2026-12-14T22:30:26+03:00",
  "items": [
   {
    "appid": "x-silver-palace",
    "title": "Silver Palace",
    "date": "2026-12-14",
-   "image": "https://cdn1.epicgames.com/spt-assets/d57a5df9ceed49b8ba36109ae58ba760/silver-palace-1ec4w.jpg",
-   "desc": "Silver Palace — приключенческая экшен-RPG с открытым миром и детективным сюжетом.",
+   "image": "",
+   "desc": "Silver Palace — детективная игра в стиле стимпанк с открытым миром, разработанная Silver Studio и изданная Elementa, выпущенная 14 декабря 2026 года.",
    "genres": [
     "Экшен-RPG"
    ],
@@ -14,14 +14,11 @@
     "PC",
     "PlayStation"
    ],
-   "stores": [
-    "Epic"
-   ],
+   "stores": [],
    "developer": "Silver Studio",
    "price": "",
-   "url": "https://store.epicgames.com/ru/p/silver-palace-9c18fb",
+   "url": "https://en.wikipedia.org/wiki/Silver_Palace",
    "links": {
-    "epic": "https://store.epicgames.com/ru/p/silver-palace-9c18fb",
     "wiki": "https://en.wikipedia.org/wiki/Silver_Palace"
    },
    "source": "wiki"
@@ -325,7 +322,7 @@
    "appid": 1154030,
    "title": "Titan Quest II",
    "date": "2027-01-19",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154030/header.jpg?t=1791968871",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154030/header.jpg?t=1797254770",
    "desc": "Titan Quest II — компьютерная игра в жанре action RPG, разрабатываемая студией Grimlore Games и издаваемая THQ Nordic для Windows, PlayStation 5 и Xbox Series X/S. Является продолжением игры Titan Quest 2006 года, разработанной Iron Lore Entertainment. Ранний доступ на ПК открылся 1 августа 2025…",
    "genres": [
     "Экшен-RPG"
@@ -649,7 +646,7 @@
    "title": "Until Dawn 2",
    "date": "2027-01-28",
    "image": "https://upload.wikimedia.org/wikipedia/en/4/4a/Until_Dawn_2_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "desc": "Until Dawn 2 — будущая компьютерная игра в жанре интерактивного кино с элементами survival horror, разрабатываемая студиями Firesprite и AdHoc Studio и издаваемая Sony Interactive Entertainment. Это сиквел игры Until Dawn, выход которой на PlayStation 5 запланирован на 28 января 2027 года. Игра…",
+   "desc": "Until Dawn 2 (в официальной русской локализации — «Дожить до рассвета 2») — будущая компьютерная игра в жанре интерактивного кино с элементами survival horror, разрабатываемая студиями Firesprite и AdHoc Studio и издаваемая Sony Interactive Entertainment. Это сиквел игры Until Dawn, выход которой…",
    "genres": [
     "Интерактивное кино",
     "Survival-хоррор"
@@ -670,7 +667,7 @@
    "appid": 3710600,
    "title": "Warhammer 40,000: Dark Heresy",
    "date": "2027-01-28",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1796815223",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1797246959",
    "desc": "Станьте аколитом Инквизиции в партийной, сюжетной cRPG. Ведите расследования, раскрывайте великие заговоры, осваивайте тактические бои и вступите в тайную войну против ереси. Станьте проводником воли Бога-Императора и принимайте сложные решения.",
    "genres": [
     "Приключенческие игры",
@@ -721,30 +718,6 @@
    }
   },
   {
-   "appid": 2659410,
-   "title": "Elta: Defy All Gods",
-   "date": "2027-02-02",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/0fa44684db6c1ccfbbcc5d209bfc8a55b0c8565f/header_alt_assets_0_russian.jpg?t=1796374908",
-   "desc": "Выберитесь из оскверненных миров вместе со своим спутником, богом-драконом, в захватывающем экшен-платформере, сочетающим свободный ближний бой, динамичный платформинг и исследование мира в НФ-сеттинге. Станьте избранным своего падшего божества, Эльты.",
-   "genres": [
-    "Экшены",
-    "Приключенческие игры",
-    "Инди"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Afterburner Studios",
-   "price": "1499 руб.",
-   "url": "https://store.steampowered.com/app/2659410/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/2659410/"
-   }
-  },
-  {
    "appid": 5097820,
    "title": "Astonishia Story",
    "date": "2027-02-11",
@@ -769,6 +742,30 @@
     "wiki": "https://en.wikipedia.org/wiki/Astonishia_Story"
    },
    "source": "wiki"
+  },
+  {
+   "appid": 3895110,
+   "title": "The Road of Dust and Sorrow",
+   "date": "2027-02-19",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3895110/8b2f5aaa7e2a06ff809f055a399d03025d9a7adb/header.jpg?t=1794426365",
+   "desc": "«Дорога пыли и печали» — это напряженный сюжетный пиксельный хоррор, вдохновленный классикой 90-х. Выживите в мире, который пошел не так, и защитите самое главное: свою дочь.",
+   "genres": [
+    "Экшены",
+    "Приключенческие игры",
+    "Инди"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Painted Black Games",
+   "price": "",
+   "url": "https://store.steampowered.com/app/3895110/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/3895110/"
+   }
   },
   {
    "appid": 2769570,
@@ -1051,7 +1048,7 @@
    "appid": 4354570,
    "title": "Final Fantasy VII Revelation",
    "date": "2027-04-08",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796963379",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1797216353",
    "desc": "Final Fantasy VII Revelation — будущая компьютерная игра в жанре ролевого экшена для PlayStation 5, Windows, Xbox Series X/S, Nintendo Switch 2, разрабатываемая японской компанией Square Enix. Это заключительная часть запланированной трилогии ремейка культовой JRPG Final Fantasy VII для…",
    "genres": [
     "Экшен-RPG"
