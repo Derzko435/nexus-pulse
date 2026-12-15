@@ -1,151 +1,6 @@
 {
- "updatedAt": "2026-12-14T22:30:26+03:00",
+ "updatedAt": "2026-12-16T02:19:12+03:00",
  "items": [
-  {
-   "appid": "x-silver-palace",
-   "title": "Silver Palace",
-   "date": "2026-12-14",
-   "image": "",
-   "desc": "Silver Palace — детективная игра в стиле стимпанк с открытым миром, разработанная Silver Studio и изданная Elementa, выпущенная 14 декабря 2026 года.",
-   "genres": [
-    "Экшен-RPG"
-   ],
-   "platforms": [
-    "PC",
-    "PlayStation"
-   ],
-   "stores": [],
-   "developer": "Silver Studio",
-   "price": "",
-   "url": "https://en.wikipedia.org/wiki/Silver_Palace",
-   "links": {
-    "wiki": "https://en.wikipedia.org/wiki/Silver_Palace"
-   },
-   "source": "wiki"
-  },
-  {
-   "appid": 5246700,
-   "title": "Defilade",
-   "date": "2026-12-15",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1795706388",
-   "desc": "Defilade — это амбициозная стратегия в реальном времени, которая привносит в этот жанр невиданную ранее систему умных солдат с искусственным интеллектом. Действие происходит в наши дни, и в нем есть три фракции (Запад, Восток и Повстанцы), которые сражаются от передовой позиционной войны до городских боев на пустынных равнинах.",
-   "genres": [
-    "Стратегии",
-    "Ранний доступ"
-   ],
-   "platforms": [
-    "PC",
-    "Mac"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "RBGames",
-   "price": "",
-   "url": "https://store.steampowered.com/app/5246700/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/5246700/"
-   }
-  },
-  {
-   "appid": "x-hubert",
-   "title": "Hubert",
-   "date": "2026-12-15",
-   "image": "https://upload.wikimedia.org/wikipedia/en/d/d7/Hubert_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "desc": "Hubert — это приключенческая видеоигра, разработанная Brocap Studio.",
-   "genres": [
-    "Приключение"
-   ],
-   "platforms": [
-    "PlayStation"
-   ],
-   "stores": [],
-   "developer": "Brocap Studio",
-   "price": "",
-   "url": "https://en.wikipedia.org/wiki/Hubert_%28video_game%29",
-   "links": {
-    "wiki": "https://en.wikipedia.org/wiki/Hubert_%28video_game%29"
-   },
-   "source": "wiki"
-  },
-  {
-   "appid": 3216520,
-   "title": "Sandcastle",
-   "date": "2026-12-15",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg?t=1796897280",
-   "desc": "Нежьтесь на солнце и стройте замок из песка на тропическом пляже. Ройте рвы, возводите стены и башни, украшайте своё творение веточками, камешками, раковинами и водорослями. Шёпот прибоя, барашки волн и успокаивающие цвета помогут расслабиться и погрузиться в процесс.",
-   "genres": [
-    "Казуальные игры",
-    "Инди",
-    "Симуляторы"
-   ],
-   "platforms": [
-    "PC",
-    "Mac",
-    "Linux"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Bubblebird Studio",
-   "price": "",
-   "url": "https://store.steampowered.com/app/3216520/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/3216520/"
-   }
-  },
-  {
-   "appid": 4980620,
-   "title": "Sanitarium Enhanced",
-   "date": "2026-12-15",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/f54c350bbd38a844d695aba4784cd91c319a4bb8/header.jpg?t=1796417720",
-   "desc": "Sanitarium (в русской локализации «Шизариум») — компьютерная игра в жанре графического квеста, изданная в 1998 году компанией ASC Games, с использованием двухмерных бэкграундов в изометрической проекции и спрайтовых моделей.\nИгра представляет собой психологический триллер. Главный герой игры Макс…",
-   "genres": [
-    "Point-and-click квест"
-   ],
-   "platforms": [
-    "PC",
-    "PlayStation",
-    "Xbox"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "DreamForge Intertainment , QUByte Interactive",
-   "price": "",
-   "url": "https://store.steampowered.com/app/4980620/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/4980620/",
-    "wiki": "https://ru.wikipedia.org/wiki/Sanitarium"
-   },
-   "source": "wiki"
-  },
-  {
-   "appid": 846870,
-   "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
-   "date": "2026-12-15",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/header.jpg?t=1796833197",
-   "desc": "Yooka-Laylee and the Impossible Lair — компьютерная игра в жанре платформера, разработанная Playtonic Games и выпущенная Team17 8 октября 2019 года на платформах Microsoft Windows, PlayStation 4, Nintendo Switch и Xbox One. Является спин-оффом Yooka-Laylee (2017).",
-   "genres": [
-    "Платформер"
-   ],
-   "platforms": [
-    "PC",
-    "PlayStation",
-    "Switch"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Playtonic Games",
-   "price": "999 руб.",
-   "url": "https://store.steampowered.com/app/846870/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/846870/",
-    "wiki": "https://ru.wikipedia.org/wiki/Yooka-Laylee_and_the_Impossible_Lair"
-   },
-   "source": "wiki"
-  },
   {
    "appid": 3660710,
    "title": "Armatus",
@@ -744,6 +599,30 @@
    "source": "wiki"
   },
   {
+   "appid": 2365790,
+   "title": "Let's Build a Dungeon",
+   "date": "2027-02-11",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2365790/571d930eb0c001f3ddf00b98978e1e2e0f64061a/header.jpg?t=1796896152",
+   "desc": "Управляйте студией по разработке игр и создайте лучшую MMORPG в мире. Нанимайте дизайнеров, программистов и тестеров! Создайте мир фэнтези для сотен виртуальных игроков. Если игра им наскучит, они отменят подписку, а ваши инвесторы придут по вашу голову! Вы и сами можете поиграть в свою игру.",
+   "genres": [
+    "Инди",
+    "Ролевые игры",
+    "Симуляторы"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Springloaded",
+   "price": "",
+   "url": "https://store.steampowered.com/app/2365790/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/2365790/"
+   }
+  },
+  {
    "appid": 3895110,
    "title": "The Road of Dust and Sorrow",
    "date": "2027-02-19",
@@ -977,28 +856,6 @@
    "source": "wiki"
   },
   {
-   "appid": 3295000,
-   "title": "ReVamp",
-   "date": "2027-03-25",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295000/3d46949c47d132561d825f992738f357826e6e3c/header.jpg?t=1792153706",
-   "desc": "В этой роглайт-стратегии правь как Дракула и защищай свой замок от вторжения. Проектируй и строй лабиринты смерти, подними армию чудовищ и преврати свою крепость в поле вечной битвы. Битвы из-за любви, которую ты не смог спасти.",
-   "genres": [
-    "Стратегии"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Digital Sun",
-   "price": "",
-   "url": "https://store.steampowered.com/app/3295000/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/3295000/"
-   }
-  },
-  {
    "appid": "x-super-battle-golf",
    "title": "Super Battle Golf",
    "date": "2027-03-25",
@@ -1025,7 +882,7 @@
    "appid": 3211720,
    "title": "Erosion",
    "date": "2027-04-02",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211720/0015c8cda29ef3a45def0a8a5613b242e7097732/header.jpg?t=1796723930",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211720/0015c8cda29ef3a45def0a8a5613b242e7097732/header.jpg?t=1797359893",
    "desc": "Вашу дочь похитили. Каждая смерть стоит вам десяти лет жизни. В этом «рогалике» поступки меняют саму временную линию. Вступите в секту, угоните машину или играйте на чеддер. Вас ждут разрушаемые воксельные подземелья и более 100 видов оружия и способностей. Спасите ее, пока время на вашей стороне.",
    "genres": [
     "Экшены",
