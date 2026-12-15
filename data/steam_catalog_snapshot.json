@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:32:44+03:00",
+  "updatedAt": "2026-12-15T15:49:28+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -43,7 +43,7 @@
     {
       "appid": "252950",
       "name": "Rocket League®",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3abd9ab079c8896a4762dbe34a853d89b7f704df/header_alt_assets_17.jpg?t=1791210513",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797267586",
       "genres": [
         "Экшены",
         "Инди",
@@ -420,7 +420,7 @@
     {
       "appid": "227300",
       "name": "Euro Truck Simulator 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796640432",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
       "genres": [
         "Инди",
         "Симуляторы"
@@ -487,13 +487,13 @@
       "short_description": "Descenders - современный экстремальный фрирайд-даунхилл с процедурно-генерируемыми трассами, где ваши ошибки имеют реальные последствия. Достигнет ли ваша команда славы и станет новой легендарной иконой?"
     },
     {
-      "appid": "1925530",
-      "name": "Medusa Frontier",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1925530/8e2be79a25e873e828f6dadeb0314887c87e0cfc/header.jpg?t=1797220941",
+      "appid": "261550",
+      "name": "Mount & Blade II: Bannerlord",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
       "genres": [
-        "Приключенческие игры",
-        "Казуальные игры",
+        "Экшены",
         "Инди",
+        "Ролевые игры",
         "Симуляторы",
         "Стратегии"
       ],
@@ -503,8 +503,8 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": null,
-      "short_description": "Welcome to Medusa Frontier. Harvest resources, manage suit power and stay hydrated while exploring a vast open world terrain. Medusa Frontier is made using a custom game engine designed to deliver small downloads, fast shader compiles and stylish rendering quality on budget friendly GPUs."
+      "metacritic": 77,
+      "short_description": "Это стратегическая ролевая игра. Ваш персонаж будет плести интриги, заниматься ремеслами, торговать и воевать в огромной средневековой «песочнице». Командуйте воинами в режиме реального времени. Сражайтесь с видом от первого или третьего лица, осваивая интуитивно понятную систему боевых навыков."
     },
     {
       "appid": "252490",
@@ -563,14 +563,13 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5557100",
-      "name": "フィルネティアの魔法雑貨店",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557100/8caee21ad36fce3a95a916162077668bff3786c2/header.jpg?t=1797125173",
+      "appid": "5375270",
+      "name": "BIGGER BEASTS!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375270/403797d3c872f4757dbaed25f88a76d1405f072e/header.jpg?t=1797253234",
       "genres": [
-        "Экшены",
-        "Приключенческие игры",
         "Инди",
-        "Ролевые игры"
+        "Ролевые игры",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -579,14 +578,31 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Run your own magic shop as a young witch in this fantasy shop-management sim and action RPG. Defeat monsters in forests and mines, craft potions and accessories, then read the market and set your prices. Help the villagers and choose the crown or the Thieves' Guild to decide your ending."
+      "short_description": "Выводи яйца, расти малышей до гигантов и собирай команду против боссов. Пиксельная idle-RPG про коллекцию зверей: автобои, ковка снаряжения и город, который помогает твоим зверям расти."
     },
     {
-      "appid": "5540650",
-      "name": "Охота на Лис",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540650/a9c965ee7ae448ca0997e8dc12fab9af42e053cb/header_russian.jpg?t=1797150561",
+      "appid": "5457060",
+      "name": "Shogi2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457060/2a9da345027306f78842b4500f6898fc1123e207/header.jpg?t=1797238944",
       "genres": [
-        "Казуальные игры",
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "About 1,000 years after &quot;Shogi 1&quot;, choose Mind Game or Brain Game. In Mind Game, can you tell which piece is which? Fuse pieces, use three skills, and draw a piece every turn. Even newcomers can become masters. Phone and PC players can face each other online."
+    },
+    {
+      "appid": "5108090",
+      "name": "GOSIWON: THE 3CM GAP",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108090/02aaef90f939ff3b282cec59142d0ad0e1cb2d69/header.jpg?t=1797261332",
+      "genres": [
+        "Приключенческие игры",
         "Инди"
       ],
       "is_free": false,
@@ -596,12 +612,28 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Охота на лис — симулятор поиска скрытых радиопередатчиков, вдохновлённый спортивной «охотой на лис»."
+      "short_description": "Госивон — корейский пансион с комнатами чуть больше кровати. Неделя ночных дежурств вместо платы за жильё. Дверь пустующей 202-й снова открыта на 3 см, а перед рассветом кто-то набирает код вашего замка. Загляните под дверь и решите, ответить ли на стук в стену. Короткий хоррор от первого лица."
     },
     {
-      "appid": "3079720",
-      "name": "Wonderful Handhelds",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079720/0eeb25d986f0ceb58164d71495581c13a92e057f/header.jpg?t=1797158470",
+      "appid": "5651770",
+      "name": "Out of Memory",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651770/8117304c30a82ec917f5c116be17beb67842f682/header.jpg?t=1797239662",
+      "genres": [
+        "Экшены"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A satirical on-rails archery shooter. Glide down a night street, shoot suction-cup arrows at RAM sticks flying between windows, and feed them to an AI bubble that never stops deflating. Draft investment cards, chain streaks, and cash out before it pops."
+    },
+    {
+      "appid": "5653040",
+      "name": "Sort Them Flags",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653040/611a2d57abcd8a502045c59f3d14d0b85c89b582/header_russian.jpg?t=1797239493",
       "genres": [
         "Казуальные игры",
         "Инди",
@@ -614,7 +646,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Wonderful Handhelds is a handcrafted tribute to classic 80s and 90s LCD games. A cozy, homemade experience complete with its own original manual, Steam Achievements, and pure retro challenge."
+      "short_description": "193 страны. Больше 1000 милых шариков-флагов. Крошечная лавка. Наведите порядок во всём мире командой из 1–4 игроков: покупатели с загадками, кот для ласки, стены для покраски, костюм банана и таблицы лидеров Steam!"
     },
     {
       "appid": "3241660",
@@ -632,42 +664,6 @@
       },
       "metacritic": null,
       "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
-    },
-    {
-      "appid": "3156770",
-      "name": "Witchfire",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
-      "genres": [
-        "Экшены",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Witchfire — это ролевой шутер от первого лица в мире темного фэнтези, в котором вы играете за нечестивого грешника, ставшего охотником на ведьм и отправляющегося в свою последнюю миссию, чтобы обрести спасение."
-    },
-    {
-      "appid": "526870",
-      "name": "Satisfactory",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
-      "genres": [
-        "Приключенческие игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 91,
-      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
     }
   ]
 }
