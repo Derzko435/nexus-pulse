@@ -1,17 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-15T01:26:24+03:00",
+ "updatedAt": "2026-12-15T15:49:52+03:00",
  "posted": {
   "news": [
-   "1b4d48fb4d85",
-   "f41d13939481",
-   "065991e7e98d",
-   "19caf66231c2",
-   "990664f804df",
-   "a546286f0b4c",
-   "0e66b35772cf",
-   "8d574d4e8223",
-   "926122f9243d",
    "3d762527bf03",
    "d4ad869e6488",
    "6bb284cbf23c",
@@ -502,7 +493,16 @@
    "3dbc1d1c19e9",
    "e7ce1349cdc7",
    "05b1869640d5",
-   "9eecfc583f44"
+   "9eecfc583f44",
+   "346cf742d032",
+   "00b56abc8f2f",
+   "993acb2a8d33",
+   "363d190c3152",
+   "cc01c653508f",
+   "f77e7483bf5d",
+   "d81493e3c734",
+   "48a9486df17d",
+   "fd0e03802737"
   ],
   "deals": [
    "steam-246420:90",
@@ -660,7 +660,9 @@
    "steam-636480:60",
    "steam-1309710:75",
    "steam-1925530:51",
-   "steam-681280:75"
+   "steam-681280:75",
+   "steam-602520:70",
+   "steam-1149460:90"
   ],
   "freebies": [
    "epic-7ae00c3e89174012b175cc73b4737723:soon",
@@ -1272,12 +1274,6 @@
    "apex:2026-12-14"
   ],
   "videos": [
-   "qsBU0bcpONA",
-   "rAhUXOYNuH4",
-   "ftI6gjFsPuw",
-   "yKwT6-tJGUs",
-   "CxGZrvcfiuE",
-   "F3lxGD8HX2k",
    "UPc1mADxzdo",
    "v58WK1LKgAc",
    "vVVIWEGciKk",
@@ -1771,7 +1767,13 @@
    "4Xhq-KgYxMA",
    "QFG_j2TTX_0",
    "8nmi57pga7k",
-   "jURwC-OPHgk"
+   "jURwC-OPHgk",
+   "9n0XTYudafQ",
+   "ruXArpzrjW4",
+   "JQj8fTp149Q",
+   "DZQpn1irTkY",
+   "QQZ_dX5oFe4",
+   "Dfq9fCx0HTY"
   ],
   "releases": [
    "week:2026-W39",
@@ -1943,6 +1945,7 @@
  },
  "dealPosts": [
   "2026-12-13T09:31+03:00",
-  "2026-12-14T02:55+03:00"
+  "2026-12-14T02:55+03:00",
+  "2026-12-15T15:49+03:00"
  ]
 }
