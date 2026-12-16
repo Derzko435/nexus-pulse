@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:29:28+03:00",
+ "updatedAt": "2026-12-17T00:25:43+03:00",
  "source": "bo3.gg",
  "matches": [
   {
@@ -10,21 +10,41 @@
    "teamB": "Leones",
    "logoA": "https://files.bo3.gg/uploads/team/7200/image/webp-e758c4164c376651a87677ee94c45933.webp",
    "logoB": "",
-   "scoreA": 0,
+   "scoreA": 1,
    "scoreB": 0,
    "bo": 5,
-   "status": "upcoming",
+   "status": "live",
    "event": "VCT 2027: Americas Kickoff - LATAM Final",
    "tier": "A",
    "startsAt": "2026-12-16T23:00:00+03:00",
    "streams": [
     {
      "type": "twitch",
-     "channel": "valorant",
-     "lang": "en",
+     "channel": "valorant_la",
+     "lang": "pt",
      "official": true,
-     "label": "valorant",
-     "fallback": true
+     "label": "valorant_la"
+    },
+    {
+     "type": "twitch",
+     "channel": "zikzlol",
+     "lang": "en",
+     "official": false,
+     "label": "zikzlol"
+    },
+    {
+     "type": "twitch",
+     "channel": "sideshow",
+     "lang": "en",
+     "official": false,
+     "label": "sideshow"
+    },
+    {
+     "type": "kick",
+     "channel": "valorant_la",
+     "lang": "en",
+     "official": false,
+     "label": "valorant_la"
     }
    ],
    "url": "https://bo3.gg/valorant/matches/9z-team-vs-leones-16-12-2026"
@@ -98,7 +118,22 @@
    "event": "eXTREMESLAND 2026",
    "tier": "A",
    "startsAt": "2026-12-17T07:00:00+03:00",
-   "streams": [],
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "extremeslandasia",
+     "lang": "en",
+     "official": true,
+     "label": "extremeslandasia"
+    },
+    {
+     "type": "kick",
+     "channel": "raycs2vn",
+     "lang": "vi",
+     "official": false,
+     "label": "raycs2vn"
+    }
+   ],
    "url": "https://bo3.gg/matches/6yubojlbl-vs-maestro-17-12-2026"
   },
   {
@@ -170,7 +205,22 @@
    "event": "eXTREMESLAND 2026",
    "tier": "A",
    "startsAt": "2026-12-17T08:00:00+03:00",
-   "streams": [],
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "extremeslandasia",
+     "lang": "en",
+     "official": true,
+     "label": "extremeslandasia"
+    },
+    {
+     "type": "kick",
+     "channel": "raycs2vn",
+     "lang": "vi",
+     "official": false,
+     "label": "raycs2vn"
+    }
+   ],
    "url": "https://bo3.gg/matches/nora-gaming-vs-stallions-cs-17-12-2026"
   },
   {
@@ -800,7 +850,7 @@
    "prize": null,
    "start": "2026-12-16",
    "end": "2026-12-17",
-   "status": "upcoming",
+   "status": "current",
    "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-latam-final"
   },
   {
