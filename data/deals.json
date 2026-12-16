@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-16T10:03:46+03:00",
+  "updatedAt": "2026-12-16T22:00:40+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1282100",
+      "title": "REMNANT II",
+      "store": "Steam",
+      "old": 2869,
+      "neu": 286,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1282100/",
+      "steamAppId": "1282100"
+    },
     {
       "id": "steam-1149460",
       "title": "ICARUS",
@@ -23,34 +33,14 @@
       "steamAppId": "361420"
     },
     {
-      "id": "steam-261550",
-      "title": "Mount & Blade II: Bannerlord",
+      "id": "steam-307960",
+      "title": "Ил-2 Штурмовик: Битва за Сталинград",
       "store": "Steam",
-      "old": 2799,
-      "neu": 1119,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/261550/",
-      "steamAppId": "261550"
-    },
-    {
-      "id": "steam-420530",
-      "title": "OneShot",
-      "store": "Steam",
-      "old": 385,
-      "neu": 154,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/420530/",
-      "steamAppId": "420530"
-    },
-    {
-      "id": "steam-1888160",
-      "title": "ARMORED CORE VI FIRES OF RUBICON",
-      "store": "Steam",
-      "old": 3599,
-      "neu": 1799,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/1888160/",
-      "steamAppId": "1888160"
+      "old": 1999,
+      "neu": 299,
+      "pct": 85,
+      "url": "https://store.steampowered.com/app/307960/",
+      "steamAppId": "307960"
     },
     {
       "id": "steam-252490",
@@ -73,24 +63,24 @@
       "steamAppId": "1297900"
     },
     {
-      "id": "steam-2711210",
-      "title": "Mind Keeper",
+      "id": "steam-5418200",
+      "title": "なら☆こい　〜古代人なれど恋したひ〜",
       "store": "Steam",
-      "old": 420,
-      "neu": 252,
+      "old": 445,
+      "neu": 267,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/2711210/",
-      "steamAppId": "2711210"
+      "url": "https://store.steampowered.com/app/5418200/",
+      "steamAppId": "5418200"
     },
     {
-      "id": "steam-5538840",
-      "title": "ButtonBox",
+      "id": "steam-3241660",
+      "title": "R.E.P.O.",
       "store": "Steam",
-      "old": 130,
-      "neu": 78,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5538840/",
-      "steamAppId": "5538840"
+      "old": 424,
+      "neu": 275,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/3241660/",
+      "steamAppId": "3241660"
     },
     {
       "id": "steam-3156770",
@@ -113,34 +103,44 @@
       "steamAppId": "1623730"
     },
     {
-      "id": "steam-4754300",
-      "title": "SZKELETAL: Картофельный Голод Эстрогенового Дракула",
+      "id": "steam-4134240",
+      "title": "NIGHTFALL SURGE",
       "store": "Steam",
-      "old": 555,
-      "neu": 388,
+      "old": 280,
+      "neu": 196,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/4754300/",
-      "steamAppId": "4754300"
+      "url": "https://store.steampowered.com/app/4134240/",
+      "steamAppId": "4134240"
     },
     {
-      "id": "steam-5580470",
-      "title": "Touhou Chihaya Battle Festival",
+      "id": "steam-4458000",
+      "title": "Pull It Together",
       "store": "Steam",
-      "old": 445,
-      "neu": 311,
+      "old": 220,
+      "neu": 154,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/5580470/",
-      "steamAppId": "5580470"
+      "url": "https://store.steampowered.com/app/4458000/",
+      "steamAppId": "4458000"
     },
     {
-      "id": "steam-5507400",
-      "title": "Rocket Lamps",
+      "id": "steam-2845310",
+      "title": "Hoodies Squad: Alcoholypse",
       "store": "Steam",
-      "old": 195,
-      "neu": 146,
+      "old": 800,
+      "neu": 568,
+      "pct": 29,
+      "url": "https://store.steampowered.com/app/2845310/",
+      "steamAppId": "2845310"
+    },
+    {
+      "id": "steam-5644030",
+      "title": "Tontics: Gallery Heist",
+      "store": "Steam",
+      "old": 320,
+      "neu": 240,
       "pct": 25,
-      "url": "https://store.steampowered.com/app/5507400/",
-      "steamAppId": "5507400"
+      "url": "https://store.steampowered.com/app/5644030/",
+      "steamAppId": "5644030"
     }
   ]
 }
