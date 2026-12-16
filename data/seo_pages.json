@@ -275,9 +275,9 @@
    "priority": "0.6"
   },
   "games/bg3/": {
-   "hash": "2520ba0d69273218",
+   "hash": "3d00bdeac45fe855",
    "created": "2026-09-28",
-   "lastmod": "2026-09-29",
+   "lastmod": "2026-12-16",
    "changefreq": "monthly",
    "priority": "0.6"
   },
@@ -443,9 +443,9 @@
    "priority": "0.6"
   },
   "games/ultrakill/": {
-   "hash": "8115c298aa285b34",
+   "hash": "0acf3b99078c63ca",
    "created": "2026-09-28",
-   "lastmod": "2026-10-15",
+   "lastmod": "2026-12-16",
    "changefreq": "monthly",
    "priority": "0.6"
   },
@@ -674,9 +674,9 @@
    "priority": "0.6"
   },
   "games/cities/": {
-   "hash": "f322e6b517fd71cf",
+   "hash": "6abaae0a099c87c8",
    "created": "2026-09-28",
-   "lastmod": "2026-12-03",
+   "lastmod": "2026-12-16",
    "changefreq": "monthly",
    "priority": "0.6"
   },
@@ -856,28 +856,28 @@
    "priority": "0.7"
   },
   "esports/": {
-   "hash": "0eb571a678f52f99",
+   "hash": "78bf89ef727332fe",
    "created": "2026-09-29",
    "lastmod": "2026-12-16",
    "changefreq": "hourly",
    "priority": "0.7"
   },
   "esports/cs2/": {
-   "hash": "83d7cf23160781b3",
+   "hash": "acf03e4ecc386a01",
    "created": "2026-09-29",
    "lastmod": "2026-12-16",
    "changefreq": "hourly",
    "priority": "0.7"
   },
   "esports/dota2/": {
-   "hash": "e88c2ea8c96817a9",
+   "hash": "10cc68710de1c80d",
    "created": "2026-09-29",
    "lastmod": "2026-12-16",
    "changefreq": "hourly",
    "priority": "0.7"
   },
   "esports/valorant/": {
-   "hash": "62f21033c6d81726",
+   "hash": "0e55677fd913a204",
    "created": "2026-09-29",
    "lastmod": "2026-12-16",
    "changefreq": "hourly",
@@ -905,112 +905,210 @@
    "priority": "0.5"
   },
   "news/": {
-   "hash": "107e94c3b745876f",
+   "hash": "02dfe058da346dd1",
    "created": "2026-09-28",
    "lastmod": "2026-12-16",
    "changefreq": "hourly",
    "priority": "0.8"
   },
   "news/page/2/": {
-   "hash": "b1da6fd59249184a",
+   "hash": "3b022177a606a3a7",
    "created": "2026-09-29",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/3/": {
-   "hash": "20ac35883bbbf298",
+   "hash": "2241859f20ca282f",
    "created": "2026-09-30",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/4/": {
-   "hash": "72a6f8bcfb061b33",
+   "hash": "be8eb300584e91aa",
    "created": "2026-10-02",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/5/": {
-   "hash": "3214da9ec5e9e0a1",
+   "hash": "adf1ff7eaa3eaba8",
    "created": "2026-10-04",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/6/": {
-   "hash": "9261f22ee7df704c",
+   "hash": "405521f993013b8c",
    "created": "2026-10-05",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/7/": {
-   "hash": "9d417b3a4db2a351",
+   "hash": "5af935f7c085c379",
    "created": "2026-10-07",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/8/": {
-   "hash": "71477cfbea5ec787",
+   "hash": "872f0c6e2bb5e57a",
    "created": "2026-10-08",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/9/": {
-   "hash": "8716b3540c2e3bf7",
+   "hash": "115dd4068d933021",
    "created": "2026-10-09",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/10/": {
-   "hash": "3b1947ed14741566",
+   "hash": "d8bbd0fe54d26b4c",
    "created": "2026-10-11",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/11/": {
-   "hash": "a55ba5229c6b3362",
+   "hash": "252cf129f9232442",
    "created": "2026-10-13",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/12/": {
-   "hash": "10634df07e1e83ae",
+   "hash": "1f66734c40f1d30f",
    "created": "2026-10-14",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/13/": {
-   "hash": "20ca99809fca3152",
+   "hash": "350ceffe701a0932",
    "created": "2026-10-15",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/14/": {
-   "hash": "95f88de3395e3c12",
+   "hash": "915fb588d92c9a20",
    "created": "2026-10-17",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
   "news/page/15/": {
-   "hash": "14a828c7456db799",
+   "hash": "ac9bc169f4f37430",
    "created": "2026-10-19",
    "lastmod": "2026-12-16",
    "changefreq": "daily",
    "priority": "0.4"
   },
+  "news/8adb6b22dc5e/": {
+   "hash": "872a8d8581a2a9ba",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/0e90c8e121c6/": {
+   "hash": "016dee1e7788aa99",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/2c5d13ba1ada/": {
+   "hash": "943edde3798b6919",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/34ce38677ec9/": {
+   "hash": "84de9cfc16dd6510",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/00194d4034f2/": {
+   "hash": "16c0e97b86c6b6bb",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/fef18f6982b9/": {
+   "hash": "d4c36a776938f470",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/683629288ff2/": {
+   "hash": "5dc16c064f57f13c",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/d15bfe508813/": {
+   "hash": "0f4d8ac245c0d68a",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/aafca5f9476f/": {
+   "hash": "017d26a1798f1801",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/7fb34e0c3e94/": {
+   "hash": "91d2c601567e5742",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/021d8e4d6809/": {
+   "hash": "8ad8305210215b78",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/f83395d85344/": {
+   "hash": "352e33ebe7121f75",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/e067b47579c2/": {
+   "hash": "1ed9b29f1a9ba4d0",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/3a1f6a769d77/": {
+   "hash": "12b27939873789bc",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-16",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
   "news/82847b22f06e/": {
-   "hash": "ec286a507e4c0f87",
+   "hash": "d88b91e89d3e30fc",
    "created": "2026-12-16",
    "lastmod": "2026-12-16",
    "changefreq": "monthly",
@@ -1087,7 +1185,7 @@
    "priority": "0.5"
   },
   "news/90f81482b06e/": {
-   "hash": "eddf27281058d508",
+   "hash": "5c37573846c540aa",
    "created": "2026-12-16",
    "lastmod": "2026-12-16",
    "changefreq": "monthly",
@@ -1227,7 +1325,7 @@
    "priority": "0.5"
   },
   "news/7d13c85e8e25/": {
-   "hash": "43f001c27ab21e45",
+   "hash": "3402b0591383d280",
    "created": "2026-12-16",
    "lastmod": "2026-12-15",
    "changefreq": "monthly",
@@ -1241,14 +1339,21 @@
    "priority": "0.5"
   },
   "news/d5e38aa7ccb0/": {
-   "hash": "2d99a69aeb47b990",
+   "hash": "904d4027266287ee",
+   "created": "2026-12-16",
+   "lastmod": "2026-12-15",
+   "changefreq": "monthly",
+   "priority": "0.5"
+  },
+  "news/0e47656f4339/": {
+   "hash": "df266c38037b3d3f",
    "created": "2026-12-16",
    "lastmod": "2026-12-15",
    "changefreq": "monthly",
    "priority": "0.5"
   },
   "news/4f5fd3741951/": {
-   "hash": "83d5e14d8fb2bdeb",
+   "hash": "22dd355d7591daa5",
    "created": "2026-12-16",
    "lastmod": "2026-12-15",
    "changefreq": "monthly",
@@ -11216,14 +11321,7 @@
    "priority": "0.5"
   },
   "news/4d7e5e15a9de/": {
-   "hash": "f9fb3ce879884f47",
-   "created": "2026-11-16",
-   "lastmod": "2026-11-16",
-   "changefreq": "monthly",
-   "priority": "0.5"
-  },
-  "news/834f7db223b0/": {
-   "hash": "031d2114b1b60b79",
+   "hash": "1998f0fc8f48ae8b",
    "created": "2026-11-16",
    "lastmod": "2026-11-16",
    "changefreq": "monthly",
