@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-15T15:49:33+03:00",
+  "updatedAt": "2026-12-16T10:03:46+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-1282100",
-      "title": "REMNANT II",
-      "store": "Steam",
-      "old": 2869,
-      "neu": 286,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/1282100/",
-      "steamAppId": "1282100"
-    },
     {
       "id": "steam-1149460",
       "title": "ICARUS",
@@ -33,16 +23,6 @@
       "steamAppId": "361420"
     },
     {
-      "id": "steam-602520",
-      "title": "NEKOPARA Vol. 3",
-      "store": "Steam",
-      "old": 385,
-      "neu": 115,
-      "pct": 70,
-      "url": "https://store.steampowered.com/app/602520/",
-      "steamAppId": "602520"
-    },
-    {
       "id": "steam-261550",
       "title": "Mount & Blade II: Bannerlord",
       "store": "Steam",
@@ -51,6 +31,26 @@
       "pct": 60,
       "url": "https://store.steampowered.com/app/261550/",
       "steamAppId": "261550"
+    },
+    {
+      "id": "steam-420530",
+      "title": "OneShot",
+      "store": "Steam",
+      "old": 385,
+      "neu": 154,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/420530/",
+      "steamAppId": "420530"
+    },
+    {
+      "id": "steam-1888160",
+      "title": "ARMORED CORE VI FIRES OF RUBICON",
+      "store": "Steam",
+      "old": 3599,
+      "neu": 1799,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/1888160/",
+      "steamAppId": "1888160"
     },
     {
       "id": "steam-252490",
@@ -63,16 +63,6 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5632470",
-      "title": "Cartridge Garden",
-      "store": "Steam",
-      "old": 64,
-      "neu": 38,
-      "pct": 41,
-      "url": "https://store.steampowered.com/app/5632470/",
-      "steamAppId": "5632470"
-    },
-    {
       "id": "steam-1297900",
       "title": "Gothic 1 Remake",
       "store": "Steam",
@@ -83,44 +73,34 @@
       "steamAppId": "1297900"
     },
     {
-      "id": "steam-5297410",
-      "title": "Castle Explorer: Library",
+      "id": "steam-2711210",
+      "title": "Mind Keeper",
       "store": "Steam",
-      "old": 234,
-      "neu": 140,
+      "old": 420,
+      "neu": 252,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5297410/",
-      "steamAppId": "5297410"
+      "url": "https://store.steampowered.com/app/2711210/",
+      "steamAppId": "2711210"
     },
     {
-      "id": "steam-5202450",
-      "title": "No More Seats",
+      "id": "steam-5538840",
+      "title": "ButtonBox",
       "store": "Steam",
-      "old": 196,
-      "neu": 117,
+      "old": 130,
+      "neu": 78,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5202450/",
-      "steamAppId": "5202450"
+      "url": "https://store.steampowered.com/app/5538840/",
+      "steamAppId": "5538840"
     },
     {
-      "id": "steam-3241660",
-      "title": "R.E.P.O.",
+      "id": "steam-3156770",
+      "title": "Witchfire",
       "store": "Steam",
-      "old": 424,
-      "neu": 275,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/3241660/",
-      "steamAppId": "3241660"
-    },
-    {
-      "id": "steam-5588160",
-      "title": "One Twisted Boxing Day",
-      "store": "Steam",
-      "old": 170,
-      "neu": 110,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/5588160/",
-      "steamAppId": "5588160"
+      "old": 1699,
+      "neu": 1189,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/3156770/",
+      "steamAppId": "3156770"
     },
     {
       "id": "steam-1623730",
@@ -133,14 +113,34 @@
       "steamAppId": "1623730"
     },
     {
-      "id": "steam-5497130",
-      "title": "Crimson Haze",
+      "id": "steam-4754300",
+      "title": "SZKELETAL: Картофельный Голод Эстрогенового Дракула",
       "store": "Steam",
-      "old": 890,
-      "neu": 667,
+      "old": 555,
+      "neu": 388,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/4754300/",
+      "steamAppId": "4754300"
+    },
+    {
+      "id": "steam-5580470",
+      "title": "Touhou Chihaya Battle Festival",
+      "store": "Steam",
+      "old": 445,
+      "neu": 311,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5580470/",
+      "steamAppId": "5580470"
+    },
+    {
+      "id": "steam-5507400",
+      "title": "Rocket Lamps",
+      "store": "Steam",
+      "old": 195,
+      "neu": 146,
       "pct": 25,
-      "url": "https://store.steampowered.com/app/5497130/",
-      "steamAppId": "5497130"
+      "url": "https://store.steampowered.com/app/5507400/",
+      "steamAppId": "5507400"
     }
   ]
 }

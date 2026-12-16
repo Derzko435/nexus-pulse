@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T15:49:28+03:00",
+  "updatedAt": "2026-12-16T10:03:41+03:00",
   "source": "steam-store-appdetails",
-  "count": 37,
+  "count": 38,
   "apps": [
     {
       "appid": "730",
@@ -452,6 +452,24 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "1149460",
+      "name": "ICARUS",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "ICARUS - это сеансовая PvE-игра на выживание, в которую могут играть до восьми игроков. Исследуйте суровые просторы чужой планеты, где когда-то была предпринята неудачная попытка терраформирования. Ваша задача - добыть экзотику и вернуться на орбиту для разработки более совершенного оборудования."
+    },
+    {
       "appid": "361420",
       "name": "ASTRONEER",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
@@ -469,22 +487,21 @@
       "short_description": "Меняйте новые странные миры и лепите их, как глину. Постройте базу, освойте управление ресурсами, автоматизируйте производственные линии и разгадайте тайны вселенной в одиночку или с друзьями."
     },
     {
-      "appid": "681280",
-      "name": "Descenders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/header.jpg?t=1764690930",
+      "appid": "602520",
+      "name": "NEKOPARA Vol. 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602520/header.jpg?t=1656892343",
       "genres": [
-        "Экшены",
-        "Гонки",
-        "Спорт"
+        "Казуальные игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
-        "linux": true
+        "mac": false,
+        "linux": false
       },
-      "metacritic": 78,
-      "short_description": "Descenders - современный экстремальный фрирайд-даунхилл с процедурно-генерируемыми трассами, где ваши ошибки имеют реальные последствия. Достигнет ли ваша команда славы и станет новой легендарной иконой?"
+      "metacritic": null,
+      "short_description": "Patisserie &quot;La Soleil&quot;, run by Kashou Minaduki, is flourishing thanks to the help of two catgirls: Maple, full of pride and a little on the haughty side, and Cinnamon, an impulsive daydreamer."
     },
     {
       "appid": "261550",
@@ -527,6 +544,24 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
+      "appid": "5632470",
+      "name": "Cartridge Garden",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632470/1bc60a6caa613ae552cd21a0852f2d4b3620f556/header.jpg?t=1797326890",
+      "genres": [
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Somewhere out there, there is a garden. Old game cartridges from the future lie hidden in it. Find one, carry it into the abandoned barn, slot it into the arcade machine and play. Each one holds a game from a near or distant future. New ones grow in the garden."
+    },
+    {
       "appid": "1297900",
       "name": "Gothic 1 Remake",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1787564876",
@@ -544,32 +579,13 @@
       "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
-      "appid": "108600",
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "appid": "5297410",
+      "name": "Castle Explorer: Library",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5297410/20ea8e181381536decf91c5f3680b2c2b278cfe2/header.jpg?t=1797315889",
       "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
-    },
-    {
-      "appid": "5375270",
-      "name": "BIGGER BEASTS!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375270/403797d3c872f4757dbaed25f88a76d1405f072e/header.jpg?t=1797253234",
-      "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы"
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -578,29 +594,12 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Выводи яйца, расти малышей до гигантов и собирай команду против боссов. Пиксельная idle-RPG про коллекцию зверей: автобои, ковка снаряжения и город, который помогает твоим зверям расти."
+      "short_description": "Immerse yourself in the quiet atmosphere of a mysterious night library-castle. Explore highly detailed interiors, uncover hidden secrets, and manipulate space through seamless portals. Fulfill a task for an old wizard and unravel the mystery of shifting rooms."
     },
     {
-      "appid": "5457060",
-      "name": "Shogi2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457060/2a9da345027306f78842b4500f6898fc1123e207/header.jpg?t=1797238944",
-      "genres": [
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "About 1,000 years after &quot;Shogi 1&quot;, choose Mind Game or Brain Game. In Mind Game, can you tell which piece is which? Fuse pieces, use three skills, and draw a piece every turn. Even newcomers can become masters. Phone and PC players can face each other online."
-    },
-    {
-      "appid": "5108090",
-      "name": "GOSIWON: THE 3CM GAP",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108090/02aaef90f939ff3b282cec59142d0ad0e1cb2d69/header.jpg?t=1797261332",
+      "appid": "5202450",
+      "name": "No More Seats",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5202450/d513a828788772d2e30b4d20018a3d5678061ed7/header.jpg?t=1797335806",
       "genres": [
         "Приключенческие игры",
         "Инди"
@@ -612,41 +611,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Госивон — корейский пансион с комнатами чуть больше кровати. Неделя ночных дежурств вместо платы за жильё. Дверь пустующей 202-й снова открыта на 3 см, а перед рассветом кто-то набирает код вашего замка. Загляните под дверь и решите, ответить ли на стук в стену. Короткий хоррор от первого лица."
-    },
-    {
-      "appid": "5651770",
-      "name": "Out of Memory",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651770/8117304c30a82ec917f5c116be17beb67842f682/header.jpg?t=1797239662",
-      "genres": [
-        "Экшены"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "A satirical on-rails archery shooter. Glide down a night street, shoot suction-cup arrows at RAM sticks flying between windows, and feed them to an AI bubble that never stops deflating. Draft investment cards, chain streaks, and cash out before it pops."
-    },
-    {
-      "appid": "5653040",
-      "name": "Sort Them Flags",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653040/611a2d57abcd8a502045c59f3d14d0b85c89b582/header_russian.jpg?t=1797239493",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "193 страны. Больше 1000 милых шариков-флагов. Крошечная лавка. Наведите порядок во всём мире командой из 1–4 игроков: покупатели с загадками, кот для ласки, стены для покраски, костюм банана и таблицы лидеров Steam!"
+      "short_description": "A tense first-person horror-thriller about a city evacuation. Test passengers at the bus stop, question their stories and decide who boards the last bus, because one hidden Listener on board means the end for everyone."
     },
     {
       "appid": "3241660",
@@ -664,6 +629,60 @@
       },
       "metacritic": null,
       "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
+    },
+    {
+      "appid": "5588160",
+      "name": "One Twisted Boxing Day",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588160/d32a2bdd32029d31e177e353bfed3ec9c2f71e57/header.jpg?t=1797320573",
+      "genres": [
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Build a manic gift-making factory as you buy upgrades, race the clock, chase quotas, fight off inspectors, and gently... unalive your employees in this comedic Christmas-themed real-time automation game. For the good of the company!"
+    },
+    {
+      "appid": "1623730",
+      "name": "Palworld",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим."
+    },
+    {
+      "appid": "5497130",
+      "name": "Crimson Haze",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497130/5159be2b1b6b4d7a2b0b1da593ceb436154669c0/header.jpg?t=1797326684",
+      "genres": [
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Command a Vietnam War air-mobile company in squad-based real-time strategy. Fly troops into hot landing zones, call artillery and air support, and fight for the trust of villages. Every soldier has a name—and every loss is remembered."
     }
   ]
 }
