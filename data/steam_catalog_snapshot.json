@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:28:46+03:00",
+  "updatedAt": "2026-12-17T11:37:12+03:00",
   "source": "steam-store-appdetails",
   "count": 38,
   "apps": [
@@ -504,6 +504,44 @@
       "short_description": "«Ил-2 Штурмовик: Битва за Сталинград» - это документальная игра, продолжение легендарной серии авиасимуляторов «Ил-2 Штурмовик», более чем на 10 лет ставшей эталоном в жанре и получившей мировое признание."
     },
     {
+      "appid": "1304930",
+      "name": "The Outlast Trials",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796927319",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
+    },
+    {
+      "appid": "261550",
+      "name": "Mount & Blade II: Bannerlord",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 77,
+      "short_description": "Это стратегическая ролевая игра. Ваш персонаж будет плести интриги, заниматься ремеслами, торговать и воевать в огромной средневековой «песочнице». Командуйте воинами в режиме реального времени. Сражайтесь с видом от первого или третьего лица, осваивая интуитивно понятную систему боевых навыков."
+    },
+    {
       "appid": "252490",
       "name": "Rust",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
@@ -541,13 +579,13 @@
       "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
-      "appid": "5418200",
-      "name": "なら☆こい　〜古代人なれど恋したひ〜",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418200/dbcbe9d16d6c4a4dba44a2729894eb7ee2288cec/header.jpg?t=1797433228",
+      "appid": "5648760",
+      "name": "Rival Squirrels",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648760/d8e4dde5e10cd46487d32ad49ebaf2754f86bf9d/header.jpg?t=1797447089",
       "genres": [
+        "Экшены",
         "Приключенческие игры",
-        "Казуальные игры",
-        "Симуляторы"
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -556,7 +594,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Since the Seventeen-Article Constitution never said anything about romance being forbidden, we made an otome game where you can woo Prince Shōtoku. An “ultra-ancient otome game” where you can enjoy school life and romance with some of the greatest figures in Japanese history."
+      "short_description": "Plant decoys, raid your friends’ stashes and bring home the most acorns in this online team game for up to 10 squirrels. Spot what a rival’s carrying? Report them and send them to squirrel jail. Play a frantic 2v2 or take it easy in the treetops with friends."
     },
     {
       "appid": "3241660",
@@ -574,23 +612,6 @@
       },
       "metacritic": null,
       "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
-    },
-    {
-      "appid": "3156770",
-      "name": "Witchfire",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
-      "genres": [
-        "Экшены",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Witchfire — это ролевой шутер от первого лица в мире темного фэнтези, в котором вы играете за нечестивого грешника, ставшего охотником на ведьм и отправляющегося в свою последнюю миссию, чтобы обрести спасение."
     },
     {
       "appid": "1623730",
@@ -612,13 +633,14 @@
       "short_description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим."
     },
     {
-      "appid": "4134240",
-      "name": "NIGHTFALL SURGE",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134240/62e12e60ccba3998c3ef08595c8d31b7fabdd2a7/header.jpg?t=1797438847",
+      "appid": "5496730",
+      "name": "Streets Ahead: City Builder",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496730/cdbf7904e7bc6d2a116ba6d19d0b67e3c640020f/header.jpg?t=1797444876",
       "genres": [
-        "Экшены",
+        "Казуальные игры",
         "Инди",
-        "Ролевые игры"
+        "Симуляторы",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
@@ -627,35 +649,33 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Рогалик про орду с видом сверху. Оружие стреляет само, ты его выбираешь и в КУЗНЕ свариваешь два ствола в один. Десять выживших, двадцать волн за забег. Играй один, в коопе втроём по сети или на одном диване, или в VERSUS: один из друзей играет за орду и её боссов."
+      "short_description": "Расслабляющий градостроительный симулятор на сетке, где вы играете в своём темпе. Развивайте город квартал за кварталом и выиграйте космическую гонку! Продолжайте строить в бесконечном режиме, пока город не станет слишком большим, чтобы потерпеть неудачу."
     },
     {
-      "appid": "4458000",
-      "name": "Pull It Together",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458000/1ed7bfa27182b1e2dfbdb5fa4fa329b51d565df2/header.jpg?t=1797444018",
+      "appid": "5625810",
+      "name": "Import Bees",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625810/dc3db845b7b4be5a5e1d98d5f548bf237229f8de/header.jpg?t=1797444088",
       "genres": [
-        "Экшены",
-        "Приключенческие игры",
         "Казуальные игры",
-        "Инди"
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Впрягайтесь по полной и тяните общую повозку в кооперативном приключении для команды до 4 человек! Собирайте припасы, справляйтесь с неожиданностями и опережайте бурю. Новые тропы, новые трудности — всё та же верная повозка."
+      "short_description": "Запрограммируй пчелиную колонию настоящим кодом! Пиши на Python, JavaScript, C, C++, C# или Java: отправляй пчёл за нектаром, сажай цветы, прогоняй ос и проходи зелёные лабиринты. Автоматизируй, отлаживай и оптимизируй, пока твой маленький улей не станет легендарным Золотым ульем."
     },
     {
-      "appid": "2845310",
-      "name": "Hoodies Squad: Alcoholypse",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845310/66f059e65b54f753eb3e70c898c4c61e49872573/header.jpg?t=1797433138",
+      "appid": "4818880",
+      "name": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg?t=1797475390",
       "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
+        "Приключенческие игры"
       ],
       "is_free": false,
       "platforms": {
@@ -664,25 +684,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "In Grochów, something strange is causing the residents to behave abnormally. Three inseparable buddies must restore balance by discovering the causes of this confusion and heading deep into the mysterious Alcoholypse. Will they succeed in restoring normalcy before the neighborhood collapses?"
-    },
-    {
-      "appid": "5644030",
-      "name": "Tontics: Gallery Heist",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e24afdb84bb96632a43a8b1481c4070631459c30/header.jpg?t=1797433239",
-      "genres": [
-        "Экшены",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Tontics: Gallery Heist — динамичная онлайн-игра для компании до 8 человек. Воры прячутся среди сотни посетителей галереи, рисуют подделки своими руками и подменяют ими шедевры. Охрана должна вычислить самозванцев в толпе, но один ошибочный арест погружает всю галерею в хаос."
+      "short_description": "SCA-DI's award-winning visual novel masterpiece is finally available in English and in full HD! Sakura no Uta is a story of those whose paths stop short—and of those who walk on."
     }
   ]
 }

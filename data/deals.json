@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:28:51+03:00",
+  "updatedAt": "2026-12-17T11:37:17+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -33,16 +33,6 @@
       "steamAppId": "307960"
     },
     {
-      "id": "steam-1304930",
-      "title": "The Outlast Trials",
-      "store": "Steam",
-      "old": 1300,
-      "neu": 390,
-      "pct": 70,
-      "url": "https://store.steampowered.com/app/1304930/",
-      "steamAppId": "1304930"
-    },
-    {
       "id": "steam-261550",
       "title": "Mount & Blade II: Bannerlord",
       "store": "Steam",
@@ -51,16 +41,6 @@
       "pct": 60,
       "url": "https://store.steampowered.com/app/261550/",
       "steamAppId": "261550"
-    },
-    {
-      "id": "steam-1888160",
-      "title": "ARMORED CORE VI FIRES OF RUBICON",
-      "store": "Steam",
-      "old": 3599,
-      "neu": 1799,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/1888160/",
-      "steamAppId": "1888160"
     },
     {
       "id": "steam-252490",
@@ -83,14 +63,24 @@
       "steamAppId": "1297900"
     },
     {
-      "id": "steam-5648760",
-      "title": "Rival Squirrels",
+      "id": "steam-5512630",
+      "title": "100 PET LOVE",
       "store": "Steam",
-      "old": 280,
-      "neu": 168,
+      "old": 170,
+      "neu": 102,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5648760/",
-      "steamAppId": "5648760"
+      "url": "https://store.steampowered.com/app/5512630/",
+      "steamAppId": "5512630"
+    },
+    {
+      "id": "steam-5663190",
+      "title": "One Tank Town",
+      "store": "Steam",
+      "old": 575,
+      "neu": 350,
+      "pct": 39,
+      "url": "https://store.steampowered.com/app/5663190/",
+      "steamAppId": "5663190"
     },
     {
       "id": "steam-3241660",
@@ -103,6 +93,16 @@
       "steamAppId": "3241660"
     },
     {
+      "id": "steam-2288340",
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "store": "Steam",
+      "old": 4999,
+      "neu": 3499,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/2288340/",
+      "steamAppId": "2288340"
+    },
+    {
       "id": "steam-1623730",
       "title": "Palworld",
       "store": "Steam",
@@ -113,26 +113,6 @@
       "steamAppId": "1623730"
     },
     {
-      "id": "steam-5496730",
-      "title": "Streets Ahead: City Builder",
-      "store": "Steam",
-      "old": 245,
-      "neu": 183,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/5496730/",
-      "steamAppId": "5496730"
-    },
-    {
-      "id": "steam-5625810",
-      "title": "Import Bees",
-      "store": "Steam",
-      "old": 245,
-      "neu": 183,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/5625810/",
-      "steamAppId": "5625810"
-    },
-    {
       "id": "steam-4818880",
       "title": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
       "store": "Steam",
@@ -141,6 +121,26 @@
       "pct": 20,
       "url": "https://store.steampowered.com/app/4818880/",
       "steamAppId": "4818880"
+    },
+    {
+      "id": "steam-5275590",
+      "title": "Dirt Town",
+      "store": "Steam",
+      "old": 1150,
+      "neu": 920,
+      "pct": 20,
+      "url": "https://store.steampowered.com/app/5275590/",
+      "steamAppId": "5275590"
+    },
+    {
+      "id": "steam-5659190",
+      "title": "Melon-Gustard",
+      "store": "Steam",
+      "old": 280,
+      "neu": 224,
+      "pct": 20,
+      "url": "https://store.steampowered.com/app/5659190/",
+      "steamAppId": "5659190"
     }
   ]
 }
