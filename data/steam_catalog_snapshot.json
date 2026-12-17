@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T11:37:12+03:00",
+  "updatedAt": "2026-12-17T19:43:30+03:00",
   "source": "steam-store-appdetails",
-  "count": 38,
+  "count": 39,
   "apps": [
     {
       "appid": "730",
@@ -504,24 +504,6 @@
       "short_description": "«Ил-2 Штурмовик: Битва за Сталинград» - это документальная игра, продолжение легендарной серии авиасимуляторов «Ил-2 Штурмовик», более чем на 10 лет ставшей эталоном в жанре и получившей мировое признание."
     },
     {
-      "appid": "1304930",
-      "name": "The Outlast Trials",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796927319",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
-    },
-    {
       "appid": "261550",
       "name": "Mount & Blade II: Bannerlord",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
@@ -579,12 +561,12 @@
       "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
-      "appid": "5648760",
-      "name": "Rival Squirrels",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648760/d8e4dde5e10cd46487d32ad49ebaf2754f86bf9d/header.jpg?t=1797447089",
+      "appid": "5512630",
+      "name": "100 PET LOVE",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512630/19617c8c41575faa21d1ab29de46bc84ac457c02/header.jpg?t=1797476780",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
+        "Казуальные игры",
         "Инди"
       ],
       "is_free": false,
@@ -594,7 +576,24 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Plant decoys, raid your friends’ stashes and bring home the most acorns in this online team game for up to 10 squirrels. Spot what a rival’s carrying? Report them and send them to squirrel jail. Play a frantic 2v2 or take it easy in the treetops with friends."
+      "short_description": "*100% Pet Love* is an aquarium survival action game where you must live as a pet after being captured by a mysterious creature. Swim, eat, breathe, and defeat enemies while seeking affection. Master the surprisingly deep mechanics and raise your love level to 100%!"
+    },
+    {
+      "appid": "5663190",
+      "name": "One Tank Town",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663190/532169a023253d0c061406f8e5814a073355b929/header.jpg?t=1797494468",
+      "genres": [
+        "Экшены",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Drive a lone tank through swarms of machines in this top-down auto-shooter. Beat a freight train across the tracks, dodge zeppelins and build a rolling fortress as you level up. Choose contracts that change boss fights across a two-act campaign."
     },
     {
       "appid": "3241660",
@@ -612,6 +611,22 @@
       },
       "metacritic": null,
       "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
+    },
+    {
+      "appid": "2288340",
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
+      "genres": [
+        "Экшены"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Займите свое место среди лучших пилотов. Примите участие в динамичных воздушных боях, где требуется мастерство и решимость, а мощное вооружение дает преимущество. Погрузитесь в кампанию, полную опасных миссий, непростых решений и личных историй отряда."
     },
     {
       "appid": "1623730",
@@ -633,44 +648,6 @@
       "short_description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим."
     },
     {
-      "appid": "5496730",
-      "name": "Streets Ahead: City Builder",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496730/cdbf7904e7bc6d2a116ba6d19d0b67e3c640020f/header.jpg?t=1797444876",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Расслабляющий градостроительный симулятор на сетке, где вы играете в своём темпе. Развивайте город квартал за кварталом и выиграйте космическую гонку! Продолжайте строить в бесконечном режиме, пока город не станет слишком большим, чтобы потерпеть неудачу."
-    },
-    {
-      "appid": "5625810",
-      "name": "Import Bees",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625810/dc3db845b7b4be5a5e1d98d5f548bf237229f8de/header.jpg?t=1797444088",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Запрограммируй пчелиную колонию настоящим кодом! Пиши на Python, JavaScript, C, C++, C# или Java: отправляй пчёл за нектаром, сажай цветы, прогоняй ос и проходи зелёные лабиринты. Автоматизируй, отлаживай и оптимизируй, пока твой маленький улей не станет легендарным Золотым ульем."
-    },
-    {
       "appid": "4818880",
       "name": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg?t=1797475390",
@@ -685,6 +662,42 @@
       },
       "metacritic": null,
       "short_description": "SCA-DI's award-winning visual novel masterpiece is finally available in English and in full HD! Sakura no Uta is a story of those whose paths stop short—and of those who walk on."
+    },
+    {
+      "appid": "5275590",
+      "name": "Dirt Town",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "genres": [
+        "Инди",
+        "Симуляторы",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players"
+    },
+    {
+      "appid": "5659190",
+      "name": "Melon-Gustard",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659190/274fab6054fdb245c610711b1b7eb5b0b8d42fda/header.jpg?t=1797494587",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Мел, ученица почтальона, и Гас, самовлюблённая белка-летяга и острослов, что едет у неё в почтовой сумке, возвращают украденную почту острова. Весёлый 3D-коллектатон в духе N64: исследуйте семь миров, осваивайте новые приёмы, превращайтесь в зверей и вершите правосудие."
     }
   ]
 }

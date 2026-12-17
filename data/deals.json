@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-17T11:37:17+03:00",
+  "updatedAt": "2026-12-17T19:43:36+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1282100",
+      "title": "REMNANT II",
+      "store": "Steam",
+      "old": 2869,
+      "neu": 286,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1282100/",
+      "steamAppId": "1282100"
+    },
     {
       "id": "steam-1149460",
       "title": "ICARUS",
@@ -31,6 +41,16 @@
       "pct": 85,
       "url": "https://store.steampowered.com/app/307960/",
       "steamAppId": "307960"
+    },
+    {
+      "id": "steam-1304930",
+      "title": "The Outlast Trials",
+      "store": "Steam",
+      "old": 1300,
+      "neu": 390,
+      "pct": 70,
+      "url": "https://store.steampowered.com/app/1304930/",
+      "steamAppId": "1304930"
     },
     {
       "id": "steam-261550",
@@ -63,24 +83,14 @@
       "steamAppId": "1297900"
     },
     {
-      "id": "steam-5512630",
-      "title": "100 PET LOVE",
+      "id": "steam-5590990",
+      "title": "Mutoid 2",
       "store": "Steam",
-      "old": 170,
-      "neu": 102,
+      "old": 245,
+      "neu": 147,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5512630/",
-      "steamAppId": "5512630"
-    },
-    {
-      "id": "steam-5663190",
-      "title": "One Tank Town",
-      "store": "Steam",
-      "old": 575,
-      "neu": 350,
-      "pct": 39,
-      "url": "https://store.steampowered.com/app/5663190/",
-      "steamAppId": "5663190"
+      "url": "https://store.steampowered.com/app/5590990/",
+      "steamAppId": "5590990"
     },
     {
       "id": "steam-3241660",
@@ -93,16 +103,6 @@
       "steamAppId": "3241660"
     },
     {
-      "id": "steam-2288340",
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
-      "store": "Steam",
-      "old": 4999,
-      "neu": 3499,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/2288340/",
-      "steamAppId": "2288340"
-    },
-    {
       "id": "steam-1623730",
       "title": "Palworld",
       "store": "Steam",
@@ -113,34 +113,34 @@
       "steamAppId": "1623730"
     },
     {
-      "id": "steam-4818880",
-      "title": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+      "id": "steam-5100350",
+      "title": "Fungus Co.",
       "store": "Steam",
-      "old": 1500,
-      "neu": 1200,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/4818880/",
-      "steamAppId": "4818880"
+      "old": 290,
+      "neu": 203,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5100350/",
+      "steamAppId": "5100350"
     },
     {
-      "id": "steam-5275590",
-      "title": "Dirt Town",
+      "id": "steam-5527970",
+      "title": "POPINTOGETHER",
       "store": "Steam",
-      "old": 1150,
-      "neu": 920,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/5275590/",
-      "steamAppId": "5275590"
+      "old": 245,
+      "neu": 173,
+      "pct": 29,
+      "url": "https://store.steampowered.com/app/5527970/",
+      "steamAppId": "5527970"
     },
     {
-      "id": "steam-5659190",
-      "title": "Melon-Gustard",
+      "id": "steam-2423280",
+      "title": "Pirates: Rogue's Fortune",
       "store": "Steam",
-      "old": 280,
-      "neu": 224,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/5659190/",
-      "steamAppId": "5659190"
+      "old": 490,
+      "neu": 367,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/2423280/",
+      "steamAppId": "2423280"
     }
   ]
 }
