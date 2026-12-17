@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T19:43:30+03:00",
+  "updatedAt": "2026-12-17T22:41:44+03:00",
   "source": "steam-store-appdetails",
-  "count": 39,
+  "count": 38,
   "apps": [
     {
       "appid": "730",
@@ -43,7 +43,7 @@
     {
       "appid": "252950",
       "name": "Rocket League®",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797267586",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797529800",
       "genres": [
         "Экшены",
         "Инди",
@@ -437,7 +437,7 @@
     {
       "appid": "281990",
       "name": "Stellaris",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1796641421",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1797529649",
       "genres": [
         "Симуляторы",
         "Стратегии"
@@ -504,6 +504,24 @@
       "short_description": "«Ил-2 Штурмовик: Битва за Сталинград» - это документальная игра, продолжение легендарной серии авиасимуляторов «Ил-2 Штурмовик», более чем на 10 лет ставшей эталоном в жанре и получившей мировое признание."
     },
     {
+      "appid": "1304930",
+      "name": "The Outlast Trials",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796927319",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
+    },
+    {
       "appid": "261550",
       "name": "Mount & Blade II: Bannerlord",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
@@ -561,27 +579,9 @@
       "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
-      "appid": "5512630",
-      "name": "100 PET LOVE",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512630/19617c8c41575faa21d1ab29de46bc84ac457c02/header.jpg?t=1797476780",
-      "genres": [
-        "Экшены",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "*100% Pet Love* is an aquarium survival action game where you must live as a pet after being captured by a mysterious creature. Swim, eat, breathe, and defeat enemies while seeking affection. Master the surprisingly deep mechanics and raise your love level to 100%!"
-    },
-    {
-      "appid": "5663190",
-      "name": "One Tank Town",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663190/532169a023253d0c061406f8e5814a073355b929/header.jpg?t=1797494468",
+      "appid": "5590990",
+      "name": "Mutoid 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590990/ce30d9f6344931f67ea1636ecb2192728f3c4fac/header.jpg?t=1797511607",
       "genres": [
         "Экшены",
         "Инди"
@@ -589,11 +589,11 @@
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": true
       },
       "metacritic": null,
-      "short_description": "Drive a lone tank through swarms of machines in this top-down auto-shooter. Beat a freight train across the tracks, dodge zeppelins and build a rolling fortress as you level up. Choose contracts that change boss fights across a two-act campaign."
+      "short_description": "Пробивайтесь на восток сквозь орды мутантов в шутере на выживание с видом сверху, где лопаются головы и отлетают конечности. Поднимайте павших союзников сражаться рядом, пока инфекция не обратит их обратно. Находите и открывайте арсенал оружия, снаряжения и перков для следующего забега."
     },
     {
       "appid": "3241660",
@@ -611,22 +611,6 @@
       },
       "metacritic": null,
       "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
-    },
-    {
-      "appid": "2288340",
-      "name": "ACE COMBAT 8: WINGS OF THEVE",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
-      "genres": [
-        "Экшены"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Займите свое место среди лучших пилотов. Примите участие в динамичных воздушных боях, где требуется мастерство и решимость, а мощное вооружение дает преимущество. Погрузитесь в кампанию, полную опасных миссий, непростых решений и личных историй отряда."
     },
     {
       "appid": "1623730",
@@ -648,11 +632,13 @@
       "short_description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим."
     },
     {
-      "appid": "4818880",
-      "name": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg?t=1797475390",
+      "appid": "5100350",
+      "name": "Fungus Co.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100350/a2dc422e62de382b12c864458c13cfb7096a6f99/header.jpg?t=1797510795",
       "genres": [
-        "Приключенческие игры"
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -661,34 +647,16 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "SCA-DI's award-winning visual novel masterpiece is finally available in English and in full HD! Sakura no Uta is a story of those whose paths stop short—and of those who walk on."
+      "short_description": "Grow and spread mycelium from spores across a dark substrate in this relaxing incremental."
     },
     {
-      "appid": "5275590",
-      "name": "Dirt Town",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "genres": [
-        "Инди",
-        "Симуляторы",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players"
-    },
-    {
-      "appid": "5659190",
-      "name": "Melon-Gustard",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659190/274fab6054fdb245c610711b1b7eb5b0b8d42fda/header.jpg?t=1797494587",
+      "appid": "5527970",
+      "name": "POPINTOGETHER",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527970/9c4681696a921fc50d494632ad4359eca64c2fee/header.jpg?t=1797524350",
       "genres": [
         "Экшены",
         "Приключенческие игры",
-        "Казуальные игры"
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -697,7 +665,25 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Мел, ученица почтальона, и Гас, самовлюблённая белка-летяга и острослов, что едет у неё в почтовой сумке, возвращают украденную почту острова. Весёлый 3D-коллектатон в духе N64: исследуйте семь миров, осваивайте новые приёмы, превращайтесь в зверей и вершите правосудие."
+      "short_description": "Jump higher with some quirky friends! Popintogether is an online co-op platformer for 2–4 players. Hold and release the mouse button to jump. Can’t reach? Use a friend’s face as a launchpad. No need to feel bad! Help each other climb into the unknown. Will you still be friends at the top?"
+    },
+    {
+      "appid": "2423280",
+      "name": "Pirates: Rogue's Fortune",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2423280/f43f83ae828a9c3ccbcddc48ad1197f93cd511cd/header_alt_assets_0.jpg?t=1797521172",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Dive beneath the waves and dig for treasure on the seafloor. Resurface and use your loot to upgrade your ship and fend off enemy fleets. Explore the Caribbean in this pirate roguelite where unexpected encounters and curses can turn the tide."
     }
   ]
 }
