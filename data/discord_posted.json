@@ -1,6 +1,6 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2026-12-17T22:42:13+03:00",
+ "updatedAt": "2026-12-18T00:10:35+03:00",
  "posted": {
   "news": [
    "3bb97c1a2fd6",
@@ -703,7 +703,6 @@
    "epic-b5d4165634b946f2a40e5162a7b6288f:now"
   ],
   "esports": [
-   "result:bo3-132272",
    "result:bo3-130802",
    "result:bo3-130809",
    "result:bo3-132224",
@@ -1202,7 +1201,8 @@
    "digest:2026-12-16",
    "live:bo3-135719",
    "digest:2026-12-17",
-   "live:bo3-135776"
+   "live:bo3-135776",
+   "digest:2026-12-18"
   ],
   "patches": [
    "helldivers2:2026-09-24",
@@ -1949,7 +1949,6 @@
   }
  },
  "dealPosts": [
-  "2026-12-15T15:49+03:00",
   "2026-12-16T10:04+03:00",
   "2026-12-16T22:00+03:00",
   "2026-12-17T22:42+03:00"
