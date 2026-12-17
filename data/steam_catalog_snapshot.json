@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T22:41:44+03:00",
+  "updatedAt": "2026-12-18T01:16:15+03:00",
   "source": "steam-store-appdetails",
-  "count": 38,
+  "count": 37,
   "apps": [
     {
       "appid": "730",
@@ -487,11 +487,30 @@
       "short_description": "Меняйте новые странные миры и лепите их, как глину. Постройте базу, освойте управление ресурсами, автоматизируйте производственные линии и разгадайте тайны вселенной в одиночку или с друзьями."
     },
     {
-      "appid": "307960",
-      "name": "Ил-2 Штурмовик: Битва за Сталинград",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/header_russian.jpg?t=1796806045",
+      "appid": "2826540",
+      "name": "Invaders Tower Defense Online",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2826540/fec4a4616963c03234c684bdd00d52826194443c/header.jpg?t=1797544799",
+      "genres": [
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Стройте башни, отправляйте захватчиков и переигрывайте соперников в соревновательной tower defense до 8 игроков. Балансируйте экономику, продумывайте стратегию или объединяйтесь с друзьями против неудержимых волн в кооперативе."
+    },
+    {
+      "appid": "1326470",
+      "name": "Sons Of The Forest",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
       "genres": [
         "Экшены",
+        "Приключенческие игры",
+        "Инди",
         "Симуляторы"
       ],
       "is_free": false,
@@ -500,46 +519,8 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": 74,
-      "short_description": "«Ил-2 Штурмовик: Битва за Сталинград» - это документальная игра, продолжение легендарной серии авиасимуляторов «Ил-2 Штурмовик», более чем на 10 лет ставшей эталоном в жанре и получившей мировое признание."
-    },
-    {
-      "appid": "1304930",
-      "name": "The Outlast Trials",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796927319",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
       "metacritic": null,
-      "short_description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
-    },
-    {
-      "appid": "261550",
-      "name": "Mount & Blade II: Bannerlord",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 77,
-      "short_description": "Это стратегическая ролевая игра. Ваш персонаж будет плести интриги, заниматься ремеслами, торговать и воевать в огромной средневековой «песочнице». Командуйте воинами в режиме реального времени. Сражайтесь с видом от первого или третьего лица, осваивая интуитивно понятную систему боевых навыков."
+      "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
       "appid": "252490",
@@ -562,6 +543,25 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
+      "appid": "4909910",
+      "name": "Monotony Idle",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909910/61c329e0f592d81eb34df24fdba920c322cd5126/header.jpg?t=1797535124",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A desktop idle RPG that grows into an automated factory. Train 13 skills, queue crafts, slay dragons, and ascend to build 2D/3D conveyor networks with 24h offline simulation, 3 challenge modes, and 44 achievements. One purchase. No ads. No timers."
+    },
+    {
       "appid": "1297900",
       "name": "Gothic 1 Remake",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1787564876",
@@ -579,12 +579,12 @@
       "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
-      "appid": "5590990",
-      "name": "Mutoid 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590990/ce30d9f6344931f67ea1636ecb2192728f3c4fac/header.jpg?t=1797511607",
+      "appid": "5346440",
+      "name": "Territory Battle",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/76077f6e76e7054a0bad0868dfaaf3291323d2b4/header.jpg?t=1797530788",
       "genres": [
-        "Экшены",
-        "Инди"
+        "Инди",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
@@ -593,66 +593,12 @@
         "linux": true
       },
       "metacritic": null,
-      "short_description": "Пробивайтесь на восток сквозь орды мутантов в шутере на выживание с видом сверху, где лопаются головы и отлетают конечности. Поднимайте павших союзников сражаться рядом, пока инфекция не обратит их обратно. Находите и открывайте арсенал оружия, снаряжения и перков для следующего забега."
-    },
-    {
-      "appid": "3241660",
-      "name": "R.E.P.O.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
-      "genres": [
-        "Экшены",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires."
-    },
-    {
-      "appid": "1623730",
-      "name": "Palworld",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим."
-    },
-    {
-      "appid": "5100350",
-      "name": "Fungus Co.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5100350/a2dc422e62de382b12c864458c13cfb7096a6f99/header.jpg?t=1797510795",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Grow and spread mycelium from spores across a dark substrate in this relaxing incremental."
+      "short_description": "Роглайт о завоевании в реальном времени. Одна жизнь и восемь актов коротких битв с соперничающими Нациями: получайте карты, копите издания и Реликвии и соберите безумный билд. А потом — в онлайн: заключайте союзы, предавайте и накрывайте ядерным огнём десятки соперничающих империй."
     },
     {
       "appid": "5527970",
       "name": "POPINTOGETHER",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527970/9c4681696a921fc50d494632ad4359eca64c2fee/header.jpg?t=1797524350",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527970/9c4681696a921fc50d494632ad4359eca64c2fee/header.jpg?t=1797540331",
       "genres": [
         "Экшены",
         "Приключенческие игры",
@@ -668,22 +614,59 @@
       "short_description": "Jump higher with some quirky friends! Popintogether is an online co-op platformer for 2–4 players. Hold and release the mouse button to jump. Can’t reach? Use a friend’s face as a launchpad. No need to feel bad! Help each other climb into the unknown. Will you still be friends at the top?"
     },
     {
-      "appid": "2423280",
-      "name": "Pirates: Rogue's Fortune",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2423280/f43f83ae828a9c3ccbcddc48ad1197f93cd511cd/header_alt_assets_0.jpg?t=1797521172",
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
-        "Инди"
+        "Инди",
+        "Многопользовательские игры",
+        "Симуляторы",
+        "Стратегии",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
         "mac": false,
-        "linux": true
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "Dive beneath the waves and dig for treasure on the seafloor. Resurface and use your loot to upgrade your ship and fend off enemy fleets. Explore the Caribbean in this pirate roguelite where unexpected encounters and curses can turn the tide."
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+    },
+    {
+      "appid": "3321460",
+      "name": "Crimson Desert Enhanced",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Crimson Desert – это action adventure игра с открытым миром, действие которой разворачивается на континенте Пайвел. Присоединяйтесь к Клиффу, чтобы вернуть потерянное и спасти мир от надвигающейся угрозы. Исследуйте бескрайние просторы и тайны Бездны, прокладывая свой путь через сражения и открытия."
+    },
+    {
+      "appid": "5277580",
+      "name": "The Nugget",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277580/eba68f90eb25f87d3c82a1e63529773e409ff0c9/header.jpg?t=1797530285",
+      "genres": [
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Симулятор золотодобычи в австралийском аутбэке. Ищи самородки металлоискателем, начни с лопаты и лотка, а потом пересаживайся на экскаваторы, грузовики и самосвалы. Запусти свою промывочную установку и сухие установки. Один или в онлайн-кооперативе. В 1.0 есть финал и доска целей."
     }
   ]
 }
