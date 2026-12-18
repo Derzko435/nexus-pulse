@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:34:06+03:00",
+  "updatedAt": "2026-12-18T11:29:40+03:00",
   "source": "steam-store-appdetails",
   "count": 35,
   "apps": [
@@ -471,6 +471,24 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
+    },
+    {
       "appid": "1808500",
       "name": "ARC Raiders",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
@@ -504,6 +522,25 @@
       },
       "metacritic": null,
       "short_description": "A desktop idle RPG that grows into an automated factory. Train 13 skills, queue crafts, slay dragons, and ascend to build 2D/3D conveyor networks with 24h offline simulation, 3 challenge modes, and 44 achievements. One purchase. No ads. No timers."
+    },
+    {
+      "appid": "5450980",
+      "name": "Сам Буку Пер",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450980/6f89b6723d7e18a8c85281158a8f017072e10999/header_russian.jpg?t=1797531138",
+      "genres": [
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "хардкорный симулятор пилотирования с элементами романтики. Вам предстоит балансировать между законами физики и законами притяжения. Каждый лишний маневр сжигает топливо, которое отделяет вас от базы... и от поцелуя."
     },
     {
       "appid": "1297900",
@@ -540,14 +577,12 @@
       "short_description": "Роглайт о завоевании в реальном времени. Одна жизнь и восемь актов коротких битв с соперничающими Нациями: получайте карты, копите издания и Реликвии и соберите безумный билд. А потом — в онлайн: заключайте союзы, предавайте и накрывайте ядерным огнём десятки соперничающих империй."
     },
     {
-      "appid": "3932890",
-      "name": "Escape from Tarkov",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
+      "appid": "4856230",
+      "name": "Solo Chudding",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4856230/4c86196d5fd5786f29a57f2e1f393c30af6634ab/header.jpg?t=1797534172",
       "genres": [
         "Экшены",
-        "Многопользовательские игры",
-        "Ролевые игры",
-        "Симуляторы"
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -556,7 +591,24 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
+      "short_description": "Общество пало. МИЛЛИАРДЫ должны умереть. Хватит ли у вас сил спасти мир от сояпокалипсиса, или больше никогда ничего не произойдёт?"
+    },
+    {
+      "appid": "5525260",
+      "name": "Занимайтесь любовью, а не воссоединением",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525260/7b45aa8b38d649a87953af66ff846fb4bdffbfcc/header_russian.jpg?t=1797533391",
+      "genres": [
+        "Приключенческие игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "В игре Занимайтесь любовью, а не воссоединением тихая жизнь мужчины на продуваемом ветрами Цзиньмэне распадается на три невозможных романа. Выберите один из трёх полных маршрутов этой романтической визуальной новеллы для взрослых."
     },
     {
       "appid": "2406770",
@@ -578,58 +630,6 @@
       },
       "metacritic": null,
       "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
-    },
-    {
-      "appid": "5557460",
-      "name": "One More Asteroid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557460/0799f800710dd1afd9cc3f8b66e86aa8550508a3/header.jpg?t=1797528369",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Бури воксельные астероиды блок за блоком. Каждый приносит кредиты на мощный бур, исследования и новых дронов. Запусти первого дрона, создай флотилию, которая добывает там, куда ты целишься, расколи ядро и отправляйся к следующей, ещё более странной скале."
-    },
-    {
-      "appid": "3321460",
-      "name": "Crimson Desert Enhanced",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Crimson Desert – это action adventure игра с открытым миром, действие которой разворачивается на континенте Пайвел. Присоединяйтесь к Клиффу, чтобы вернуть потерянное и спасти мир от надвигающейся угрозы. Исследуйте бескрайние просторы и тайны Бездны, прокладывая свой путь через сражения и открытия."
-    },
-    {
-      "appid": "5277580",
-      "name": "The Nugget",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277580/eba68f90eb25f87d3c82a1e63529773e409ff0c9/header.jpg?t=1797530285",
-      "genres": [
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Симулятор золотодобычи в австралийском аутбэке. Ищи самородки металлоискателем, начни с лопаты и лотка, а потом пересаживайся на экскаваторы, грузовики и самосвалы. Запусти свою промывочную установку и сухие установки. Один или в онлайн-кооперативе. В 1.0 есть финал и доска целей."
     }
   ]
 }
