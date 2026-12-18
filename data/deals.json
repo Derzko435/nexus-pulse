@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:16:21+03:00",
+  "updatedAt": "2026-12-18T04:34:11+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -23,6 +23,16 @@
       "steamAppId": "1326470"
     },
     {
+      "id": "steam-1144200",
+      "title": "Ready or Not",
+      "store": "Steam",
+      "old": 2240,
+      "neu": 896,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/1144200/",
+      "steamAppId": "1144200"
+    },
+    {
       "id": "steam-1808500",
       "title": "ARC Raiders",
       "store": "Steam",
@@ -41,6 +51,16 @@
       "pct": 50,
       "url": "https://store.steampowered.com/app/4909910/",
       "steamAppId": "4909910"
+    },
+    {
+      "id": "steam-5450980",
+      "title": "Сам Буку Пер",
+      "store": "Steam",
+      "old": 64,
+      "neu": 38,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5450980/",
+      "steamAppId": "5450980"
     },
     {
       "id": "steam-1297900",
@@ -63,6 +83,36 @@
       "steamAppId": "5346440"
     },
     {
+      "id": "steam-413150",
+      "title": "Stardew Valley",
+      "store": "Steam",
+      "old": 299,
+      "neu": 179,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/413150/",
+      "steamAppId": "413150"
+    },
+    {
+      "id": "steam-4856230",
+      "title": "Solo Chudding",
+      "store": "Steam",
+      "old": 240,
+      "neu": 144,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/4856230/",
+      "steamAppId": "4856230"
+    },
+    {
+      "id": "steam-5525260",
+      "title": "Занимайтесь любовью, а не воссоединением",
+      "store": "Steam",
+      "old": 195,
+      "neu": 117,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5525260/",
+      "steamAppId": "5525260"
+    },
+    {
       "id": "steam-1245620",
       "title": "ELDEN RING",
       "store": "Steam",
@@ -83,26 +133,6 @@
       "steamAppId": "1086940"
     },
     {
-      "id": "steam-2358720",
-      "title": "Black Myth: Wukong",
-      "store": "Steam",
-      "old": 3599,
-      "neu": 2519,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/2358720/",
-      "steamAppId": "2358720"
-    },
-    {
-      "id": "steam-3932890",
-      "title": "Escape from Tarkov",
-      "store": "Steam",
-      "old": 1800,
-      "neu": 1350,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/3932890/",
-      "steamAppId": "3932890"
-    },
-    {
       "id": "steam-2406770",
       "title": "Bodycam",
       "store": "Steam",
@@ -111,36 +141,6 @@
       "pct": 25,
       "url": "https://store.steampowered.com/app/2406770/",
       "steamAppId": "2406770"
-    },
-    {
-      "id": "steam-5557460",
-      "title": "One More Asteroid",
-      "store": "Steam",
-      "old": 195,
-      "neu": 146,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/5557460/",
-      "steamAppId": "5557460"
-    },
-    {
-      "id": "steam-3321460",
-      "title": "Crimson Desert Enhanced",
-      "store": "Steam",
-      "old": 4299,
-      "neu": 3439,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/3321460/",
-      "steamAppId": "3321460"
-    },
-    {
-      "id": "steam-5277580",
-      "title": "The Nugget",
-      "store": "Steam",
-      "old": 690,
-      "neu": 552,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/5277580/",
-      "steamAppId": "5277580"
     }
   ]
 }

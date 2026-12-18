@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T01:16:15+03:00",
+  "updatedAt": "2026-12-18T04:34:06+03:00",
   "source": "steam-store-appdetails",
-  "count": 37,
+  "count": 35,
   "apps": [
     {
       "appid": "730",
@@ -452,58 +452,6 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
-      "appid": "1149460",
-      "name": "ICARUS",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "ICARUS - это сеансовая PvE-игра на выживание, в которую могут играть до восьми игроков. Исследуйте суровые просторы чужой планеты, где когда-то была предпринята неудачная попытка терраформирования. Ваша задача - добыть экзотику и вернуться на орбиту для разработки более совершенного оборудования."
-    },
-    {
-      "appid": "361420",
-      "name": "ASTRONEER",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-      "genres": [
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Меняйте новые странные миры и лепите их, как глину. Постройте базу, освойте управление ресурсами, автоматизируйте производственные линии и разгадайте тайны вселенной в одиночку или с друзьями."
-    },
-    {
-      "appid": "2826540",
-      "name": "Invaders Tower Defense Online",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2826540/fec4a4616963c03234c684bdd00d52826194443c/header.jpg?t=1797544799",
-      "genres": [
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Стройте башни, отправляйте захватчиков и переигрывайте соперников в соревновательной tower defense до 8 игроков. Балансируйте экономику, продумывайте стратегию или объединяйтесь с друзьями против неудержимых волн в кооперативе."
-    },
-    {
       "appid": "1326470",
       "name": "Sons Of The Forest",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
@@ -523,24 +471,20 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
-      "appid": "252490",
-      "name": "Rust",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "appid": "1808500",
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
       "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Многопользовательские игры",
-        "Ролевые игры"
+        "Экшены"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
+        "mac": false,
         "linux": false
       },
-      "metacritic": 69,
-      "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
+      "metacritic": null,
+      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
     },
     {
       "appid": "4909910",
@@ -581,7 +525,7 @@
     {
       "appid": "5346440",
       "name": "Territory Battle",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/76077f6e76e7054a0bad0868dfaaf3291323d2b4/header.jpg?t=1797530788",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346440/76077f6e76e7054a0bad0868dfaaf3291323d2b4/header.jpg?t=1797554006",
       "genres": [
         "Инди",
         "Стратегии"
@@ -596,13 +540,14 @@
       "short_description": "Роглайт о завоевании в реальном времени. Одна жизнь и восемь актов коротких битв с соперничающими Нациями: получайте карты, копите издания и Реликвии и соберите безумный билд. А потом — в онлайн: заключайте союзы, предавайте и накрывайте ядерным огнём десятки соперничающих империй."
     },
     {
-      "appid": "5527970",
-      "name": "POPINTOGETHER",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527970/9c4681696a921fc50d494632ad4359eca64c2fee/header.jpg?t=1797540331",
+      "appid": "3932890",
+      "name": "Escape from Tarkov",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
-        "Инди"
+        "Многопользовательские игры",
+        "Ролевые игры",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -611,7 +556,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Jump higher with some quirky friends! Popintogether is an online co-op platformer for 2–4 players. Hold and release the mouse button to jump. Can’t reach? Use a friend’s face as a launchpad. No need to feel bad! Help each other climb into the unknown. Will you still be friends at the top?"
+      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
     },
     {
       "appid": "2406770",
@@ -633,6 +578,24 @@
       },
       "metacritic": null,
       "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+    },
+    {
+      "appid": "5557460",
+      "name": "One More Asteroid",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557460/0799f800710dd1afd9cc3f8b66e86aa8550508a3/header.jpg?t=1797528369",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Бури воксельные астероиды блок за блоком. Каждый приносит кредиты на мощный бур, исследования и новых дронов. Запусти первого дрона, создай флотилию, которая добывает там, куда ты целишься, расколи ядро и отправляйся к следующей, ещё более странной скале."
     },
     {
       "appid": "3321460",
