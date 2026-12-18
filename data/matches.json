@@ -1,108 +1,7 @@
 {
- "updatedAt": "2026-12-18T12:43:32+03:00",
+ "updatedAt": "2026-12-18T16:26:50+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-136347",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "teamA": "Stallions",
-   "teamB": "Chinggis Warriors",
-   "logoA": "https://files.bo3.gg/uploads/team/26033/image/webp-d65a2eed50b8322aad3b3807657c4fa9.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/9974/image/webp-13470ab4ee340469f4a8784168a5e295.webp",
-   "scoreA": 0,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "live",
-   "event": "eXTREMESLAND 2026",
-   "tier": "A",
-   "startsAt": "2026-12-18T11:15:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "extremeslandasia",
-     "lang": "en",
-     "official": true,
-     "label": "extremeslandasia"
-    },
-    {
-     "type": "kick",
-     "channel": "extremeslandofficial",
-     "lang": "en",
-     "official": false,
-     "label": "extremeslandofficial"
-    },
-    {
-     "type": "kick",
-     "channel": "geemz",
-     "lang": "es",
-     "official": false,
-     "label": "geemz"
-    },
-    {
-     "type": "kick",
-     "channel": "mominpk",
-     "lang": "ur",
-     "official": false,
-     "label": "mominpk"
-    }
-   ],
-   "url": "https://bo3.gg/matches/stallions-cs-vs-chinggis-warriors-18-12-2026"
-  },
-  {
-   "id": "bo3-136328",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Belarus",
-   "teamB": "Kazakhstan",
-   "logoA": "https://files.bo3.gg/uploads/team/14909/image/webp-fe2dfa24f4cbf7fcc4b173abd80ab369.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/16337/image/webp-19ac23dcf341d449d5ad49d5889bca89.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "IESF World Esports Championship 2026",
-   "tier": "A",
-   "startsAt": "2026-12-18T13:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/dota2/matches/belarus-dota2-vs-kazakhstan-18-12-2026"
-  },
-  {
-   "id": "bo3-136329",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Mongolia",
-   "teamB": "Greece",
-   "logoA": "https://files.bo3.gg/uploads/team/15177/image/webp-71ee8dbeb03a340ea99705026c102bba.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/14916/image/webp-f71a0e2adc52c41aa1ae72ac6ab727f9.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "IESF World Esports Championship 2026",
-   "tier": "A",
-   "startsAt": "2026-12-18T13:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/dota2/matches/mongolia-dota2-vs-greece-dota2-18-12-2026"
-  },
-  {
-   "id": "bo3-135809",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "FUT Esports",
-   "teamB": "Aurora Gaming",
-   "logoA": "https://files.bo3.gg/uploads/team/7310/image/webp-ec8146c0d177ab0361ad6dc9b976154b.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/25726/image/webp-8ae166f61beaedbdb4afd9fd27600b64.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Project Blender 2026: Phase 3",
-   "tier": "A",
-   "startsAt": "2026-12-18T13:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/fut-esports-vs-aurora-gaming-vlr-18-12-2026"
-  },
   {
    "id": "bo3-135810",
    "game": "Valorant",
@@ -114,10 +13,10 @@
    "scoreA": 0,
    "scoreB": 0,
    "bo": 3,
-   "status": "upcoming",
+   "status": "live",
    "event": "Project Blender 2026: Phase 3",
    "tier": "A",
-   "startsAt": "2026-12-18T16:00:00+03:00",
+   "startsAt": "2026-12-18T15:30:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/valorant/matches/eintracht-frankfurt-vs-mandatory-18-12-2026"
   },
@@ -200,7 +99,25 @@
    "tier": "A",
    "startsAt": "2026-12-19T06:00:00+03:00",
    "streams": [],
-   "url": "https://bo3.gg/dota2/matches/north-macedonia-dota2-vs-indonesia-dota2-19-12-2026"
+   "url": "https://bo3.gg/dota2/matches/indonesia-dota2-vs-north-macedonia-dota2-19-12-2026"
+  },
+  {
+   "id": "bo3-136330",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Mongolia",
+   "teamB": "Belarus",
+   "logoA": "https://files.bo3.gg/uploads/team/15177/image/webp-71ee8dbeb03a340ea99705026c102bba.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/14909/image/webp-fe2dfa24f4cbf7fcc4b173abd80ab369.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "IESF World Esports Championship 2026",
+   "tier": "A",
+   "startsAt": "2026-12-19T06:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/mongolia-dota2-vs-belarus-dota2-19-12-2026"
   },
   {
    "id": "bo3-136349",
@@ -311,33 +228,6 @@
    "url": "https://bo3.gg/valorant/matches/nongshim-redforce-vs-rex-regum-qeon-1-19-12-2026"
   },
   {
-   "id": "bo3-136034",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Team Resilience",
-   "teamB": "Cloud Rising",
-   "logoA": "https://files.bo3.gg/uploads/team/23196/image/webp-782a48a1c8295170e0057a1b1ad46776.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/21656/image/webp-05c59aac8389e0307bc4ebbff7416748.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "ESL Challenger China Season 4",
-   "tier": "A",
-   "startsAt": "2026-12-19T11:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "esl_dota2",
-     "lang": "en",
-     "official": true,
-     "label": "esl_dota2",
-     "fallback": true
-    }
-   ],
-   "url": "https://bo3.gg/dota2/matches/team-resilience-vs-cloud-rising-19-12-2026"
-  },
-  {
    "id": "bo3-136033",
    "game": "Dota 2",
    "gameKey": "dota2",
@@ -363,6 +253,33 @@
     }
    ],
    "url": "https://bo3.gg/dota2/matches/team-tidebound-vs-resp-gaming-19-12-2026"
+  },
+  {
+   "id": "bo3-136034",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Team Resilience",
+   "teamB": "Cloud Rising",
+   "logoA": "https://files.bo3.gg/uploads/team/23196/image/webp-782a48a1c8295170e0057a1b1ad46776.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/21656/image/webp-05c59aac8389e0307bc4ebbff7416748.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "ESL Challenger China Season 4",
+   "tier": "A",
+   "startsAt": "2026-12-19T11:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "esl_dota2",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/team-resilience-vs-cloud-rising-19-12-2026"
   },
   {
    "id": "bo3-136046",
@@ -417,6 +334,141 @@
    "startsAt": "2026-12-20T11:00:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/valorant/matches/nongshim-redforce-vs-qt-dig-20-12-2026"
+  },
+  {
+   "id": "bo3-136348",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "FlyQuest",
+   "teamB": "Chinggis Warriors",
+   "logoA": "https://files.bo3.gg/uploads/team/10398/image/webp-107b435e36c92fdda2ade7d3a01046ae.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/9974/image/webp-13470ab4ee340469f4a8784168a5e295.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "eXTREMESLAND 2026",
+   "tier": "A",
+   "startsAt": "2026-12-18T13:20:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/matches/flyquest-vs-chinggis-warriors-18-12-2026"
+  },
+  {
+   "id": "bo3-136329",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Mongolia",
+   "teamB": "Greece",
+   "logoA": "https://files.bo3.gg/uploads/team/15177/image/webp-71ee8dbeb03a340ea99705026c102bba.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/14916/image/webp-f71a0e2adc52c41aa1ae72ac6ab727f9.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "IESF World Esports Championship 2026",
+   "tier": "A",
+   "startsAt": "2026-12-18T13:00:00+03:00",
+   "streams": [
+    {
+     "type": "kick",
+     "channel": "knifedota",
+     "lang": "ru",
+     "official": true,
+     "label": "knifedota"
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/mongolia-dota2-vs-greece-dota2-18-12-2026"
+  },
+  {
+   "id": "bo3-136328",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Belarus",
+   "teamB": "Kazakhstan",
+   "logoA": "https://files.bo3.gg/uploads/team/14909/image/webp-fe2dfa24f4cbf7fcc4b173abd80ab369.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/16337/image/webp-19ac23dcf341d449d5ad49d5889bca89.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "IESF World Esports Championship 2026",
+   "tier": "A",
+   "startsAt": "2026-12-18T13:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/dota2/matches/belarus-dota2-vs-kazakhstan-18-12-2026"
+  },
+  {
+   "id": "bo3-135809",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "FUT Esports",
+   "teamB": "Aurora Gaming",
+   "logoA": "https://files.bo3.gg/uploads/team/7310/image/webp-ec8146c0d177ab0361ad6dc9b976154b.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/25726/image/webp-8ae166f61beaedbdb4afd9fd27600b64.webp",
+   "scoreA": 2,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "finished",
+   "event": "Project Blender 2026: Phase 3",
+   "tier": "A",
+   "startsAt": "2026-12-18T13:00:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "f7l7ePgRLkg",
+     "lang": "pt",
+     "official": false,
+     "label": "FUT vs AURORA (Project Blender) - !VALOR !BONOXS !POKE !RIPS"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/fut-esports-vs-aurora-gaming-vlr-18-12-2026"
+  },
+  {
+   "id": "bo3-136347",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "Stallions",
+   "teamB": "Chinggis Warriors",
+   "logoA": "https://files.bo3.gg/uploads/team/26033/image/webp-d65a2eed50b8322aad3b3807657c4fa9.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/9974/image/webp-13470ab4ee340469f4a8784168a5e295.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "eXTREMESLAND 2026",
+   "tier": "A",
+   "startsAt": "2026-12-18T11:15:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "extremeslandasia",
+     "lang": "en",
+     "official": true,
+     "label": "extremeslandasia"
+    },
+    {
+     "type": "kick",
+     "channel": "extremeslandofficial",
+     "lang": "en",
+     "official": false,
+     "label": "extremeslandofficial"
+    },
+    {
+     "type": "kick",
+     "channel": "geemz",
+     "lang": "es",
+     "official": false,
+     "label": "geemz"
+    },
+    {
+     "type": "kick",
+     "channel": "mominpk",
+     "lang": "ur",
+     "official": false,
+     "label": "mominpk"
+    }
+   ],
+   "url": "https://bo3.gg/matches/stallions-cs-vs-chinggis-warriors-18-12-2026"
   },
   {
    "id": "bo3-136327",
@@ -546,42 +598,6 @@
    "url": "https://bo3.gg/matches/chinggis-warriors-vs-tyloo-cs-go-18-12-2026"
   },
   {
-   "id": "bo3-136325",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Greece",
-   "teamB": "South Africa",
-   "logoA": "https://files.bo3.gg/uploads/team/14916/image/webp-f71a0e2adc52c41aa1ae72ac6ab727f9.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/15176/image/webp-8969865b341730da446cfd19d110e34e.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 1,
-   "status": "finished",
-   "event": "IESF World Esports Championship 2026",
-   "tier": "A",
-   "startsAt": "2026-12-18T08:30:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/dota2/matches/greece-dota2-vs-south-africa-dota2-18-12-2026"
-  },
-  {
-   "id": "bo3-136324",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "teamA": "Iran",
-   "teamB": "Argentina",
-   "logoA": "https://files.bo3.gg/uploads/team/26029/image/webp-151d96a7620639f865b6bf4f1ea11161.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/15870/image/webp-33071339acf94eba9b1e576426042731.webp",
-   "scoreA": 1,
-   "scoreB": 0,
-   "bo": 1,
-   "status": "finished",
-   "event": "IESF World Esports Championship 2026",
-   "tier": "A",
-   "startsAt": "2026-12-18T08:30:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/dota2/matches/iran-dota2-vs-argentina-dota2-18-12-2026"
-  },
-  {
    "id": "bo3-136344",
    "game": "CS2",
    "gameKey": "cs2",
@@ -678,79 +694,6 @@
    "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-elevate-vlr-17-12-2026"
   },
   {
-   "id": "bo3-136343",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "teamA": "Stallions",
-   "teamB": "Nora Gaming",
-   "logoA": "https://files.bo3.gg/uploads/team/26033/image/webp-d65a2eed50b8322aad3b3807657c4fa9.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/26034/image/webp-1c55eeec517593dc353a63fa758436df.webp",
-   "scoreA": 2,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "finished",
-   "event": "eXTREMESLAND 2026",
-   "tier": "A",
-   "startsAt": "2026-12-17T13:30:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "_Gk8wQK-yRo",
-     "lang": "en",
-     "official": false,
-     "label": "ZOWIE eXTREMESLAND CS ASIA Open 2026 | Day 2 | Stage 1"
-    }
-   ],
-   "url": "https://bo3.gg/matches/stallions-cs-vs-nora-gaming-17-12-2026"
-  },
-  {
-   "id": "bo3-136342",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "teamA": "Maestro",
-   "teamB": "Nora Gaming",
-   "logoA": "https://files.bo3.gg/uploads/team/26032/image/webp-9cf2ce173f67d9d3f29283bd03707e9f.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/26034/image/webp-1c55eeec517593dc353a63fa758436df.webp",
-   "scoreA": 0,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "eXTREMESLAND 2026",
-   "tier": "A",
-   "startsAt": "2026-12-17T11:40:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "extremeslandasia",
-     "lang": "en",
-     "official": true,
-     "label": "extremeslandasia"
-    },
-    {
-     "type": "kick",
-     "channel": "extremeslandofficial",
-     "lang": "en",
-     "official": false,
-     "label": "extremeslandofficial"
-    },
-    {
-     "type": "kick",
-     "channel": "raycs2vn",
-     "lang": "vi",
-     "official": false,
-     "label": "raycs2vn"
-    },
-    {
-     "type": "kick",
-     "channel": "gardemi",
-     "lang": "es",
-     "official": false,
-     "label": "gardemi"
-    }
-   ],
-   "url": "https://bo3.gg/matches/maestro-vs-nora-gaming-17-12-2026"
-  },
-  {
    "id": "bo3-135719",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -840,7 +783,7 @@
    "prize": 97056,
    "start": "2026-12-18",
    "end": "2026-12-21",
-   "status": "upcoming",
+   "status": "current",
    "url": "https://bo3.gg/valorant/tournaments/project-blender-2026-phase-3"
   },
   {
