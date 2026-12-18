@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T19:23:07+03:00",
+  "updatedAt": "2026-12-18T23:39:25+03:00",
   "source": "steam-store-appdetails",
-  "count": 35,
+  "count": 34,
   "apps": [
     {
       "appid": "730",
@@ -489,10 +489,49 @@
       "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
     },
     {
-      "appid": "5422920",
-      "name": "World of Two Worlds",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5422920/7e99716436dbec8526b36e6dce37fcd272436240/header.jpg?t=1797561606",
+      "appid": "5667570",
+      "name": "Блок Баш",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667570/8a40c970f17ddc79c4a45742f09e3cefada951bd/header_russian.jpg?t=1797610426",
       "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Три деревянные фигурки. Сможешь последним ходом убрать сразу две строки и два столбца? Отдохни за партией в Classic 8x8, реши более 1 300 головоломок и обустрой свой стол."
+    },
+    {
+      "appid": "5785520",
+      "name": "Isekai: Waifu Overlord - New Year DLC",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785520/87890b92552d4aa45bc50cf37aea7115d30c2de1/header.jpg?t=1797595599",
+      "genres": [
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Ролевые игры",
+        "Симуляторы",
+        "Бесплатные"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "В этом году под ёлкой тебя ждёт чертовски сексуальный подарок! Мэри Хелл обожает непристойные шалости, жадные взгляды и горячие рождественские ночи. Распакуй праздничный набор с новой героиней Крампус, праздничным артефактом и 500 гемами."
+    },
+    {
+      "appid": "3065180",
+      "name": "Dolls: The Hunt",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065180/d6b3d58ccd17b1525473b58865797e3a1d947b00/header.jpg?t=1797599255",
+      "genres": [
+        "Экшены",
         "Приключенческие игры",
         "Инди"
       ],
@@ -503,33 +542,18 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Погрузитесь в атмосферное путешествие между мирами ✨ Потеряв память, вы отправляетесь на поиски себя: превращайтесь в животных, изучайте философские притчи и найдите легендарный артефакт, способный подарить истинное озарение и открыть все грани мироздания 🌿"
+      "short_description": "DOLLS THE HUNT — это кооперативная многопользовательская игра для 4 игроков. Оказавшись в ловушке странного мира кукол, участники должны пройти смертельно опасные испытания и бороться за выживание в реалити-шоу, из которого невозможно сбежать."
     },
     {
-      "appid": "5409750",
-      "name": "Futa World: When the Innocent Streamer Goes Offline",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409750/b59bf03faf61339b1f06b150df099ae0f5378503/header.jpg?t=1797556756",
+      "appid": "5663650",
+      "name": "Idle World: Trucks",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663650/5cd518dda1c98907bd878670421f6c719af8e831/header.jpg?t=1797608014",
       "genres": [
         "Казуальные игры",
         "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Днём Кагурадзака Канадэ — обожаемая стримерша, дарящая «исцеление», нашёптывающая сладкие слова сотням тысяч фанатов. Ночами она — зверь, помешанный на мастурбации, кончающий по литру за раз в открытое окно."
-    },
-    {
-      "appid": "1297900",
-      "name": "Gothic 1 Remake",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1787564876",
-      "genres": [
-        "Экшены",
-        "Ролевые игры"
+        "Симуляторы",
+        "Стратегии",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
@@ -538,60 +562,43 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
+      "short_description": "Полу-idle симулятор транспортной компании с большой целью: весь мир, доступный грузовикам, по настоящим дорогам. Начни в Бразилии, бери заказы, торгуй, строй гаражи и автопарк, который ездит без тебя. Играй где угодно с одним сохранением: ПК, Android, браузер и iOS (скоро)."
     },
     {
-      "appid": "4757770",
-      "name": "Anomaly Sweepers",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757770/ed0ef20a25070d522ebe18cb2e17e3783d813495/header.jpg?t=1797575278",
+      "appid": "4507500",
+      "name": "Socks Pair Up",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507500/2fcdac856a910baf5e200672a401144795116b2a/header.jpg?t=1797606346",
       "genres": [
         "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Get a specialty sock shop ready to open in this first-person sorting game. Match socks by color, pattern, and length, then store each pair in an empty shelf slot. Each shelf has its own display style. Matched-pair milestones earn you skills that make the work easier."
+    },
+    {
+      "appid": "5041590",
+      "name": "Portal Deep",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041590/d47562cadc40fb854b01b0bcd5fa0abcc299e037/header.jpg?t=1797606090",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
         "Инди"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Беззаботный научно-фантастический поиск аномалий: находите, что не так, в фотореалистичных комнатах по всей галактике, и сообщайте об этом. Чистильщики Мара и Нери мечтают о собственной планете и колесят по галактике, берясь за самые необычные заказы."
-    },
-    {
-      "appid": "4820840",
-      "name": "SudoPop",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4820840/f001b30eff0ee6876fab26201eddaa74512e7ef3/header.jpg?t=1797570285",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Судоку, которое вырастает в айдл-игру. Решай конфетные поля вручную, нанимай строителя для каждой цифры от 1 до 9 и смотри, как маленькие поля становятся клетками больших. А для спокойных дней есть задача дня и обычное судоку."
-    },
-    {
-      "appid": "5085940",
-      "name": "Blood, Paws & Spears",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085940/01db2fddcbc1ecdfad1e777508fd352200120fa3/header.jpg?t=1797599169",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
         "mac": false,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Тактический фэнтези-автобатлер. Соберите команду из героев, монстров и зверей, запускайте цепные реакции и пополняйте коллекцию с каждым забегом."
+      "short_description": "Шутер с банихопом и сёрфом в 12-этажном загробном подземелье, полном монстр-девушек. Победи стражницу - и освободи её в откровенной анимированной сцене 18+. Пять героинь, 105 карточек, галерея и три концовки. Только для взрослых."
     },
     {
       "appid": "108600",
@@ -611,23 +618,6 @@
       },
       "metacritic": null,
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
-    },
-    {
-      "appid": "1737110",
-      "name": "Endeavor: Rite of Passage",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737110/9755f0364dc54f4bc7caeb31127853eab3475f8b/header.jpg?t=1797580840",
-      "genres": [
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Интуитивно понятное управление, строительство базы без привязки к сетке, мощные армии и разрушительное супероружие. Возглавьте одну из трех уникальных фракций, пройдите 39 сюжетных миссий и продолжайте сражаться в режимах «стычка», «выживание» и «защита башен»."
     }
   ]
 }
