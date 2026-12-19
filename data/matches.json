@@ -1,54 +1,7 @@
 {
- "updatedAt": "2026-12-19T18:13:15+03:00",
+ "updatedAt": "2026-12-19T22:20:48+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-135814",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Team Liquid",
-   "teamB": "Gentle Mates",
-   "logoA": "https://files.bo3.gg/uploads/team/7320/image/webp-61ddbf1e442cbef32b8ab8fec1e5c2d4.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6355/image/webp-66ed44c460716b281a2e732a045410d6.webp",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "upcoming",
-   "event": "Project Blender 2026: Phase 3",
-   "tier": "A",
-   "startsAt": "2026-12-19T19:00:00+03:00",
-   "streams": [
-    {
-     "type": "twitch",
-     "channel": "valorant_emea",
-     "lang": "en",
-     "official": true,
-     "label": "valorant_emea"
-    },
-    {
-     "type": "twitch",
-     "channel": "yinsu",
-     "lang": "en",
-     "official": true,
-     "label": "yinsu"
-    },
-    {
-     "type": "twitch",
-     "channel": "projectblender_",
-     "lang": "en",
-     "official": true,
-     "label": "projectblender_"
-    },
-    {
-     "type": "twitch",
-     "channel": "valorant_fr",
-     "lang": "fr",
-     "official": true,
-     "label": "valorant_fr"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/team-liquid-vs-gentle-mates-19-12-2026"
-  },
   {
    "id": "bo3-136333",
    "game": "Dota 2",
@@ -66,6 +19,24 @@
    "startsAt": "2026-12-20T06:00:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/dota2/matches/indonesia-dota2-vs-belarus-dota2-20-12-2026"
+  },
+  {
+   "id": "bo3-136354",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "TYLOO",
+   "teamB": "100RA",
+   "logoA": "https://files.bo3.gg/uploads/team/757/image/17873415da0f03df35299283b43408d7.png",
+   "logoB": "https://files.bo3.gg/uploads/team/23014/image/webp-705e794b8c86002a45e17780f4068604.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "eXTREMESLAND 2026",
+   "tier": "A",
+   "startsAt": "2026-12-20T07:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/matches/tyloo-cs-go-vs-100ra-20-12-2026"
   },
   {
    "id": "bo3-136038",
@@ -122,40 +93,87 @@
    "url": "https://bo3.gg/dota2/matches/cloud-rising-vs-team-tidebound-20-12-2026"
   },
   {
-   "id": "bo3-136047",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Gen.G Esports",
-   "teamB": "Rex Regum Qeon",
-   "logoA": "https://files.bo3.gg/uploads/team/7345/image/webp-8e778ee1c2c45d1d3de0e041c04a8d37.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6800/image/webp-ed15b3200a911c112b78bf96c7eae068.webp",
+   "id": "bo3-136355",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "teamA": "FlyQuest",
+   "teamB": "BC.Game",
+   "logoA": "https://files.bo3.gg/uploads/team/10398/image/webp-107b435e36c92fdda2ade7d3a01046ae.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/10844/image/webp-af00945fca6e79b15d240acc1d1e3148.webp",
    "scoreA": 0,
    "scoreB": 0,
    "bo": 3,
    "status": "upcoming",
-   "event": "Gwangju Esports Series Asia 2026",
+   "event": "eXTREMESLAND 2026",
    "tier": "A",
-   "startsAt": "2026-12-20T08:00:00+03:00",
+   "startsAt": "2026-12-20T10:00:00+03:00",
    "streams": [],
-   "url": "https://bo3.gg/valorant/matches/geng-esports-vs-rex-regum-qeon-1-20-12-2026"
+   "url": "https://bo3.gg/matches/flyquest-vs-bc-game-20-12-2026"
   },
   {
-   "id": "bo3-136048",
+   "id": "bo3-135815",
    "game": "Valorant",
    "gameKey": "valorant",
-   "teamA": "Nongshim RedForce",
-   "teamB": "QT DIG∞",
-   "logoA": "https://files.bo3.gg/uploads/team/6445/image/webp-3c9b371e0c77fbf887738df808136bf9.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/20604/image/webp-d7d9728518780c39722b0b71c7f96908.webp",
+   "teamA": "Gentle Mates",
+   "teamB": "Eintracht Frankfurt",
+   "logoA": "https://files.bo3.gg/uploads/team/6355/image/webp-66ed44c460716b281a2e732a045410d6.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/9870/image/webp-79c2789b81a43de90712cd658d105028.webp",
    "scoreA": 0,
    "scoreB": 0,
-   "bo": 3,
+   "bo": 5,
    "status": "upcoming",
-   "event": "Gwangju Esports Series Asia 2026",
+   "event": "Project Blender 2026: Phase 3",
    "tier": "A",
-   "startsAt": "2026-12-20T11:00:00+03:00",
+   "startsAt": "2026-12-20T19:00:00+03:00",
    "streams": [],
-   "url": "https://bo3.gg/valorant/matches/nongshim-redforce-vs-qt-dig-20-12-2026"
+   "url": "https://bo3.gg/valorant/matches/gentle-mates-vs-eintracht-frankfurt-20-12-2026"
+  },
+  {
+   "id": "bo3-135814",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "Team Liquid",
+   "teamB": "Gentle Mates",
+   "logoA": "https://files.bo3.gg/uploads/team/7320/image/webp-61ddbf1e442cbef32b8ab8fec1e5c2d4.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/6355/image/webp-66ed44c460716b281a2e732a045410d6.webp",
+   "scoreA": 1,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "Project Blender 2026: Phase 3",
+   "tier": "A",
+   "startsAt": "2026-12-19T18:35:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "valorant_emea",
+     "lang": "en",
+     "official": true,
+     "label": "valorant_emea"
+    },
+    {
+     "type": "twitch",
+     "channel": "yinsu",
+     "lang": "en",
+     "official": true,
+     "label": "yinsu"
+    },
+    {
+     "type": "twitch",
+     "channel": "projectblender_",
+     "lang": "en",
+     "official": true,
+     "label": "projectblender_"
+    },
+    {
+     "type": "twitch",
+     "channel": "valorant_fr",
+     "lang": "fr",
+     "official": true,
+     "label": "valorant_fr"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/team-liquid-vs-gentle-mates-19-12-2026"
   },
   {
    "id": "bo3-135813",
@@ -309,32 +327,6 @@
     }
    ],
    "url": "https://bo3.gg/dota2/matches/yakult-brothers-questionmark-vs-novus-gaming-19-12-2026"
-  },
-  {
-   "id": "bo3-136046",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Gen.G Esports",
-   "teamB": "QT DIG∞",
-   "logoA": "https://files.bo3.gg/uploads/team/7345/image/webp-8e778ee1c2c45d1d3de0e041c04a8d37.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/20604/image/webp-d7d9728518780c39722b0b71c7f96908.webp",
-   "scoreA": 2,
-   "scoreB": 1,
-   "bo": 3,
-   "status": "finished",
-   "event": "Gwangju Esports Series Asia 2026",
-   "tier": "A",
-   "startsAt": "2026-12-19T11:50:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "NwxllfMoN90",
-     "lang": "en",
-     "official": true,
-     "label": "[EN] 2026 GES ASIA Valorant Tournament : KR vs ASIA - DAY 1"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/geng-esports-vs-qt-dig-19-12-2026"
   },
   {
    "id": "bo3-136034",
@@ -550,32 +542,6 @@
    "url": "https://bo3.gg/matches/bc-game-vs-6yubojlbl-19-12-2026"
   },
   {
-   "id": "bo3-136045",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Nongshim RedForce",
-   "teamB": "Rex Regum Qeon",
-   "logoA": "https://files.bo3.gg/uploads/team/6445/image/webp-3c9b371e0c77fbf887738df808136bf9.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/6800/image/webp-ed15b3200a911c112b78bf96c7eae068.webp",
-   "scoreA": 1,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "Gwangju Esports Series Asia 2026",
-   "tier": "A",
-   "startsAt": "2026-12-19T08:10:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "NwxllfMoN90",
-     "lang": "en",
-     "official": true,
-     "label": "[EN] 2026 GES ASIA Valorant Tournament : KR vs ASIA - DAY 1"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/nongshim-redforce-vs-rex-regum-qeon-1-19-12-2026"
-  },
-  {
    "id": "bo3-136349",
    "game": "CS2",
    "gameKey": "cs2",
@@ -658,6 +624,24 @@
    "startsAt": "2026-12-18T20:20:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/valorant/matches/bbl-esports-vs-gentle-mates-18-12-2026"
+  },
+  {
+   "id": "bo3-135811",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "CGN Esports",
+   "teamB": "Team Liquid",
+   "logoA": "https://files.bo3.gg/uploads/team/6845/image/webp-67eb2ee048797b791684fc860913308f.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/7320/image/webp-61ddbf1e442cbef32b8ab8fec1e5c2d4.webp",
+   "scoreA": 0,
+   "scoreB": 2,
+   "bo": 3,
+   "status": "finished",
+   "event": "Project Blender 2026: Phase 3",
+   "tier": "A",
+   "startsAt": "2026-12-18T18:00:00+03:00",
+   "streams": [],
+   "url": "https://bo3.gg/valorant/matches/cgn-esports-vs-team-liquid-18-12-2026"
   }
  ],
  "tournaments": [
@@ -671,6 +655,17 @@
    "end": "2026-12-20",
    "status": "current",
    "url": "https://bo3.gg/dota2/tournaments/iesf-world-esports-championship-2026"
+  },
+  {
+   "name": "eXTREMESLAND 2026",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "tier": "A",
+   "prize": 150000,
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "status": "current",
+   "url": "https://bo3.gg/tournaments/extremesland-2026"
   },
   {
    "name": "Project Blender 2026: Phase 3",
@@ -693,17 +688,6 @@
    "end": "2026-12-27",
    "status": "current",
    "url": "https://bo3.gg/dota2/tournaments/esl-challenger-china-season-4"
-  },
-  {
-   "name": "Gwangju Esports Series Asia 2026",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "tier": "A",
-   "prize": null,
-   "start": "2026-12-19",
-   "end": "2026-12-21",
-   "status": "current",
-   "url": "https://bo3.gg/valorant/tournaments/gwangju-esports-series-asia-2026"
   },
   {
    "name": "VCT 2027: Pacific Kickoff",
