@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:22:37+03:00",
+  "updatedAt": "2026-12-19T21:36:48+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -11,6 +11,16 @@
       "pct": 90,
       "url": "https://store.steampowered.com/app/1222140/",
       "steamAppId": "1222140"
+    },
+    {
+      "id": "steam-361420",
+      "title": "ASTRONEER",
+      "store": "Steam",
+      "old": 1100,
+      "neu": 110,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/361420/",
+      "steamAppId": "361420"
     },
     {
       "id": "steam-668580",
@@ -63,6 +73,16 @@
       "steamAppId": "72176"
     },
     {
+      "id": "steam-252490",
+      "title": "Rust",
+      "store": "Steam",
+      "old": 1699,
+      "neu": 850,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/252490/",
+      "steamAppId": "252490"
+    },
+    {
       "id": "steam-5671300",
       "title": "Meme City Mayhem",
       "store": "Steam",
@@ -73,44 +93,14 @@
       "steamAppId": "5671300"
     },
     {
-      "id": "steam-5657820",
-      "title": "101 Dogs Hidden in Cancun",
+      "id": "steam-5657800",
+      "title": "FateTrigger",
       "store": "Steam",
-      "old": 64,
-      "neu": 38,
-      "pct": 41,
-      "url": "https://store.steampowered.com/app/5657820/",
-      "steamAppId": "5657820"
-    },
-    {
-      "id": "steam-5286470",
-      "title": "Unending Empires",
-      "store": "Steam",
-      "old": 445,
-      "neu": 267,
+      "old": 147,
+      "neu": 88,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5286470/",
-      "steamAppId": "5286470"
-    },
-    {
-      "id": "steam-4799200",
-      "title": "Neophyte Protocol",
-      "store": "Steam",
-      "old": 385,
-      "neu": 231,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/4799200/",
-      "steamAppId": "4799200"
-    },
-    {
-      "id": "steam-413150",
-      "title": "Stardew Valley",
-      "store": "Steam",
-      "old": 299,
-      "neu": 179,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/413150/",
-      "steamAppId": "413150"
+      "url": "https://store.steampowered.com/app/5657800/",
+      "steamAppId": "5657800"
     },
     {
       "id": "steam-1245620",
@@ -133,14 +123,24 @@
       "steamAppId": "1086940"
     },
     {
-      "id": "steam-2358720",
-      "title": "Black Myth: Wukong",
+      "id": "steam-2406770",
+      "title": "Bodycam",
       "store": "Steam",
-      "old": 3599,
-      "neu": 2519,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/2358720/",
-      "steamAppId": "2358720"
+      "old": 1200,
+      "neu": 900,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/2406770/",
+      "steamAppId": "2406770"
+    },
+    {
+      "id": "steam-5215890",
+      "title": "На чужбине: Мой посуду",
+      "store": "Steam",
+      "old": 170,
+      "neu": 127,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/5215890/",
+      "steamAppId": "5215890"
     }
   ]
 }
