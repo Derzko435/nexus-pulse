@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T23:39:25+03:00",
+  "updatedAt": "2026-12-19T04:25:57+03:00",
   "source": "steam-store-appdetails",
-  "count": 34,
+  "count": 36,
   "apps": [
     {
       "appid": "730",
@@ -452,6 +452,42 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "668580",
+      "name": "Atomic Heart",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 76,
+      "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
+    },
+    {
+      "appid": "2183900",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 82,
+      "short_description": "Обретите сверхчеловеческую мощь космодесантника. Пустите в ход смертоносные навыки и разрушительное оружие, чтобы истребить безжалостных тиранидов. Защитите Империум в ярких одиночных боях или многопользовательских режимах с видом от третьего лица."
+    },
+    {
       "appid": "1326470",
       "name": "Sons Of The Forest",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
@@ -489,9 +525,41 @@
       "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
     },
     {
+      "appid": "72176",
+      "name": "Steam App 72176",
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
+      "genres": [],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "",
+      "catalogId": null,
+      "curated": true
+    },
+    {
+      "appid": "1808500",
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+      "genres": [
+        "Экшены"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
+    },
+    {
       "appid": "5667570",
       "name": "Блок Баш",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667570/8a40c970f17ddc79c4a45742f09e3cefada951bd/header_russian.jpg?t=1797610426",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667570/8a40c970f17ddc79c4a45742f09e3cefada951bd/header_russian.jpg?t=1797641504",
       "genres": [
         "Казуальные игры",
         "Инди",
@@ -507,29 +575,26 @@
       "short_description": "Три деревянные фигурки. Сможешь последним ходом убрать сразу две строки и два столбца? Отдохни за партией в Classic 8x8, реши более 1 300 головоломок и обустрой свой стол."
     },
     {
-      "appid": "5785520",
-      "name": "Isekai: Waifu Overlord - New Year DLC",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785520/87890b92552d4aa45bc50cf37aea7115d30c2de1/header.jpg?t=1797595599",
+      "appid": "4542520",
+      "name": "Motelia",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542520/b7759bdfbc119f74f72648a91f632cb0838e9f2c/header.jpg?t=1797618266",
       "genres": [
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Ролевые игры",
-        "Симуляторы",
-        "Бесплатные"
+        "Инди",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
+        "mac": false,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "В этом году под ёлкой тебя ждёт чертовски сексуальный подарок! Мэри Хелл обожает непристойные шалости, жадные взгляды и горячие рождественские ночи. Распакуй праздничный набор с новой героиней Крампус, праздничным артефактом и 500 гемами."
+      "short_description": "Clean the rooms. Hand out the keys. Forget the faces. A first-person horror game about the night shift at a roadside motel where every guest is hiding something, and the guest book is the only thing that remembers."
     },
     {
-      "appid": "3065180",
-      "name": "Dolls: The Hunt",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065180/d6b3d58ccd17b1525473b58865797e3a1d947b00/header.jpg?t=1797599255",
+      "appid": "4892750",
+      "name": "Santa's Escape",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892750/b285f62d5492b0ed560f6228a6a1b958d3bd27cc/header.jpg?t=1797613210",
       "genres": [
         "Экшены",
         "Приключенческие игры",
@@ -542,15 +607,16 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "DOLLS THE HUNT — это кооперативная многопользовательская игра для 4 игроков. Оказавшись в ловушке странного мира кукол, участники должны пройти смертельно опасные испытания и бороться за выживание в реалити-шоу, из которого невозможно сбежать."
+      "short_description": "It's Christmas Eve. Mid-delivery, the chimney gives way and Santa falls into a dark, silent house in Cedar Hollow, North Carolina. He isn't alone. Search the rooms, uncover what happened to the Stier family, and find a way out of the house that doesn't want him to leave."
     },
     {
-      "appid": "5663650",
-      "name": "Idle World: Trucks",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663650/5cd518dda1c98907bd878670421f6c719af8e831/header.jpg?t=1797608014",
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
       "genres": [
-        "Казуальные игры",
+        "Экшены",
         "Инди",
+        "Многопользовательские игры",
         "Симуляторы",
         "Стратегии",
         "Ранний доступ"
@@ -562,34 +628,17 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Полу-idle симулятор транспортной компании с большой целью: весь мир, доступный грузовикам, по настоящим дорогам. Начни в Бразилии, бери заказы, торгуй, строй гаражи и автопарк, который ездит без тебя. Играй где угодно с одним сохранением: ПК, Android, браузер и iOS (скоро)."
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
     },
     {
-      "appid": "4507500",
-      "name": "Socks Pair Up",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4507500/2fcdac856a910baf5e200672a401144795116b2a/header.jpg?t=1797606346",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Get a specialty sock shop ready to open in this first-person sorting game. Match socks by color, pattern, and length, then store each pair in an empty shelf slot. Each shelf has its own display style. Matched-pair milestones earn you skills that make the work easier."
-    },
-    {
-      "appid": "5041590",
-      "name": "Portal Deep",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041590/d47562cadc40fb854b01b0bcd5fa0abcc299e037/header.jpg?t=1797606090",
+      "appid": "5454350",
+      "name": "Mallet Knights: The Puck of Destiny.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454350/a5eda704464219010ccb08d5bd80edff6b11e0d2/header_russian.jpg?t=1797642892",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
-        "Инди"
+        "Казуальные игры",
+        "Инди",
+        "Спорт"
       ],
       "is_free": false,
       "platforms": {
@@ -598,26 +647,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Шутер с банихопом и сёрфом в 12-этажном загробном подземелье, полном монстр-девушек. Победи стражницу - и освободи её в откровенной анимированной сцене 18+. Пять героинь, 105 карточек, галерея и три концовки. Только для взрослых."
-    },
-    {
-      "appid": "108600",
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+      "short_description": "Аэрохоккей на льду для 1–4 игроков на одном диване или по сети. Наклоняйте DualSense, DualShock 4, Switch Pro / Joy-Con или Steam Deck (или играйте стиком и клавиатурой), рулите крошечным рыцарем на бите, забивайте шайбу и верните принцессу у дракона, который хочет реванш."
     }
   ]
 }
