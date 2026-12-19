@@ -1,33 +1,7 @@
 {
- "updatedAt": "2026-12-18T23:07:37+03:00",
+ "updatedAt": "2026-12-19T03:55:02+03:00",
  "source": "bo3.gg",
  "matches": [
-  {
-   "id": "bo3-135779",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "YFP",
-   "teamB": "Leones",
-   "logoA": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
-   "logoB": "",
-   "scoreA": 0,
-   "scoreB": 0,
-   "bo": 5,
-   "status": "live",
-   "event": "VCT 2027: Americas Kickoff - Last Chance Qualifier",
-   "tier": "A",
-   "startsAt": "2026-12-18T23:00:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "cTNdMbbNME8",
-     "lang": "en",
-     "official": false,
-     "label": "YFP vs LEO - 2027 VCT Americas Last Chance Qualifier - Grand Final"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-leones-18-12-2026"
-  },
   {
    "id": "bo3-136331",
    "game": "Dota 2",
@@ -368,6 +342,32 @@
    "url": "https://bo3.gg/valorant/matches/nongshim-redforce-vs-qt-dig-20-12-2026"
   },
   {
+   "id": "bo3-135779",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "teamA": "YFP",
+   "teamB": "Leones",
+   "logoA": "https://files.bo3.gg/uploads/team/7089/image/webp-ce3901004358ff26a835ac0e1d10d4c6.webp",
+   "logoB": "",
+   "scoreA": 3,
+   "scoreB": 1,
+   "bo": 5,
+   "status": "finished",
+   "event": "VCT 2027: Americas Kickoff - Last Chance Qualifier",
+   "tier": "A",
+   "startsAt": "2026-12-18T23:00:00+03:00",
+   "streams": [
+    {
+     "type": "youtube",
+     "id": "cTNdMbbNME8",
+     "lang": "en",
+     "official": false,
+     "label": "YFP vs LEO - 2027 VCT Americas Last Chance Qualifier - Grand Final"
+    }
+   ],
+   "url": "https://bo3.gg/valorant/matches/yfp-gaming-vs-leones-18-12-2026"
+  },
+  {
    "id": "bo3-135812",
    "game": "Valorant",
    "gameKey": "valorant",
@@ -700,32 +700,6 @@
    "startsAt": "2026-12-18T07:00:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/matches/flyquest-vs-stallions-cs-18-12-2026"
-  },
-  {
-   "id": "bo3-135778",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "Leones",
-   "teamB": "Elevate",
-   "logoA": "",
-   "logoB": "https://files.bo3.gg/uploads/team/7764/image/webp-06d1b300aad7bcdcb0aa2dc1a8754816.webp",
-   "scoreA": 2,
-   "scoreB": 0,
-   "bo": 3,
-   "status": "finished",
-   "event": "VCT 2027: Americas Kickoff - Last Chance Qualifier",
-   "tier": "A",
-   "startsAt": "2026-12-18T03:30:00+03:00",
-   "streams": [
-    {
-     "type": "youtube",
-     "id": "G_rsrJErMbg",
-     "lang": "en",
-     "official": false,
-     "label": "YFP vs ELV - 2027 VCT Americas Last Chance Qualifier - Round Robin"
-    }
-   ],
-   "url": "https://bo3.gg/valorant/matches/leones-vs-elevate-vlr-18-12-2026"
   }
  ],
  "tournaments": [
@@ -750,17 +724,6 @@
    "end": "2026-12-20",
    "status": "current",
    "url": "https://bo3.gg/tournaments/extremesland-2026"
-  },
-  {
-   "name": "VCT 2027: Americas Kickoff - Last Chance Qualifier",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "tier": "A",
-   "prize": null,
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "status": "current",
-   "url": "https://bo3.gg/valorant/tournaments/vct-2027-americas-kickoff-last-chance-qualifier"
   },
   {
    "name": "Project Blender 2026: Phase 3",
@@ -904,6 +867,17 @@
    "end": "2027-02-07",
    "status": "upcoming",
    "url": "https://bo3.gg/tournaments/intel-extreme-masters-krakow-2027"
+  },
+  {
+   "name": "PGL Cluj-Napoca 2027",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "tier": "S",
+   "prize": 1000000,
+   "start": "2027-02-11",
+   "end": "2027-02-21",
+   "status": "upcoming",
+   "url": "https://bo3.gg/tournaments/pgl-cluj-napoca-2027"
   }
  ]
 }
