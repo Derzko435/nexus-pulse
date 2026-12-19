@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T21:36:43+03:00",
+  "updatedAt": "2026-12-20T02:12:03+03:00",
   "source": "steam-store-appdetails",
-  "count": 34,
+  "count": 36,
   "apps": [
     {
       "appid": "730",
@@ -452,6 +452,23 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "361420",
+      "name": "ASTRONEER",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
+      "genres": [
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Меняйте новые странные миры и лепите их, как глину. Постройте базу, освойте управление ресурсами, автоматизируйте производственные линии и разгадайте тайны вселенной в одиночку или с друзьями."
+    },
+    {
       "appid": "668580",
       "name": "Atomic Heart",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
@@ -541,6 +558,26 @@
       "curated": true
     },
     {
+      "appid": "252490",
+      "name": "Rust",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Многопользовательские игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": 69,
+      "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
+    },
+    {
       "appid": "5671300",
       "name": "Meme City Mayhem",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671300/c1d579430722891c9c0e4476545110a8450d4d3f/header.jpg?t=1797667581",
@@ -561,12 +598,13 @@
       "short_description": "Meme City Mayhem is a chaotic action game where you can explore a colorful city, steal cars, earn money and cause hilarious mayhem. Jump behind the wheel and let chaos take over!"
     },
     {
-      "appid": "5657820",
-      "name": "101 Dogs Hidden in Cancun",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657820/8f69cfa85af69edeadb57489947eb2c938261334/header.jpg?t=1797639867",
+      "appid": "5657800",
+      "name": "FateTrigger",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657800/b6cc600ab063805d3b19e5d4257bdd27d53ff78e/header.jpg?t=1797659199",
       "genres": [
         "Казуальные игры",
-        "Инди"
+        "Инди",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
@@ -575,35 +613,19 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Присоединяйтесь к этому приключению и откройте для себя тайники 101 собаки в Канкуне 🐾 на созданном вручную ландшафте. 🏆 Зарабатывайте множество достижений. Сколько 🐶 вы сможете найти? 🔎 Поторопитесь! ⏱️"
+      "short_description": "Шесть камор, один патрон. FateTrigger — онлайн-игра в русскую рулетку для 2–4 игроков. Рискуй жизнью, чтобы заработать монеты, или трать их, чтобы целиться в соперников. В этой игре на удачу, стратегию и обман кто останется последним выжившим?"
     },
     {
-      "appid": "5286470",
-      "name": "Unending Empires",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286470/180e7e825d8a78af18ccdeb3a3fba1dcd188285e/header.jpg?t=1797642904",
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
       "genres": [
         "Экшены",
         "Инди",
+        "Многопользовательские игры",
         "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Lead your civilization through the ages in this historical and sci-fi real-time strategy game. Evolve 7 nations into 32 new possible identities, retrofit veteran armies, build world Wonders and fight across seven ages with up to 6 players online or against cunning AI. Play your way and make history!"
-    },
-    {
-      "appid": "4799200",
-      "name": "Neophyte Protocol",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799200/8c83ac6ff1f2a96e3bdfc6eda5df1a4cf0e5f39d/header.jpg?t=1797641702",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Стратегии"
+        "Стратегии",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
@@ -612,7 +634,25 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Fight through massive alien hordes, craft devastating builds, and discover powerful loot combinations in this fast-paced sci-fi action roguelite. Every decision shapes your run as you push your build to impossible levels of power, alone or with up to four players."
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+    },
+    {
+      "appid": "5215890",
+      "name": "На чужбине: Мой посуду",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215890/b7e8b7ef15f38b8e1ef4804efa21bd262d54588f/header_russian.jpg?t=1797650183",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Ехал в Америку за длинным долларом, а пока скопилась только гора грязной посуды. Отмывайте тарелки от первого лица и запускайте цепные реакции в самый разгар ужина. На что пустить выручку? На новую щётку, на погашение долга или на жильё получше палатки?"
     }
   ]
 }
