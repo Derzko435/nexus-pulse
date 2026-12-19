@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T11:08:20+03:00",
+  "updatedAt": "2026-12-19T17:22:32+03:00",
   "source": "steam-store-appdetails",
-  "count": 34,
+  "count": 35,
   "apps": [
     {
       "appid": "730",
@@ -452,6 +452,25 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "433340",
+      "name": "Slime Rancher",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": 81,
+      "short_description": "Slime Rancher это рассказ o Беатрикс ЛёБо, об отважном молодом фермере, которая решает провести всю оставшуюся жизнь на планете «Беспредельное Запределье», что находится тысячи световых лет от Земли. Там Беатрикс пытается заработать себе на жизнь разводом слаймов. С позитивным настроем «Надо – значит, сделаю!"
+    },
+    {
       "appid": "668580",
       "name": "Atomic Heart",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
@@ -468,6 +487,24 @@
       },
       "metacritic": 76,
       "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
+    },
+    {
+      "appid": "2183900",
+      "name": "Warhammer 40,000: Space Marine 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 82,
+      "short_description": "Обретите сверхчеловеческую мощь космодесантника. Пустите в ход смертоносные навыки и разрушительное оружие, чтобы истребить безжалостных тиранидов. Защитите Империум в ярких одиночных боях или многопользовательских режимах с видом от третьего лица."
     },
     {
       "appid": "1326470",
@@ -505,12 +542,11 @@
       "curated": true
     },
     {
-      "appid": "4542520",
-      "name": "Motelia",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542520/b7759bdfbc119f74f72648a91f632cb0838e9f2c/header.jpg?t=1797618266",
+      "appid": "1808500",
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
       "genres": [
-        "Инди",
-        "Симуляторы"
+        "Экшены"
       ],
       "is_free": false,
       "platforms": {
@@ -519,12 +555,29 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Clean the rooms. Hand out the keys. Forget the faces. A first-person horror game about the night shift at a roadside motel where every guest is hiding something, and the guest book is the only thing that remembers."
+      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
     },
     {
-      "appid": "1903340",
-      "name": "Clair Obscur: Expedition 33",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
+      "appid": "5657820",
+      "name": "101 Dogs Hidden in Cancun",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657820/8f69cfa85af69edeadb57489947eb2c938261334/header.jpg?t=1797639867",
+      "genres": [
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Присоединяйтесь к этому приключению и откройте для себя тайники 101 собаки в Канкуне 🐾 на созданном вручную ландшафте. 🏆 Зарабатывайте множество достижений. Сколько 🐶 вы сможете найти? 🔎 Поторопитесь! ⏱️"
+    },
+    {
+      "appid": "1297900",
+      "name": "Gothic 1 Remake",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1797617694",
       "genres": [
         "Экшены",
         "Ролевые игры"
@@ -535,20 +588,36 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": 91,
-      "short_description": "Возглавьте Экспедицию 33 и уничтожьте Художницу, чтобы она никогда больше не смогла нарисовать смерть. Исследуйте мир чудес, созданный на основе Прекрасной эпохи Франции, и побеждайте уникальных врагов в пошаговой ролевой игре с механикой реального времени."
+      "metacritic": null,
+      "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
-      "appid": "2406770",
-      "name": "Bodycam",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "appid": "5286470",
+      "name": "Unending Empires",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5286470/180e7e825d8a78af18ccdeb3a3fba1dcd188285e/header.jpg?t=1797642904",
       "genres": [
         "Экшены",
         "Инди",
-        "Многопользовательские игры",
         "Симуляторы",
-        "Стратегии",
-        "Ранний доступ"
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Lead your civilization through the ages in this historical and sci-fi real-time strategy game. Evolve 7 nations into 32 new possible identities, retrofit veteran armies, build world Wonders and fight across seven ages with up to 6 players online or against cunning AI. Play your way and make history!"
+    },
+    {
+      "appid": "4799200",
+      "name": "Neophyte Protocol",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799200/8c83ac6ff1f2a96e3bdfc6eda5df1a4cf0e5f39d/header.jpg?t=1797641702",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
@@ -557,62 +626,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
-    },
-    {
-      "appid": "3321460",
-      "name": "Crimson Desert Enhanced",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Crimson Desert – это action adventure игра с открытым миром, действие которой разворачивается на континенте Пайвел. Присоединяйтесь к Клиффу, чтобы вернуть потерянное и спасти мир от надвигающейся угрозы. Исследуйте бескрайние просторы и тайны Бездны, прокладывая свой путь через сражения и открытия."
-    },
-    {
-      "appid": "5644060",
-      "name": "Lost Wallet",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644060/9b5a2daa52dfb6a9299cc8e9d1210e93e4b37f2d/header.jpg?t=1797620402",
-      "genres": [
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Кооперативная игра про завод: от 1 до 4 игроков. От 300 миллионов до миллиарда жёстких дисков, и только на одном 8 000 биткоинов. Строй экстракторы, сканеры, сортировщики и плавильные печи, перерабатывай пустые диски и копай гору, пока не найдёшь его."
-    },
-    {
-      "appid": "5041810",
-      "name": "My Naughty Secretary: Private Overtime",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041810/25e18c57fc315aac0fe5dc3cf32408c11efaabd5/header.jpg?t=1797624952",
-      "genres": [
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "My Naughty Secretary: Private Overtime — взрослая визуальная новелла о запретном служебном романе. Сблизьтесь с новой секретаршей Эмили, делайте выборы, расследуйте корпоративный заговор и открывайте откровенные 18+ сцены."
+      "short_description": "Fight through massive alien hordes, craft devastating builds, and discover powerful loot combinations in this fast-paced sci-fi action roguelite. Every decision shapes your run as you push your build to impossible levels of power, alone or with up to four players."
     }
   ]
 }

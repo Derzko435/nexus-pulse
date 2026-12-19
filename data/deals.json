@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:08:26+03:00",
+  "updatedAt": "2026-12-19T17:22:37+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -11,16 +11,6 @@
       "pct": 90,
       "url": "https://store.steampowered.com/app/1222140/",
       "steamAppId": "1222140"
-    },
-    {
-      "id": "steam-433340",
-      "title": "Slime Rancher",
-      "store": "Steam",
-      "old": 799,
-      "neu": 79,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/433340/",
-      "steamAppId": "433340"
     },
     {
       "id": "steam-668580",
@@ -53,6 +43,16 @@
       "steamAppId": "1326470"
     },
     {
+      "id": "steam-1144200",
+      "title": "Ready or Not",
+      "store": "Steam",
+      "old": 2240,
+      "neu": 896,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/1144200/",
+      "steamAppId": "1144200"
+    },
+    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,14 +63,14 @@
       "steamAppId": "72176"
     },
     {
-      "id": "steam-1808500",
-      "title": "ARC Raiders",
+      "id": "steam-5671300",
+      "title": "Meme City Mayhem",
       "store": "Steam",
-      "old": 3220,
-      "neu": 1610,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/1808500/",
-      "steamAppId": "1808500"
+      "old": 64,
+      "neu": 38,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5671300/",
+      "steamAppId": "5671300"
     },
     {
       "id": "steam-5657820",
@@ -81,16 +81,6 @@
       "pct": 41,
       "url": "https://store.steampowered.com/app/5657820/",
       "steamAppId": "5657820"
-    },
-    {
-      "id": "steam-1297900",
-      "title": "Gothic 1 Remake",
-      "store": "Steam",
-      "old": 2699,
-      "neu": 1619,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/1297900/",
-      "steamAppId": "1297900"
     },
     {
       "id": "steam-5286470",
@@ -141,6 +131,16 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/1086940/",
       "steamAppId": "1086940"
+    },
+    {
+      "id": "steam-2358720",
+      "title": "Black Myth: Wukong",
+      "store": "Steam",
+      "old": 3599,
+      "neu": 2519,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/2358720/",
+      "steamAppId": "2358720"
     }
   ]
 }
