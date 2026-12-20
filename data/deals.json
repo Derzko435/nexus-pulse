@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:20:13+03:00",
+  "updatedAt": "2026-12-20T15:39:06+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -11,6 +11,16 @@
       "pct": 90,
       "url": "https://store.steampowered.com/app/1222140/",
       "steamAppId": "1222140"
+    },
+    {
+      "id": "steam-1149460",
+      "title": "ICARUS",
+      "store": "Steam",
+      "old": 1400,
+      "neu": 140,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1149460/",
+      "steamAppId": "1149460"
     },
     {
       "id": "steam-668580",
@@ -43,16 +53,6 @@
       "steamAppId": "1326470"
     },
     {
-      "id": "steam-1144200",
-      "title": "Ready or Not",
-      "store": "Steam",
-      "old": 2240,
-      "neu": 896,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/1144200/",
-      "steamAppId": "1144200"
-    },
-    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,14 +63,24 @@
       "steamAppId": "72176"
     },
     {
-      "id": "steam-5692010",
-      "title": "ファンタジーアビス2",
+      "id": "steam-252490",
+      "title": "Rust",
       "store": "Steam",
-      "old": 3765,
-      "neu": 2258,
+      "old": 1699,
+      "neu": 850,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/252490/",
+      "steamAppId": "252490"
+    },
+    {
+      "id": "steam-5267460",
+      "title": "Manabit",
+      "store": "Steam",
+      "old": 855,
+      "neu": 513,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5692010/",
-      "steamAppId": "5692010"
+      "url": "https://store.steampowered.com/app/5267460/",
+      "steamAppId": "5267460"
     },
     {
       "id": "steam-4138540",
@@ -83,16 +93,6 @@
       "steamAppId": "4138540"
     },
     {
-      "id": "steam-413150",
-      "title": "Stardew Valley",
-      "store": "Steam",
-      "old": 299,
-      "neu": 179,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/413150/",
-      "steamAppId": "413150"
-    },
-    {
       "id": "steam-4630030",
       "title": "PieceMonsters",
       "store": "Steam",
@@ -101,6 +101,26 @@
       "pct": 40,
       "url": "https://store.steampowered.com/app/4630030/",
       "steamAppId": "4630030"
+    },
+    {
+      "id": "steam-5530250",
+      "title": "Ho Ho Hang On!",
+      "store": "Steam",
+      "old": 130,
+      "neu": 78,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5530250/",
+      "steamAppId": "5530250"
+    },
+    {
+      "id": "steam-4658470",
+      "title": "Goldfish Simulator",
+      "store": "Steam",
+      "old": 99,
+      "neu": 59,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/4658470/",
+      "steamAppId": "4658470"
     },
     {
       "id": "steam-1245620",
@@ -121,26 +141,6 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/1086940/",
       "steamAppId": "1086940"
-    },
-    {
-      "id": "steam-5387270",
-      "title": "Pirates' Spat",
-      "store": "Steam",
-      "old": 280,
-      "neu": 196,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5387270/",
-      "steamAppId": "5387270"
-    },
-    {
-      "id": "steam-2406770",
-      "title": "Bodycam",
-      "store": "Steam",
-      "old": 1200,
-      "neu": 900,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/2406770/",
-      "steamAppId": "2406770"
     }
   ]
 }

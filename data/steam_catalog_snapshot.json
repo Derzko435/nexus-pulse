@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T08:20:07+03:00",
+  "updatedAt": "2026-12-20T15:39:01+03:00",
   "source": "steam-store-appdetails",
-  "count": 36,
+  "count": 35,
   "apps": [
     {
       "appid": "730",
@@ -541,42 +541,6 @@
       "curated": true
     },
     {
-      "appid": "1808500",
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
-      "genres": [
-        "Экшены"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
-    },
-    {
-      "appid": "5671300",
-      "name": "Meme City Mayhem",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671300/c1d579430722891c9c0e4476545110a8450d4d3f/header.jpg?t=1797729839",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Гонки",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Meme City Mayhem is a chaotic action game where you can explore a colorful city, steal cars, earn money and cause hilarious mayhem. Jump behind the wheel and let chaos take over!"
-    },
-    {
       "appid": "5692010",
       "name": "ファンタジーアビス2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692010/73631b29dabd5d816764af0c61a5c84c12094931/header.jpg?t=1797688491",
@@ -591,6 +555,40 @@
       },
       "metacritic": null,
       "short_description": "In the Kingdom of Falona, Celes hears rumors of an assassination plot. She tells her younger sister Ena she’s setting out to uncover the truth. Her journey to find the mastermind begins! Recruit allies and unleash five-member combo attacks in this turn-based pixel-art RPG."
+    },
+    {
+      "appid": "4138540",
+      "name": "Stuck in a Trench",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4138540/7e321be85557b1b0649c06e4f1f363dba30d8140/header.jpg?t=1797718931",
+      "genres": [
+        "Ролевые игры",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Вы — Верховное командование. Руководите генералами, пока они отправляют солдат через военные траншеи, принимайте мучительные стратегические решения, извлекайте уроки из исходов кампаний и создавайте долговечное наследие на многих фронтах."
+    },
+    {
+      "appid": "4630030",
+      "name": "PieceMonsters",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4630030/27249b9efaeeae74ff7f691d38b5dcec784c3126/header.jpg?t=1797726995",
+      "genres": [
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Monster Raising × Build-Crafting × Puzzle Build your own party, combine equipment like puzzle pieces to strengthen your monsters, and defeat endless waves of enemies!"
     },
     {
       "appid": "5387270",
@@ -630,24 +628,6 @@
       },
       "metacritic": null,
       "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
-    },
-    {
-      "appid": "5209780",
-      "name": "Vinaigrette 3",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209780/3de578c6b798529daa276a5007bcd6c88609a2f3/header.jpg?t=1797704864",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Многопользовательские игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Vinaigrette 3 — это многопользовательский сессионный шутер с видом от первого и третьего лица, гибкой настройкой матчей, без экранов загрузок."
     }
   ]
 }
