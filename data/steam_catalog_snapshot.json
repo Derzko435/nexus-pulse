@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T15:39:01+03:00",
+  "updatedAt": "2026-12-20T21:37:52+03:00",
   "source": "steam-store-appdetails",
-  "count": 35,
+  "count": 36,
   "apps": [
     {
       "appid": "730",
@@ -452,6 +452,24 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "1149460",
+      "name": "ICARUS",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "ICARUS - это сеансовая PvE-игра на выживание, в которую могут играть до восьми игроков. Исследуйте суровые просторы чужой планеты, где когда-то была предпринята неудачная попытка терраформирования. Ваша задача - добыть экзотику и вернуться на орбиту для разработки более совершенного оборудования."
+    },
+    {
       "appid": "668580",
       "name": "Atomic Heart",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
@@ -507,24 +525,6 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
-      "appid": "1144200",
-      "name": "Ready or Not",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
-    },
-    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -541,11 +541,33 @@
       "curated": true
     },
     {
-      "appid": "5692010",
-      "name": "ファンタジーアビス2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692010/73631b29dabd5d816764af0c61a5c84c12094931/header.jpg?t=1797688491",
+      "appid": "252490",
+      "name": "Rust",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
       "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Многопользовательские игры",
         "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": 69,
+      "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
+    },
+    {
+      "appid": "5267460",
+      "name": "Manabit",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267460/5564527f3f81a7b22940653667e7b1950665048f/header.jpg?t=1797752553",
+      "genres": [
+        "Анимация и моделирование",
+        "Дизайн и иллюстрация",
+        "Разработка игр"
       ],
       "is_free": false,
       "platforms": {
@@ -554,7 +576,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "In the Kingdom of Falona, Celes hears rumors of an assassination plot. She tells her younger sister Ena she’s setting out to uncover the truth. Her journey to find the mastermind begins! Recruit allies and unleash five-member combo attacks in this turn-based pixel-art RPG."
+      "short_description": "Manabit — это полноценная студия дизайна для настоящих художников, ориентированная прежде всего на пиксель-артистов и геймдизайнеров. Современный подход к цифровому рисованию: недеструктивный рабочий процесс, кисти, сцены, сдвиг оттенка и полностью редактируемые фигуры."
     },
     {
       "appid": "4138540",
@@ -591,34 +613,31 @@
       "short_description": "Monster Raising × Build-Crafting × Puzzle Build your own party, combine equipment like puzzle pieces to strengthen your monsters, and defeat endless waves of enemies!"
     },
     {
-      "appid": "5387270",
-      "name": "Pirates' Spat",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387270/5bb14f6a9905c72220d34e84b88386b282b51cb9/header.jpg?t=1797704771",
+      "appid": "5530250",
+      "name": "Ho Ho Hang On!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530250/f019138736af688f148f9d1c27bd87e979f6e7ab/header.jpg?t=1797733053",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
-        "Казуальные игры"
+        "Казуальные игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": true
       },
       "metacritic": null,
-      "short_description": "A pirate game for 1 to 4 players sharing a single screen. Battle enemies, solve puzzles, and uncover relics. Bury your gold, steal from your crewmates… but make it back to the boat together! Cooperate to survive, squabble to get rich!"
+      "short_description": "Slingshot Santa around Christmas trees, skim the rooftops and land presents on moving boats. Two buttons, twenty districts and one very nervous reindeer. Delivery is mandatory. Dignity is optional."
     },
     {
-      "appid": "2406770",
-      "name": "Bodycam",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "appid": "4658470",
+      "name": "Goldfish Simulator",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4658470/fc17194755a50686bc3926fdad1c8c5422cd3b75/header.jpg?t=1797740271",
       "genres": [
-        "Экшены",
+        "Казуальные игры",
         "Инди",
-        "Многопользовательские игры",
-        "Симуляторы",
-        "Стратегии",
-        "Ранний доступ"
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -627,7 +646,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+      "short_description": "Goldfish Simulator: “Endless Move” is a meditative idle goldfish simulation game. The goldfish react as if they were alive, and their movements are realistic and elegant."
     }
   ]
 }
