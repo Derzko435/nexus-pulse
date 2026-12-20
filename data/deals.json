@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:12:08+03:00",
+  "updatedAt": "2026-12-20T08:20:13+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -63,26 +63,6 @@
       "steamAppId": "72176"
     },
     {
-      "id": "steam-1808500",
-      "title": "ARC Raiders",
-      "store": "Steam",
-      "old": 3220,
-      "neu": 1610,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/1808500/",
-      "steamAppId": "1808500"
-    },
-    {
-      "id": "steam-5671300",
-      "title": "Meme City Mayhem",
-      "store": "Steam",
-      "old": 64,
-      "neu": 38,
-      "pct": 41,
-      "url": "https://store.steampowered.com/app/5671300/",
-      "steamAppId": "5671300"
-    },
-    {
       "id": "steam-5692010",
       "title": "ファンタジーアビス2",
       "store": "Steam",
@@ -91,6 +71,36 @@
       "pct": 40,
       "url": "https://store.steampowered.com/app/5692010/",
       "steamAppId": "5692010"
+    },
+    {
+      "id": "steam-4138540",
+      "title": "Stuck in a Trench",
+      "store": "Steam",
+      "old": 445,
+      "neu": 267,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/4138540/",
+      "steamAppId": "4138540"
+    },
+    {
+      "id": "steam-413150",
+      "title": "Stardew Valley",
+      "store": "Steam",
+      "old": 299,
+      "neu": 179,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/413150/",
+      "steamAppId": "413150"
+    },
+    {
+      "id": "steam-4630030",
+      "title": "PieceMonsters",
+      "store": "Steam",
+      "old": 240,
+      "neu": 144,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/4630030/",
+      "steamAppId": "4630030"
     },
     {
       "id": "steam-1245620",
@@ -131,16 +141,6 @@
       "pct": 25,
       "url": "https://store.steampowered.com/app/2406770/",
       "steamAppId": "2406770"
-    },
-    {
-      "id": "steam-5209780",
-      "title": "Vinaigrette 3",
-      "store": "Steam",
-      "old": 150,
-      "neu": 112,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/5209780/",
-      "steamAppId": "5209780"
     }
   ]
 }

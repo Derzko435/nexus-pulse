@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:12:03+03:00",
+  "updatedAt": "2026-12-20T08:20:07+03:00",
   "source": "steam-store-appdetails",
   "count": 36,
   "apps": [
@@ -452,23 +452,6 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
-      "appid": "361420",
-      "name": "ASTRONEER",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-      "genres": [
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Меняйте новые странные миры и лепите их, как глину. Постройте базу, освойте управление ресурсами, автоматизируйте производственные линии и разгадайте тайны вселенной в одиночку или с друзьями."
-    },
-    {
       "appid": "668580",
       "name": "Atomic Heart",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
@@ -558,29 +541,25 @@
       "curated": true
     },
     {
-      "appid": "252490",
-      "name": "Rust",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "appid": "1808500",
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
       "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Многопользовательские игры",
-        "Ролевые игры"
+        "Экшены"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
+        "mac": false,
         "linux": false
       },
-      "metacritic": 69,
-      "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
+      "metacritic": null,
+      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
     },
     {
       "appid": "5671300",
       "name": "Meme City Mayhem",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671300/c1d579430722891c9c0e4476545110a8450d4d3f/header.jpg?t=1797667581",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671300/c1d579430722891c9c0e4476545110a8450d4d3f/header.jpg?t=1797729839",
       "genres": [
         "Экшены",
         "Приключенческие игры",
@@ -598,13 +577,11 @@
       "short_description": "Meme City Mayhem is a chaotic action game where you can explore a colorful city, steal cars, earn money and cause hilarious mayhem. Jump behind the wheel and let chaos take over!"
     },
     {
-      "appid": "5657800",
-      "name": "FateTrigger",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657800/b6cc600ab063805d3b19e5d4257bdd27d53ff78e/header.jpg?t=1797659199",
+      "appid": "5692010",
+      "name": "ファンタジーアビス2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692010/73631b29dabd5d816764af0c61a5c84c12094931/header.jpg?t=1797688491",
       "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Стратегии"
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -613,7 +590,25 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Шесть камор, один патрон. FateTrigger — онлайн-игра в русскую рулетку для 2–4 игроков. Рискуй жизнью, чтобы заработать монеты, или трать их, чтобы целиться в соперников. В этой игре на удачу, стратегию и обман кто останется последним выжившим?"
+      "short_description": "In the Kingdom of Falona, Celes hears rumors of an assassination plot. She tells her younger sister Ena she’s setting out to uncover the truth. Her journey to find the mastermind begins! Recruit allies and unleash five-member combo attacks in this turn-based pixel-art RPG."
+    },
+    {
+      "appid": "5387270",
+      "name": "Pirates' Spat",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387270/5bb14f6a9905c72220d34e84b88386b282b51cb9/header.jpg?t=1797704771",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "A pirate game for 1 to 4 players sharing a single screen. Battle enemies, solve puzzles, and uncover relics. Bury your gold, steal from your crewmates… but make it back to the boat together! Cooperate to survive, squabble to get rich!"
     },
     {
       "appid": "2406770",
@@ -637,22 +632,22 @@
       "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
     },
     {
-      "appid": "5215890",
-      "name": "На чужбине: Мой посуду",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5215890/b7e8b7ef15f38b8e1ef4804efa21bd262d54588f/header_russian.jpg?t=1797650183",
+      "appid": "5209780",
+      "name": "Vinaigrette 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209780/3de578c6b798529daa276a5007bcd6c88609a2f3/header.jpg?t=1797704864",
       "genres": [
-        "Казуальные игры",
+        "Экшены",
         "Инди",
-        "Симуляторы"
+        "Многопользовательские игры"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
         "mac": false,
-        "linux": false
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Ехал в Америку за длинным долларом, а пока скопилась только гора грязной посуды. Отмывайте тарелки от первого лица и запускайте цепные реакции в самый разгар ужина. На что пустить выручку? На новую щётку, на погашение долга или на жильё получше палатки?"
+      "short_description": "Vinaigrette 3 — это многопользовательский сессионный шутер с видом от первого и третьего лица, гибкой настройкой матчей, без экранов загрузок."
     }
   ]
 }
