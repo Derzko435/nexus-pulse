@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:37:52+03:00",
+  "updatedAt": "2026-12-21T02:42:34+03:00",
   "source": "steam-store-appdetails",
   "count": 36,
   "apps": [
@@ -470,6 +470,23 @@
       "short_description": "ICARUS - это сеансовая PvE-игра на выживание, в которую могут играть до восьми игроков. Исследуйте суровые просторы чужой планеты, где когда-то была предпринята неудачная попытка терраформирования. Ваша задача - добыть экзотику и вернуться на орбиту для разработки более совершенного оборудования."
     },
     {
+      "appid": "361420",
+      "name": "ASTRONEER",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
+      "genres": [
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Меняйте новые странные миры и лепите их, как глину. Постройте базу, освойте управление ресурсами, автоматизируйте производственные линии и разгадайте тайны вселенной в одиночку или с друзьями."
+    },
+    {
       "appid": "668580",
       "name": "Atomic Heart",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
@@ -525,6 +542,24 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
+    },
+    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -539,26 +574,6 @@
       "short_description": "",
       "catalogId": null,
       "curated": true
-    },
-    {
-      "appid": "252490",
-      "name": "Rust",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Многопользовательские игры",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": 69,
-      "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
       "appid": "5267460",
@@ -611,24 +626,6 @@
       },
       "metacritic": null,
       "short_description": "Monster Raising × Build-Crafting × Puzzle Build your own party, combine equipment like puzzle pieces to strengthen your monsters, and defeat endless waves of enemies!"
-    },
-    {
-      "appid": "5530250",
-      "name": "Ho Ho Hang On!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530250/f019138736af688f148f9d1c27bd87e979f6e7ab/header.jpg?t=1797733053",
-      "genres": [
-        "Экшены",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Slingshot Santa around Christmas trees, skim the rooftops and land presents on moving boats. Two buttons, twenty districts and one very nervous reindeer. Delivery is mandatory. Dignity is optional."
     },
     {
       "appid": "4658470",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:37:58+03:00",
+  "updatedAt": "2026-12-21T02:42:39+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -21,16 +21,6 @@
       "pct": 90,
       "url": "https://store.steampowered.com/app/1149460/",
       "steamAppId": "1149460"
-    },
-    {
-      "id": "steam-361420",
-      "title": "ASTRONEER",
-      "store": "Steam",
-      "old": 1100,
-      "neu": 110,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/361420/",
-      "steamAppId": "361420"
     },
     {
       "id": "steam-668580",
@@ -63,16 +53,6 @@
       "steamAppId": "1326470"
     },
     {
-      "id": "steam-1144200",
-      "title": "Ready or Not",
-      "store": "Steam",
-      "old": 2240,
-      "neu": 896,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/1144200/",
-      "steamAppId": "1144200"
-    },
-    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -83,44 +63,54 @@
       "steamAppId": "72176"
     },
     {
-      "id": "steam-5267460",
-      "title": "Manabit",
+      "id": "steam-1808500",
+      "title": "ARC Raiders",
       "store": "Steam",
-      "old": 855,
-      "neu": 513,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5267460/",
-      "steamAppId": "5267460"
+      "old": 3220,
+      "neu": 1610,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/1808500/",
+      "steamAppId": "1808500"
     },
     {
-      "id": "steam-4138540",
-      "title": "Stuck in a Trench",
+      "id": "steam-1297900",
+      "title": "Gothic 1 Remake",
       "store": "Steam",
-      "old": 445,
-      "neu": 267,
+      "old": 2699,
+      "neu": 1619,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/4138540/",
-      "steamAppId": "4138540"
+      "url": "https://store.steampowered.com/app/1297900/",
+      "steamAppId": "1297900"
     },
     {
-      "id": "steam-4630030",
-      "title": "PieceMonsters",
+      "id": "steam-5518300",
+      "title": "Bladestone: A Tale of Sword & Sorcery",
       "store": "Steam",
-      "old": 240,
-      "neu": 144,
+      "old": 575,
+      "neu": 345,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/4630030/",
-      "steamAppId": "4630030"
+      "url": "https://store.steampowered.com/app/5518300/",
+      "steamAppId": "5518300"
     },
     {
-      "id": "steam-4658470",
-      "title": "Goldfish Simulator",
+      "id": "steam-5579140",
+      "title": "Избегни призыва, женись на мне",
       "store": "Steam",
-      "old": 99,
-      "neu": 59,
+      "old": 195,
+      "neu": 117,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/4658470/",
-      "steamAppId": "4658470"
+      "url": "https://store.steampowered.com/app/5579140/",
+      "steamAppId": "5579140"
+    },
+    {
+      "id": "steam-5199430",
+      "title": "PLOW",
+      "store": "Steam",
+      "old": 130,
+      "neu": 78,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5199430/",
+      "steamAppId": "5199430"
     },
     {
       "id": "steam-1245620",
@@ -141,6 +131,16 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/1086940/",
       "steamAppId": "1086940"
+    },
+    {
+      "id": "steam-108600",
+      "title": "Project Zomboid",
+      "store": "Steam",
+      "old": 1050,
+      "neu": 703,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/108600/",
+      "steamAppId": "108600"
     }
   ]
 }
