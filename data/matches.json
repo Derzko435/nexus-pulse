@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:54:35+03:00",
+ "updatedAt": "2026-12-20T22:37:41+03:00",
  "source": "bo3.gg",
  "matches": [
   {
@@ -10,10 +10,10 @@
    "teamB": "Eintracht Frankfurt",
    "logoA": "https://files.bo3.gg/uploads/team/6355/image/webp-66ed44c460716b281a2e732a045410d6.webp",
    "logoB": "https://files.bo3.gg/uploads/team/9870/image/webp-79c2789b81a43de90712cd658d105028.webp",
-   "scoreA": 0,
-   "scoreB": 0,
+   "scoreA": 3,
+   "scoreB": 1,
    "bo": 5,
-   "status": "upcoming",
+   "status": "finished",
    "event": "Project Blender 2026: Phase 3",
    "tier": "A",
    "startsAt": "2026-12-20T19:00:00+03:00",
@@ -24,6 +24,13 @@
      "lang": "en",
      "official": true,
      "label": "valorant_emea"
+    },
+    {
+     "type": "twitch",
+     "channel": "yinsu",
+     "lang": "en",
+     "official": true,
+     "label": "yinsu"
     },
     {
      "type": "twitch",
@@ -518,38 +525,9 @@
    "startsAt": "2026-12-18T20:20:00+03:00",
    "streams": [],
    "url": "https://bo3.gg/valorant/matches/bbl-esports-vs-gentle-mates-18-12-2026"
-  },
-  {
-   "id": "bo3-135811",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "teamA": "CGN Esports",
-   "teamB": "Team Liquid",
-   "logoA": "https://files.bo3.gg/uploads/team/6845/image/webp-67eb2ee048797b791684fc860913308f.webp",
-   "logoB": "https://files.bo3.gg/uploads/team/7320/image/webp-61ddbf1e442cbef32b8ab8fec1e5c2d4.webp",
-   "scoreA": 0,
-   "scoreB": 2,
-   "bo": 3,
-   "status": "finished",
-   "event": "Project Blender 2026: Phase 3",
-   "tier": "A",
-   "startsAt": "2026-12-18T18:00:00+03:00",
-   "streams": [],
-   "url": "https://bo3.gg/valorant/matches/cgn-esports-vs-team-liquid-18-12-2026"
   }
  ],
  "tournaments": [
-  {
-   "name": "Project Blender 2026: Phase 3",
-   "game": "Valorant",
-   "gameKey": "valorant",
-   "tier": "A",
-   "prize": 97056,
-   "start": "2026-12-18",
-   "end": "2026-12-21",
-   "status": "current",
-   "url": "https://bo3.gg/valorant/tournaments/project-blender-2026-phase-3"
-  },
   {
    "name": "VCT 2027: EMEA Kickoff",
    "game": "Valorant",
@@ -714,6 +692,17 @@
    "end": "2027-03-28",
    "status": "upcoming",
    "url": "https://bo3.gg/tournaments/pgl-lodz-2027"
+  },
+  {
+   "name": "BLAST Open Spring 2027",
+   "game": "CS2",
+   "gameKey": "cs2",
+   "tier": "S",
+   "prize": 1100000,
+   "start": "2027-03-19",
+   "end": "2027-03-29",
+   "status": "upcoming",
+   "url": "https://bo3.gg/tournaments/blast-open-spring-2027"
   }
  ]
 }
