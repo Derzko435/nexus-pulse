@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T22:20:48+03:00",
+ "updatedAt": "2026-12-20T03:06:36+03:00",
  "source": "bo3.gg",
  "matches": [
   {
@@ -107,7 +107,36 @@
    "event": "eXTREMESLAND 2026",
    "tier": "A",
    "startsAt": "2026-12-20T10:00:00+03:00",
-   "streams": [],
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "extremeslandasia",
+     "lang": "en",
+     "official": true,
+     "label": "extremeslandasia"
+    },
+    {
+     "type": "kick",
+     "channel": "extremeslandofficial",
+     "lang": "en",
+     "official": false,
+     "label": "extremeslandofficial"
+    },
+    {
+     "type": "kick",
+     "channel": "x9nium",
+     "lang": "es",
+     "official": false,
+     "label": "x9nium"
+    },
+    {
+     "type": "kick",
+     "channel": "leniniw",
+     "lang": "uk",
+     "official": false,
+     "label": "leniniw"
+    }
+   ],
    "url": "https://bo3.gg/matches/flyquest-vs-bc-game-20-12-2026"
   },
   {
