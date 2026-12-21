@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T18:49:25+03:00",
+  "updatedAt": "2026-12-22T02:07:43+03:00",
   "source": "steam-store-appdetails",
-  "count": 37,
+  "count": 36,
   "apps": [
     {
       "appid": "730",
@@ -525,6 +525,41 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
+    },
+    {
+      "appid": "4538780",
+      "name": "Yomi-no-kuni",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4538780/cc95b3447f0ed8bb8de3c0442ff0c1d0414e6e87/header.jpg?t=1797853102",
+      "genres": [
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A roguelike deck-builder set in Japanese mythology. Build a team of Yokai, equip charms and curses, and fight your way through the underworld to face Izanami herself."
+    },
+    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -561,46 +596,10 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "1297900",
-      "name": "Gothic 1 Remake",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1797617694",
+      "appid": "5231670",
+      "name": "Обратные духовные узы: мой приданый проникает во все миры",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231670/f0260acee01bd7176524b651ddce672f642faf0d/header.jpg?t=1797846956",
       "genres": [
-        "Экшены",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
-    },
-    {
-      "appid": "5518300",
-      "name": "Bladestone: A Tale of Sword & Sorcery",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518300/3536f5540160e6740574875e6ae3aec529c67c14/header.jpg?t=1797800945",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Bladestone is a dark fantasy action RPG combining tactical sword combat with overworld exploration. Master directional attacks, blocks, parries, and dodges, equip your knight with powerful weapons and armor, battle monsters and rival warriors, and seek three ancient Seals to save a fallen kingdom."
-    },
-    {
-      "appid": "4880380",
-      "name": "Мёртвый фронт: Петля времени",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880380/3bd9d6da725dfb00817e646b9046a1835a638821/header.jpg?t=1797816314",
-      "genres": [
-        "Экшены",
         "Инди",
         "Ролевые игры",
         "Стратегии"
@@ -612,15 +611,33 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Мёртвый фронт: Петля времени — постапокалиптическая idle-игра об обороне. Удерживайте фронт, нанимайте выживших, улучшайте оружие, развёртывайте дроны и изучайте врагов. После поражения время сбрасывается — возвращайтесь сильнее и разорвите цикл."
+      "short_description": "This is a point-and-click game where you play as Lin Fan the original protagonist a rogue cultivator with mediocre talent and no possessions Choices affect favorability and favorability affects the ending there are three endings in total"
     },
     {
-      "appid": "5579140",
-      "name": "Избегни призыва, женись на мне",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579140/09659161a93e4b4e17705c22166cf6cfb79aca58/header_russian.jpg?t=1797790543",
+      "appid": "4689930",
+      "name": "Отмывочная",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4689930/c8e325ca0d678f9250f43abfa2c678fa616cd64a/header.jpg?t=1797848675",
       "genres": [
-        "Приключенческие игры",
-        "Симуляторы"
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Пошаговая экономическая стратегия с элементами роглайта. Отмывай деньги для шести синдикатов, торгуй на бирже и уходи от Интерпола. Босс обещал передать тебе дела, как только на счету будет десять миллионов долларов. Деньги на месте. Но Босс пропал."
+    },
+    {
+      "appid": "108600",
+      "name": "Project Zomboid",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "genres": [
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
@@ -629,42 +646,7 @@
         "linux": true
       },
       "metacritic": null,
-      "short_description": "Три женщины предлагают ему комнату, деньги и причину остаться, каждая на своих условиях. В Избегни призыва, женись на мне выберите романтический маршрут, примите его последствия и решите, кому Арсений наконец сможет довериться."
-    },
-    {
-      "appid": "5659050",
-      "name": "SawedoffMysteries: Hidden Objects in Copper Gulch",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659050/59aa90fb0932b1a99074efeda3d592c2d4f3f48e/header.jpg?t=1797787236",
-      "genres": [
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "A stagecoach arrives in Copper Gulch without the miners’ payroll. Choose an investigator, search Western scenes for hidden objects, and follow two numbered freight tags to find out who took delivery of the missing chest."
-    },
-    {
-      "appid": "5199430",
-      "name": "PLOW",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199430/520283bf0021330fb6460e7b044d9ffa0558fe90/header.jpg?t=1797787741",
-      "genres": [
-        "Экшены",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Drive an armed snowplow through a possessed toy apocalypse. Shred enemy fire, crush corrupted Christmas toys, overheat outrageous weapons, and upgrade your machine across five escalating winter regions."
+      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     }
   ]
 }
