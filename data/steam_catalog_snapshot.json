@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T08:55:27+03:00",
+  "updatedAt": "2026-12-21T18:49:25+03:00",
   "source": "steam-store-appdetails",
-  "count": 36,
+  "count": 37,
   "apps": [
     {
       "appid": "730",
@@ -541,20 +541,24 @@
       "curated": true
     },
     {
-      "appid": "1808500",
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+      "appid": "252490",
+      "name": "Rust",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
       "genres": [
-        "Экшены"
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Многопользовательские игры",
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": false
       },
-      "metacritic": null,
-      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
+      "metacritic": 69,
+      "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
       "appid": "1297900",
@@ -592,6 +596,25 @@
       "short_description": "Bladestone is a dark fantasy action RPG combining tactical sword combat with overworld exploration. Master directional attacks, blocks, parries, and dodges, equip your knight with powerful weapons and armor, battle monsters and rival warriors, and seek three ancient Seals to save a fallen kingdom."
     },
     {
+      "appid": "4880380",
+      "name": "Мёртвый фронт: Петля времени",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880380/3bd9d6da725dfb00817e646b9046a1835a638821/header.jpg?t=1797816314",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Ролевые игры",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Мёртвый фронт: Петля времени — постапокалиптическая idle-игра об обороне. Удерживайте фронт, нанимайте выживших, улучшайте оружие, развёртывайте дроны и изучайте врагов. После поражения время сбрасывается — возвращайтесь сильнее и разорвите цикл."
+    },
+    {
       "appid": "5579140",
       "name": "Избегни призыва, женись на мне",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579140/09659161a93e4b4e17705c22166cf6cfb79aca58/header_russian.jpg?t=1797790543",
@@ -609,6 +632,24 @@
       "short_description": "Три женщины предлагают ему комнату, деньги и причину остаться, каждая на своих условиях. В Избегни призыва, женись на мне выберите романтический маршрут, примите его последствия и решите, кому Арсений наконец сможет довериться."
     },
     {
+      "appid": "5659050",
+      "name": "SawedoffMysteries: Hidden Objects in Copper Gulch",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659050/59aa90fb0932b1a99074efeda3d592c2d4f3f48e/header.jpg?t=1797787236",
+      "genres": [
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A stagecoach arrives in Copper Gulch without the miners’ payroll. Choose an investigator, search Western scenes for hidden objects, and follow two numbered freight tags to find out who took delivery of the missing chest."
+    },
+    {
       "appid": "5199430",
       "name": "PLOW",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199430/520283bf0021330fb6460e7b044d9ffa0558fe90/header.jpg?t=1797787741",
@@ -624,25 +665,6 @@
       },
       "metacritic": null,
       "short_description": "Drive an armed snowplow through a possessed toy apocalypse. Shred enemy fire, crush corrupted Christmas toys, overheat outrageous weapons, and upgrade your machine across five escalating winter regions."
-    },
-    {
-      "appid": "108600",
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     }
   ]
 }

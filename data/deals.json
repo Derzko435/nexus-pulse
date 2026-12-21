@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:55:32+03:00",
+  "updatedAt": "2026-12-21T18:49:30+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -53,6 +53,26 @@
       "steamAppId": "1326470"
     },
     {
+      "id": "steam-1144200",
+      "title": "Ready or Not",
+      "store": "Steam",
+      "old": 2240,
+      "neu": 896,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/1144200/",
+      "steamAppId": "1144200"
+    },
+    {
+      "id": "steam-4538780",
+      "title": "Yomi-no-kuni",
+      "store": "Steam",
+      "old": 130,
+      "neu": 52,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/4538780/",
+      "steamAppId": "4538780"
+    },
+    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -73,74 +93,54 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-1297900",
-      "title": "Gothic 1 Remake",
+      "id": "steam-5231670",
+      "title": "Обратные духовные узы: мой приданый проникает во все миры",
       "store": "Steam",
-      "old": 2699,
-      "neu": 1619,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/1297900/",
-      "steamAppId": "1297900"
+      "old": 51,
+      "neu": 30,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5231670/",
+      "steamAppId": "5231670"
     },
     {
-      "id": "steam-5518300",
-      "title": "Bladestone: A Tale of Sword & Sorcery",
+      "id": "steam-4689930",
+      "title": "Отмывочная",
       "store": "Steam",
-      "old": 575,
-      "neu": 345,
+      "old": 449,
+      "neu": 269,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5518300/",
-      "steamAppId": "5518300"
+      "url": "https://store.steampowered.com/app/4689930/",
+      "steamAppId": "4689930"
     },
     {
-      "id": "steam-4880380",
-      "title": "Мёртвый фронт: Петля времени",
+      "id": "steam-1245620",
+      "title": "ELDEN RING",
       "store": "Steam",
-      "old": 320,
-      "neu": 192,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/4880380/",
-      "steamAppId": "4880380"
+      "old": 3599,
+      "neu": 2339,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/1245620/",
+      "steamAppId": "1245620"
     },
     {
-      "id": "steam-413150",
-      "title": "Stardew Valley",
+      "id": "steam-1086940",
+      "title": "Baldur's Gate 3",
       "store": "Steam",
-      "old": 299,
-      "neu": 179,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/413150/",
-      "steamAppId": "413150"
+      "old": 1999,
+      "neu": 1299,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/1086940/",
+      "steamAppId": "1086940"
     },
     {
-      "id": "steam-5579140",
-      "title": "Избегни призыва, женись на мне",
+      "id": "steam-108600",
+      "title": "Project Zomboid",
       "store": "Steam",
-      "old": 195,
-      "neu": 117,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5579140/",
-      "steamAppId": "5579140"
-    },
-    {
-      "id": "steam-5659050",
-      "title": "SawedoffMysteries: Hidden Objects in Copper Gulch",
-      "store": "Steam",
-      "old": 170,
-      "neu": 102,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5659050/",
-      "steamAppId": "5659050"
-    },
-    {
-      "id": "steam-5199430",
-      "title": "PLOW",
-      "store": "Steam",
-      "old": 130,
-      "neu": 78,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5199430/",
-      "steamAppId": "5199430"
+      "old": 1050,
+      "neu": 703,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/108600/",
+      "steamAppId": "108600"
     }
   ]
 }
