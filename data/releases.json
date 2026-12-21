@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:31:22+03:00",
+ "updatedAt": "2026-12-21T13:46:15+03:00",
  "items": [
   {
    "appid": 3660710,
@@ -71,6 +71,29 @@
    "url": "https://store.steampowered.com/app/4894750/",
    "links": {
     "steam": "https://store.steampowered.com/app/4894750/"
+   }
+  },
+  {
+   "appid": 5159870,
+   "title": "Needle In A Haystack Simulator",
+   "date": "2027-01-13",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159870/8980900568ead38e73d1538557fe9ff9d987bedd/header.jpg?t=1797839113",
+   "desc": "Та самая вирусная игра. Единственная в своём роде. Найди 1 иголку, спрятанную среди 5 000 000 соломинок сена.",
+   "genres": [
+    "Казуальные игры",
+    "Симуляторы"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Studio Bitdot",
+   "price": "",
+   "url": "https://store.steampowered.com/app/5159870/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/5159870/"
    }
   },
   {
@@ -255,7 +278,7 @@
    "appid": 3438920,
    "title": "VOID DIVER: Escape from the Abyss",
    "date": "2027-01-20",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438920/6ed93f027a43e860a3740106b3221ec8d967c2c6/header.jpg?t=1797496388",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438920/6ed93f027a43e860a3740106b3221ec8d967c2c6/header.jpg?t=1797818888",
    "desc": "Погрузитесь в город, поглощенный Бездной. Убивайте аберрации, собирайте артефакты и выживайте, пока не появится Дайвинг-будка. Ролевая игра с 2,5D-пиксельной графикой и возможностью совместной игры до 3 игроков. Управляйте антикварным магазином «БАЛУША» и раскройте тайны города.",
    "genres": [
     "Экшены",
@@ -570,30 +593,6 @@
    "url": "https://store.steampowered.com/app/1846700/",
    "links": {
     "steam": "https://store.steampowered.com/app/1846700/"
-   }
-  },
-  {
-   "appid": 2659410,
-   "title": "Elta: Defy All Gods",
-   "date": "2027-02-02",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/0fa44684db6c1ccfbbcc5d209bfc8a55b0c8565f/header_alt_assets_0_russian.jpg?t=1796374908",
-   "desc": "Выберитесь из оскверненных миров вместе со своим спутником, богом-драконом, в захватывающем экшен-платформере, сочетающим свободный ближний бой, динамичный платформинг и исследование мира в НФ-сеттинге. Станьте избранным своего падшего божества, Эльты.",
-   "genres": [
-    "Экшены",
-    "Приключенческие игры",
-    "Инди"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Afterburner Studios",
-   "price": "1499 руб.",
-   "url": "https://store.steampowered.com/app/2659410/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/2659410/"
    }
   },
   {
@@ -1077,6 +1076,27 @@
     "steam": "https://store.steampowered.com/app/4767480/",
     "epic": "https://store.epicgames.com/ru/p/lords-of-the-fallen-ii-58d924"
    }
+  },
+  {
+   "appid": "x-god-of-war-laufey",
+   "title": "God of War Laufey",
+   "date": "2027-05-20",
+   "image": "https://upload.wikimedia.org/wikipedia/en/0/0b/God_of_War_Laufey_cover.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "desc": "God of War: Laufey — будущая компьютерная игра в жанре action-adventure с элементами hack and slash, разработанная компанией Santa Monica Studio при поддержке издательства Sony Interactive Entertainment. Laufey станет первой игрой во франшизе God of War, главным героем которой будет не Кратос…",
+   "genres": [
+    "Экшен-приключение"
+   ],
+   "platforms": [
+    "PlayStation"
+   ],
+   "stores": [],
+   "developer": "Santa Monica Studio",
+   "price": "",
+   "url": "https://ru.wikipedia.org/wiki/God_of_War%3A_Laufey",
+   "links": {
+    "wiki": "https://ru.wikipedia.org/wiki/God_of_War%3A_Laufey"
+   },
+   "source": "wiki"
   }
  ]
 }

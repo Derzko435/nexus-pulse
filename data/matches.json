@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T09:29:19+03:00",
+ "updatedAt": "2026-12-21T13:43:52+03:00",
  "source": "bo3.gg",
  "matches": [
   {
@@ -28,6 +28,33 @@
     }
    ],
    "url": "https://bo3.gg/dota2/matches/cloud-rising-vs-team-resilience-26-12-2026"
+  },
+  {
+   "id": "bo3-136042",
+   "game": "Dota 2",
+   "gameKey": "dota2",
+   "teamA": "Xtreme Gaming",
+   "teamB": "Team Tidebound",
+   "logoA": "https://files.bo3.gg/uploads/team/15776/image/webp-10e9cfcdcbb4a0192c4b328975ad6292.webp",
+   "logoB": "https://files.bo3.gg/uploads/team/19053/image/webp-f51a3f358c97947da7eba75fc363796c.webp",
+   "scoreA": 0,
+   "scoreB": 0,
+   "bo": 3,
+   "status": "upcoming",
+   "event": "ESL Challenger China Season 4",
+   "tier": "A",
+   "startsAt": "2026-12-26T11:00:00+03:00",
+   "streams": [
+    {
+     "type": "twitch",
+     "channel": "esl_dota2",
+     "lang": "en",
+     "official": true,
+     "label": "esl_dota2",
+     "fallback": true
+    }
+   ],
+   "url": "https://bo3.gg/dota2/matches/xtreme-gaming-dota2-vs-team-tidebound-26-12-2026"
   },
   {
    "id": "bo3-135815",
