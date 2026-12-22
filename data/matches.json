@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T13:43:52+03:00",
+ "updatedAt": "2026-12-22T04:02:25+03:00",
  "source": "bo3.gg",
  "matches": [
   {
@@ -594,15 +594,26 @@
    "url": "https://bo3.gg/dota2/tournaments/esl-challenger-china-season-4"
   },
   {
-   "name": "VCT 2027: EMEA Kickoff",
-   "game": "Valorant",
-   "gameKey": "valorant",
+   "name": "LCK Cup 2027",
+   "game": "LoL",
+   "gameKey": "lol",
    "tier": "S",
-   "prize": 0,
-   "start": "2027-01-02",
-   "end": "2027-02-02",
+   "prize": null,
+   "start": "2027-01-01",
+   "end": "2027-03-01",
    "status": "upcoming",
-   "url": "https://bo3.gg/valorant/tournaments/vct-2027-emea-kickoff"
+   "url": "https://bo3.gg/lol/tournaments/lck-cup-2027"
+  },
+  {
+   "name": "LPL 2027 League Cup",
+   "game": "LoL",
+   "gameKey": "lol",
+   "tier": "S",
+   "prize": null,
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "status": "upcoming",
+   "url": "https://bo3.gg/lol/tournaments/lpl-2027-league-cup"
   },
   {
    "name": "PGL Łódź 2027 Closed Qualifier",
@@ -660,6 +671,17 @@
    "url": "https://bo3.gg/valorant/tournaments/vct-2027-china-kickoff"
   },
   {
+   "name": "VCT 2027: EMEA Kickoff",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "tier": "S",
+   "prize": null,
+   "start": "2027-01-14",
+   "end": "2027-02-08",
+   "status": "upcoming",
+   "url": "https://bo3.gg/valorant/tournaments/vct-2027-emea-kickoff"
+  },
+  {
    "name": "LEC 2027 Winter",
    "game": "LoL",
    "gameKey": "lol",
@@ -693,6 +715,28 @@
    "url": "https://bo3.gg/dota2/tournaments/dreamleague-season-31"
   },
   {
+   "name": "CBLOL Cup 2027",
+   "game": "LoL",
+   "gameKey": "lol",
+   "tier": "S",
+   "prize": null,
+   "start": "2027-01-23",
+   "end": "2027-03-14",
+   "status": "upcoming",
+   "url": "https://bo3.gg/lol/tournaments/cblol-cup-2027"
+  },
+  {
+   "name": "LCS 2027 Lock-In",
+   "game": "LoL",
+   "gameKey": "lol",
+   "tier": "S",
+   "prize": null,
+   "start": "2027-01-23",
+   "end": "2027-03-14",
+   "status": "upcoming",
+   "url": "https://bo3.gg/lol/tournaments/lcs-2027-lock-in"
+  },
+  {
    "name": "Intel Extreme Masters Kraków 2027",
    "game": "CS2",
    "gameKey": "cs2",
@@ -713,50 +757,6 @@
    "end": "2027-02-21",
    "status": "upcoming",
    "url": "https://bo3.gg/tournaments/pgl-cluj-napoca-2027"
-  },
-  {
-   "name": "First Stand 2027",
-   "game": "LoL",
-   "gameKey": "lol",
-   "tier": "S",
-   "prize": null,
-   "start": "2027-03-01",
-   "end": "2027-03-31",
-   "status": "upcoming",
-   "url": "https://bo3.gg/lol/tournaments/first-stand-2027"
-  },
-  {
-   "name": "PGL Wallachia Season 10",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "tier": "S",
-   "prize": 1000000,
-   "start": "2027-03-02",
-   "end": "2027-03-14",
-   "status": "upcoming",
-   "url": "https://bo3.gg/dota2/tournaments/pgl-wallachia-season-10"
-  },
-  {
-   "name": "ESL Pro League Season 25",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "tier": "S",
-   "prize": 1250000,
-   "start": "2027-03-06",
-   "end": "2027-03-14",
-   "status": "upcoming",
-   "url": "https://bo3.gg/tournaments/esl-pro-league-season-25"
-  },
-  {
-   "name": "PGL Łódź 2027",
-   "game": "CS2",
-   "gameKey": "cs2",
-   "tier": "S",
-   "prize": 1000000,
-   "start": "2027-03-18",
-   "end": "2027-03-28",
-   "status": "upcoming",
-   "url": "https://bo3.gg/tournaments/pgl-lodz-2027"
   }
  ]
 }
