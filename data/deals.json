@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-22T18:58:37+03:00",
+  "updatedAt": "2026-12-23T00:34:52+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-1222140",
-      "title": "Detroit: Become Human",
-      "store": "Steam",
-      "old": 2999,
-      "neu": 299,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/1222140/",
-      "steamAppId": "1222140"
-    },
     {
       "id": "steam-1149460",
       "title": "ICARUS",
@@ -53,6 +43,16 @@
       "steamAppId": "1326470"
     },
     {
+      "id": "steam-1144200",
+      "title": "Ready or Not",
+      "store": "Steam",
+      "old": 2240,
+      "neu": 896,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/1144200/",
+      "steamAppId": "1144200"
+    },
+    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -61,6 +61,16 @@
       "pct": 58,
       "url": "https://store.steampowered.com/app/72176/",
       "steamAppId": "72176"
+    },
+    {
+      "id": "steam-1808500",
+      "title": "ARC Raiders",
+      "store": "Steam",
+      "old": 3220,
+      "neu": 1610,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/1808500/",
+      "steamAppId": "1808500"
     },
     {
       "id": "steam-252490",
@@ -83,24 +93,34 @@
       "steamAppId": "5484370"
     },
     {
-      "id": "steam-413150",
-      "title": "Stardew Valley",
+      "id": "steam-5537000",
+      "title": "Blob Buddies",
       "store": "Steam",
-      "old": 299,
-      "neu": 179,
+      "old": 360,
+      "neu": 216,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/413150/",
-      "steamAppId": "413150"
+      "url": "https://store.steampowered.com/app/5537000/",
+      "steamAppId": "5537000"
     },
     {
-      "id": "steam-5645610",
-      "title": "经典魔塔合集",
+      "id": "steam-1412860",
+      "title": "Elementality",
       "store": "Steam",
       "old": 130,
       "neu": 78,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5645610/",
-      "steamAppId": "5645610"
+      "url": "https://store.steampowered.com/app/1412860/",
+      "steamAppId": "1412860"
+    },
+    {
+      "id": "steam-5262380",
+      "title": "Desperado Chess",
+      "store": "Steam",
+      "old": 385,
+      "neu": 238,
+      "pct": 38,
+      "url": "https://store.steampowered.com/app/5262380/",
+      "steamAppId": "5262380"
     },
     {
       "id": "steam-1245620",
@@ -121,26 +141,6 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/1086940/",
       "steamAppId": "1086940"
-    },
-    {
-      "id": "steam-5678970",
-      "title": "Mega 2612 Sound Former",
-      "store": "Steam",
-      "old": 1400,
-      "neu": 910,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/5678970/",
-      "steamAppId": "5678970"
-    },
-    {
-      "id": "steam-108600",
-      "title": "Project Zomboid",
-      "store": "Steam",
-      "old": 1050,
-      "neu": 703,
-      "pct": 33,
-      "url": "https://store.steampowered.com/app/108600/",
-      "steamAppId": "108600"
     }
   ]
 }
