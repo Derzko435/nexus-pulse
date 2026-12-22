@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:07:48+03:00",
+  "updatedAt": "2026-12-22T09:52:12+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -53,6 +53,16 @@
       "steamAppId": "1326470"
     },
     {
+      "id": "steam-1144200",
+      "title": "Ready or Not",
+      "store": "Steam",
+      "old": 2240,
+      "neu": 896,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/1144200/",
+      "steamAppId": "1144200"
+    },
+    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,16 +73,6 @@
       "steamAppId": "72176"
     },
     {
-      "id": "steam-252490",
-      "title": "Rust",
-      "store": "Steam",
-      "old": 1699,
-      "neu": 850,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/252490/",
-      "steamAppId": "252490"
-    },
-    {
       "id": "steam-413150",
       "title": "Stardew Valley",
       "store": "Steam",
@@ -81,16 +81,6 @@
       "pct": 40,
       "url": "https://store.steampowered.com/app/413150/",
       "steamAppId": "413150"
-    },
-    {
-      "id": "steam-5563690",
-      "title": "Jelly Heads",
-      "store": "Steam",
-      "old": 280,
-      "neu": 168,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5563690/",
-      "steamAppId": "5563690"
     },
     {
       "id": "steam-1245620",
@@ -123,14 +113,24 @@
       "steamAppId": "4781800"
     },
     {
-      "id": "steam-5378420",
-      "title": "KUROHI",
+      "id": "steam-108600",
+      "title": "Project Zomboid",
       "store": "Steam",
-      "old": 690,
-      "neu": 510,
-      "pct": 26,
-      "url": "https://store.steampowered.com/app/5378420/",
-      "steamAppId": "5378420"
+      "old": 1050,
+      "neu": 703,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/108600/",
+      "steamAppId": "108600"
+    },
+    {
+      "id": "steam-5457150",
+      "title": "Hopwood",
+      "store": "Steam",
+      "old": 245,
+      "neu": 171,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5457150/",
+      "steamAppId": "5457150"
     },
     {
       "id": "steam-2406770",
