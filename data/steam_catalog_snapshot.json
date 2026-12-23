@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T05:37:15+03:00",
+  "updatedAt": "2026-12-23T14:39:50+03:00",
   "source": "steam-store-appdetails",
-  "count": 37,
+  "count": 36,
   "apps": [
     {
       "appid": "730",
@@ -559,22 +559,6 @@
       "curated": true
     },
     {
-      "appid": "1808500",
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
-      "genres": [
-        "Экшены"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
-    },
-    {
       "appid": "252490",
       "name": "Rust",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
@@ -593,42 +577,6 @@
       },
       "metacritic": 69,
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
-    },
-    {
-      "appid": "5484370",
-      "name": "Catnip Wars 2: Empires",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/4471c450f62981224b1907b034ffd009f70705aa/header.jpg?t=1797953240",
-      "genres": [
-        "Инди",
-        "Многопользовательские игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "A space-trading MMO run by cats. Start with one small ship and 4,000 credits in a live galaxy that never waits for you. Haul cargo, hack vaults, hunt bounties, settle planets and fly your own fighter, solo or with a crew. No subscription. No pay to win. Free demo out now."
-    },
-    {
-      "appid": "5537000",
-      "name": "Blob Buddies",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537000/cf391e2bd0a760ce3295cbdd9a4480f0fe4da7fc/header.jpg?t=1797952392",
-      "genres": [
-        "Экшены",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Team up as squishy blobs in a co-op puzzle platformer for 1 to 8 players. Stack into towers, push heavy blocks together, ride the wind and carry the spark home - on one keyboard, with gamepads or online with friends. 156 stages in two campaigns."
     },
     {
       "appid": "1412860",
@@ -664,6 +612,44 @@
       },
       "metacritic": null,
       "short_description": "Classic chess comes alive with animated fantasy combat. Command distinctive pieces across immersive 3D boards, challenge adjustable AI opponents, or face a friend locally. Sharpen your strategy with tutorials and Stockfish-powered game analysis."
+    },
+    {
+      "appid": "108600",
+      "name": "Project Zomboid",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "genres": [
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+    },
+    {
+      "appid": "526870",
+      "name": "Satisfactory",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+      "genres": [
+        "Приключенческие игры",
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 91,
+      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
     }
   ]
 }

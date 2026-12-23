@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-23T05:37:20+03:00",
+  "updatedAt": "2026-12-23T14:39:56+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1222140",
+      "title": "Detroit: Become Human",
+      "store": "Steam",
+      "old": 2999,
+      "neu": 299,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1222140/",
+      "steamAppId": "1222140"
+    },
     {
       "id": "steam-1149460",
       "title": "ICARUS",
@@ -73,34 +83,14 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-413150",
-      "title": "Stardew Valley",
-      "store": "Steam",
-      "old": 299,
-      "neu": 179,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/413150/",
-      "steamAppId": "413150"
-    },
-    {
-      "id": "steam-1412860",
-      "title": "Elementality",
+      "id": "steam-5655700",
+      "title": "放置剣闘録 無限闘技場",
       "store": "Steam",
       "old": 130,
       "neu": 78,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/1412860/",
-      "steamAppId": "1412860"
-    },
-    {
-      "id": "steam-5262380",
-      "title": "Desperado Chess",
-      "store": "Steam",
-      "old": 385,
-      "neu": 238,
-      "pct": 38,
-      "url": "https://store.steampowered.com/app/5262380/",
-      "steamAppId": "5262380"
+      "url": "https://store.steampowered.com/app/5655700/",
+      "steamAppId": "5655700"
     },
     {
       "id": "steam-1245620",
@@ -133,14 +123,24 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-526870",
-      "title": "Satisfactory",
+      "id": "steam-4128730",
+      "title": "无尽勇者冒险",
       "store": "Steam",
-      "old": 1300,
-      "neu": 910,
+      "old": 200,
+      "neu": 140,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/526870/",
-      "steamAppId": "526870"
+      "url": "https://store.steampowered.com/app/4128730/",
+      "steamAppId": "4128730"
+    },
+    {
+      "id": "steam-2406770",
+      "title": "Bodycam",
+      "store": "Steam",
+      "old": 1200,
+      "neu": 900,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/2406770/",
+      "steamAppId": "2406770"
     }
   ]
 }
