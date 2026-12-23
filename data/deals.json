@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:34:52+03:00",
+  "updatedAt": "2026-12-23T05:37:20+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -63,16 +63,6 @@
       "steamAppId": "72176"
     },
     {
-      "id": "steam-1808500",
-      "title": "ARC Raiders",
-      "store": "Steam",
-      "old": 3220,
-      "neu": 1610,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/1808500/",
-      "steamAppId": "1808500"
-    },
-    {
       "id": "steam-252490",
       "title": "Rust",
       "store": "Steam",
@@ -83,24 +73,14 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5484370",
-      "title": "Catnip Wars 2: Empires",
+      "id": "steam-413150",
+      "title": "Stardew Valley",
       "store": "Steam",
-      "old": 890,
-      "neu": 534,
+      "old": 299,
+      "neu": 179,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5484370/",
-      "steamAppId": "5484370"
-    },
-    {
-      "id": "steam-5537000",
-      "title": "Blob Buddies",
-      "store": "Steam",
-      "old": 360,
-      "neu": 216,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5537000/",
-      "steamAppId": "5537000"
+      "url": "https://store.steampowered.com/app/413150/",
+      "steamAppId": "413150"
     },
     {
       "id": "steam-1412860",
@@ -141,6 +121,26 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/1086940/",
       "steamAppId": "1086940"
+    },
+    {
+      "id": "steam-108600",
+      "title": "Project Zomboid",
+      "store": "Steam",
+      "old": 1050,
+      "neu": 703,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/108600/",
+      "steamAppId": "108600"
+    },
+    {
+      "id": "steam-526870",
+      "title": "Satisfactory",
+      "store": "Steam",
+      "old": 1300,
+      "neu": 910,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/526870/",
+      "steamAppId": "526870"
     }
   ]
 }

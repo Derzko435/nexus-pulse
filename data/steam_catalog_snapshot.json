@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T00:34:46+03:00",
+  "updatedAt": "2026-12-23T05:37:15+03:00",
   "source": "steam-store-appdetails",
-  "count": 35,
+  "count": 37,
   "apps": [
     {
       "appid": "730",
@@ -525,6 +525,24 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
+    },
+    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -539,6 +557,22 @@
       "short_description": "",
       "catalogId": null,
       "curated": true
+    },
+    {
+      "appid": "1808500",
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
+      "genres": [
+        "Экшены"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
     },
     {
       "appid": "252490",
@@ -579,57 +613,57 @@
       "short_description": "A space-trading MMO run by cats. Start with one small ship and 4,000 credits in a live galaxy that never waits for you. Haul cargo, hack vaults, hunt bounties, settle planets and fly your own fighter, solo or with a crew. No subscription. No pay to win. Free demo out now."
     },
     {
-      "appid": "5645610",
-      "name": "经典魔塔合集",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645610/5dadc43fb9443db285fcce2fe1827324806dac64/header.jpg?t=1797943250",
+      "appid": "5537000",
+      "name": "Blob Buddies",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537000/cf391e2bd0a760ce3295cbdd9a4480f0fe4da7fc/header.jpg?t=1797952392",
       "genres": [
-        "Приключенческие игры",
-        "Ролевые игры",
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Team up as squishy blobs in a co-op puzzle platformer for 1 to 8 players. Stack into towers, push heavy blocks together, ride the wind and carry the spark home - on one keyboard, with gamepads or online with friends. 156 stages in two campaigns."
+    },
+    {
+      "appid": "1412860",
+      "name": "Elementality",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412860/6d79f8fb73e64291033f40371864135cbb570b8a/header.jpg?t=1797958833",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Find each element's place from memory in a colorful periodic-table puzzle. Use row, column, and nearby-tile clues, lock in your answers before their value fizzles, and build the periodic table one element at a time - if you can remember. 118 elements - can you place them all?"
+    },
+    {
+      "appid": "5262380",
+      "name": "Desperado Chess",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262380/6da942c21116155d98d447210a011e35c0f9d1de/header.jpg?t=1797960058",
+      "genres": [
+        "Инди",
         "Стратегии"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "A Classic Magic Tower Collection Game"
-    },
-    {
-      "appid": "5678970",
-      "name": "Mega 2612 Sound Former",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678970/051e8fc4d549a078a9f61400022dbdc9ac28bc01/header.jpg?t=1797948358",
-      "genres": [
-        "Работа со звуком"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Создавайте настоящую музыку YM2612 и SN76489. Генерируйте мелодию одним нажатием из триллионов вариантов, а затем редактируйте её в полноценной студии с окном аранжировки, Piano Roll и микшером. Подлинный звук YM2612 и PSG, дополнения PWM и CD PCM, поддержка реального оборудования."
-    },
-    {
-      "appid": "108600",
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
         "mac": true,
-        "linux": true
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+      "short_description": "Classic chess comes alive with animated fantasy combat. Command distinctive pieces across immersive 3D boards, challenge adjustable AI opponents, or face a friend locally. Sharpen your strategy with tutorials and Stockfish-powered game analysis."
     }
   ]
 }
