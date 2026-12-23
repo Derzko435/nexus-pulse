@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-23T00:34:53+03:00",
+  "updatedAt": "2026-12-23T22:09:41+03:00",
   "source": "epic-promotions-api+curated",
   "note": "Epic Free Games API (RU) + кураторский Steam/GOG/Prime (Amazon Luna).",
   "items": [
     {
-      "id": "epic-b2472cbf4aba450cb3b11381e23636a8",
-      "store": "Epic Games",
-      "title": "Dungeon Clawler",
-      "until": "2026-12-23",
-      "claimUrl": "https://store.epicgames.com/ru/p/dungeon-clawler-e9f16f",
-      "note": "Текущая раздача Epic",
-      "status": "now",
-      "startsAt": "2026-12-22T19:00:00+03:00",
-      "endsAt": "2026-12-23T19:00:00+03:00",
-      "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
-    },
-    {
       "id": "epic-86cc1add6fcb4338a3507126ecb8c12b",
       "store": "Epic Games",
-      "title": "Mystery Game 8 - Holiday Sale 2026",
+      "title": "Fortune Seller",
       "until": "2026-12-24",
+      "claimUrl": "https://store.epicgames.com/ru/p/fortune-seller-218103",
+      "note": "Текущая раздача Epic",
+      "status": "now",
+      "startsAt": "2026-12-23T19:00:00+03:00",
+      "endsAt": "2026-12-24T19:00:00+03:00",
+      "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
+    },
+    {
+      "id": "epic-b515df1279a240a493e3841f3e6a0dc3",
+      "store": "Epic Games",
+      "title": "Mystery Game 9 - Holiday Sale 2026",
+      "until": "2026-12-25",
       "claimUrl": "https://store.epicgames.com/ru/free-games",
       "note": "Скоро бесплатно на Epic",
       "status": "upcoming",
-      "startsAt": "2026-12-23T19:00:00+03:00",
-      "endsAt": "2026-12-24T19:00:00+03:00",
+      "startsAt": "2026-12-24T19:00:00+03:00",
+      "endsAt": "2026-12-25T19:00:00+03:00",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
     },
     {

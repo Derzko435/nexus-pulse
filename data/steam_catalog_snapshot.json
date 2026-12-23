@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:39:50+03:00",
+  "updatedAt": "2026-12-23T22:09:34+03:00",
   "source": "steam-store-appdetails",
   "count": 36,
   "apps": [
@@ -579,13 +579,13 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "1412860",
-      "name": "Elementality",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412860/6d79f8fb73e64291033f40371864135cbb570b8a/header.jpg?t=1797958833",
+      "appid": "5655700",
+      "name": "放置剣闘録 無限闘技場",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655700/92cea428aa3932b05b53c1169e1ac545ef79588e/header.jpg?t=1798004540",
       "genres": [
         "Казуальные игры",
         "Инди",
-        "Симуляторы"
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -594,24 +594,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Find each element's place from memory in a colorful periodic-table puzzle. Use row, column, and nearby-tile clues, lock in your answers before their value fizzles, and build the periodic table one element at a time - if you can remember. 118 elements - can you place them all?"
-    },
-    {
-      "appid": "5262380",
-      "name": "Desperado Chess",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262380/6da942c21116155d98d447210a011e35c0f9d1de/header.jpg?t=1797960058",
-      "genres": [
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Classic chess comes alive with animated fantasy combat. Command distinctive pieces across immersive 3D boards, challenge adjustable AI opponents, or face a friend locally. Sharpen your strategy with tutorials and Stockfish-powered game analysis."
+      "short_description": "Your hero fights on his own, forever. All you do is hand over weapons and summon legendary gear. An idle RPG where a 3D pixel-art gladiator battles endless monsters in a stone arena. Summon, upgrade, recruit allies and reincarnate to climb past 1,000 bosses."
     },
     {
       "appid": "108600",
@@ -633,13 +616,11 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "526870",
-      "name": "Satisfactory",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+      "appid": "4128730",
+      "name": "无尽勇者冒险",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4128730/404b46bacbd6d71809ed02c661773f45e1c5d881/header.jpg?t=1797997543",
       "genres": [
-        "Приключенческие игры",
-        "Инди",
-        "Симуляторы",
+        "Ролевые игры",
         "Стратегии"
       ],
       "is_free": false,
@@ -648,8 +629,29 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": 91,
-      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
+      "metacritic": null,
+      "short_description": "Песочница с пошаговой тактикой в случайно созданном мире. Идите куда хотите, нанимайте героев, берите города — и у каждого спутника только одна жизнь."
+    },
+    {
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Многопользовательские игры",
+        "Симуляторы",
+        "Стратегии",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
     }
   ]
 }

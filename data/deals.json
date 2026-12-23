@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:39:56+03:00",
+  "updatedAt": "2026-12-23T22:09:40+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -53,16 +53,6 @@
       "steamAppId": "1326470"
     },
     {
-      "id": "steam-1144200",
-      "title": "Ready or Not",
-      "store": "Steam",
-      "old": 2240,
-      "neu": 896,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/1144200/",
-      "steamAppId": "1144200"
-    },
-    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -71,6 +61,16 @@
       "pct": 58,
       "url": "https://store.steampowered.com/app/72176/",
       "steamAppId": "72176"
+    },
+    {
+      "id": "steam-1809530",
+      "title": "Renryuu: Ascension",
+      "store": "Steam",
+      "old": 360,
+      "neu": 158,
+      "pct": 56,
+      "url": "https://store.steampowered.com/app/1809530/",
+      "steamAppId": "1809530"
     },
     {
       "id": "steam-252490",
@@ -83,14 +83,44 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5655700",
-      "title": "放置剣闘録 無限闘技場",
+      "id": "steam-5719970",
+      "title": "Dig Addict",
+      "store": "Steam",
+      "old": 395,
+      "neu": 237,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5719970/",
+      "steamAppId": "5719970"
+    },
+    {
+      "id": "steam-5541860",
+      "title": "Driftage",
+      "store": "Steam",
+      "old": 245,
+      "neu": 147,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5541860/",
+      "steamAppId": "5541860"
+    },
+    {
+      "id": "steam-5573730",
+      "title": "AeroStudio 3D",
       "store": "Steam",
       "old": 130,
       "neu": 78,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5655700/",
-      "steamAppId": "5655700"
+      "url": "https://store.steampowered.com/app/5573730/",
+      "steamAppId": "5573730"
+    },
+    {
+      "id": "steam-5573710",
+      "title": "Mass3D",
+      "store": "Steam",
+      "old": 130,
+      "neu": 78,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5573710/",
+      "steamAppId": "5573710"
     },
     {
       "id": "steam-1245620",
@@ -111,36 +141,6 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/1086940/",
       "steamAppId": "1086940"
-    },
-    {
-      "id": "steam-108600",
-      "title": "Project Zomboid",
-      "store": "Steam",
-      "old": 1050,
-      "neu": 703,
-      "pct": 33,
-      "url": "https://store.steampowered.com/app/108600/",
-      "steamAppId": "108600"
-    },
-    {
-      "id": "steam-4128730",
-      "title": "无尽勇者冒险",
-      "store": "Steam",
-      "old": 200,
-      "neu": 140,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/4128730/",
-      "steamAppId": "4128730"
-    },
-    {
-      "id": "steam-2406770",
-      "title": "Bodycam",
-      "store": "Steam",
-      "old": 1200,
-      "neu": 900,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/2406770/",
-      "steamAppId": "2406770"
     }
   ]
 }
