@@ -1,30 +1,6 @@
 {
- "updatedAt": "2026-12-23T13:16:49+03:00",
+ "updatedAt": "2026-12-24T13:34:53+03:00",
  "items": [
-  {
-   "appid": 720830,
-   "title": "Subtransit Drive",
-   "date": "2026-12-22",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/206aae57a5e11fe2bfc4bfbbc7d8f3d3a74d1b8e/header.jpg?t=1797990942",
-   "desc": "Реалистичный симулятор метро от создателей Metrostroi. Реальные линии, честная физика и кроссплатформенный мультиплеер - управляйте поездом метро так, как это происходит в реальной жизни!",
-   "genres": [
-    "Инди",
-    "Симуляторы"
-   ],
-   "platforms": [
-    "PC",
-    "Linux"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "WAGON SOFTWARE LLP",
-   "price": "1349 руб.",
-   "url": "https://store.steampowered.com/app/720830/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/720830/"
-   }
-  },
   {
    "appid": 5246700,
    "title": "Defilade",
@@ -48,7 +24,7 @@
    "links": {
     "steam": "https://store.steampowered.com/app/5246700/"
    },
-   "reviews": 6309
+   "reviews": 6679
   },
   {
    "appid": 4150720,
@@ -73,7 +49,32 @@
    "links": {
     "steam": "https://store.steampowered.com/app/4150720/"
    },
-   "reviews": 55347
+   "reviews": 56270
+  },
+  {
+   "appid": 720830,
+   "title": "Subtransit Drive",
+   "date": "2026-12-22",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/206aae57a5e11fe2bfc4bfbbc7d8f3d3a74d1b8e/header.jpg?t=1797990942",
+   "desc": "Реалистичный симулятор метро от создателей Metrostroi. Реальные линии, честная физика и кроссплатформенный мультиплеер - управляйте поездом метро так, как это происходит в реальной жизни!",
+   "genres": [
+    "Инди",
+    "Симуляторы"
+   ],
+   "platforms": [
+    "PC",
+    "Linux"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "WAGON SOFTWARE LLP",
+   "price": "1349 руб.",
+   "url": "https://store.steampowered.com/app/720830/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/720830/"
+   },
+   "reviews": 135
   },
   {
    "appid": 3585490,
@@ -98,7 +99,7 @@
    "links": {
     "steam": "https://store.steampowered.com/app/3585490/"
    },
-   "reviews": 4197
+   "reviews": 4418
   },
   {
    "appid": 3629430,
@@ -123,7 +124,57 @@
    "links": {
     "steam": "https://store.steampowered.com/app/3629430/"
    },
-   "reviews": 3589
+   "reviews": 3598
+  },
+  {
+   "appid": 4576490,
+   "title": "Casualties: Unknown",
+   "date": "2026-11-09",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/907888dce73f50c48410b5ab92971a0d95776b29/header.jpg?t=1794232782",
+   "desc": "Casualties: Unknown — безжалостный симулятор выживания про исследование пещер. Вы — один из тысяч подопытных, отправленных на верную смерть. В поисках потерянного груза вам придётся пробраться сквозь одиннадцать подземных слоёв неизведанной планеты, выживая во враждебной среде.",
+   "genres": [
+    "Экшены",
+    "Приключенческие игры",
+    "Симуляторы"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Orsoniks",
+   "price": "639 руб.",
+   "url": "https://store.steampowered.com/app/4576490/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/4576490/"
+   },
+   "reviews": 12840
+  },
+  {
+   "appid": 5489350,
+   "title": "Galaxy Unwritten",
+   "date": "2026-12-18",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg?t=1798027471",
+   "desc": "Управляй кораблём в одиночной космической песочнице. Сражайся, торгуй, добывай ресурсы и разбирай обломки. Строй флот и модульные заводы, подбирай оборудование, захватывай корабли и создавай локальные модификации встроенными визуальными инструментами.",
+   "genres": [
+    "Экшены",
+    "Инди",
+    "Симуляторы"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Exopoint Initiative",
+   "price": "890 руб.",
+   "url": "https://store.steampowered.com/app/5489350/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/5489350/"
+   },
+   "reviews": 404
   },
   {
    "appid": 5275590,
@@ -149,82 +200,7 @@
    "links": {
     "steam": "https://store.steampowered.com/app/5275590/"
    },
-   "reviews": 5409
-  },
-  {
-   "appid": 4576490,
-   "title": "Casualties: Unknown",
-   "date": "2026-11-09",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/907888dce73f50c48410b5ab92971a0d95776b29/header.jpg?t=1794232782",
-   "desc": "Casualties: Unknown — безжалостный симулятор выживания про исследование пещер. Вы — один из тысяч подопытных, отправленных на верную смерть. В поисках потерянного груза вам придётся пробраться сквозь одиннадцать подземных слоёв неизведанной планеты, выживая во враждебной среде.",
-   "genres": [
-    "Экшены",
-    "Приключенческие игры",
-    "Симуляторы"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Orsoniks",
-   "price": "639 руб.",
-   "url": "https://store.steampowered.com/app/4576490/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/4576490/"
-   },
-   "reviews": 12781
-  },
-  {
-   "appid": 3797790,
-   "title": "Ювелир Бездны",
-   "date": "2026-12-09",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797836689",
-   "desc": "Готический симулятор управления, действие которого происходит в подземном мегаполисе в викторианском стиле. Оценивайте сырьевые руды, ограняйте изысканные драгоценные камни и создавайте уникальные украшения для странных клиентов. Некоторые камни стоят целое состояние. Другие смотрят в ответ.",
-   "genres": [
-    "Инди",
-    "Ролевые игры",
-    "Симуляторы"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Light Worm",
-   "price": "704 руб.",
-   "url": "https://store.steampowered.com/app/3797790/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/3797790/"
-   },
-   "reviews": 1616
-  },
-  {
-   "appid": 5489350,
-   "title": "Galaxy Unwritten",
-   "date": "2026-12-18",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg?t=1797623942",
-   "desc": "Управляй кораблём в одиночной космической песочнице. Сражайся, торгуй, добывай ресурсы и разбирай обломки. Строй флот и модульные заводы, подбирай оборудование, захватывай корабли и создавай локальные модификации встроенными визуальными инструментами.",
-   "genres": [
-    "Экшены",
-    "Инди",
-    "Симуляторы"
-   ],
-   "platforms": [
-    "PC"
-   ],
-   "stores": [
-    "Steam"
-   ],
-   "developer": "Exopoint Initiative",
-   "price": "890 руб.",
-   "url": "https://store.steampowered.com/app/5489350/",
-   "links": {
-    "steam": "https://store.steampowered.com/app/5489350/"
-   },
-   "reviews": 356
+   "reviews": 5602
   },
   {
    "appid": 2828020,
@@ -249,18 +225,18 @@
    "links": {
     "steam": "https://store.steampowered.com/app/2828020/"
    },
-   "reviews": 1345
+   "reviews": 1379
   },
   {
-   "appid": 5189950,
-   "title": "Winx Club - Moonlight Quest",
-   "date": "2026-11-29",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189950/a88e7eae1eaf0b47c56b4e0ede9b2a24f618ec1d/header.jpg?t=1796373660",
-   "desc": "Отправляйся в полёт навстречу совершенно новому приключению Winx Club («Клуб Винкс»)! Играй за Блум, преображайся и свободно исследуй открытый мир, вдохновлённый сериалом. Разгадай тайну Фестиваля 100 лун.",
+   "appid": 3797790,
+   "title": "Ювелир Бездны",
+   "date": "2026-12-09",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797836689",
+   "desc": "Готический симулятор управления, действие которого происходит в подземном мегаполисе в викторианском стиле. Оценивайте сырьевые руды, ограняйте изысканные драгоценные камни и создавайте уникальные украшения для странных клиентов. Некоторые камни стоят целое состояние. Другие смотрят в ответ.",
    "genres": [
-    "Экшены",
-    "Приключенческие игры",
-    "Казуальные игры"
+    "Инди",
+    "Ролевые игры",
+    "Симуляторы"
    ],
    "platforms": [
     "PC"
@@ -268,13 +244,13 @@
    "stores": [
     "Steam"
    ],
-   "developer": "Balio Studio",
-   "price": "1800 руб.",
-   "url": "https://store.steampowered.com/app/5189950/",
+   "developer": "Light Worm",
+   "price": "800 руб.",
+   "url": "https://store.steampowered.com/app/3797790/",
    "links": {
-    "steam": "https://store.steampowered.com/app/5189950/"
+    "steam": "https://store.steampowered.com/app/3797790/"
    },
-   "reviews": 551
+   "reviews": 1676
   },
   {
    "appid": 4824220,
@@ -299,7 +275,32 @@
    "links": {
     "steam": "https://store.steampowered.com/app/4824220/"
    },
-   "reviews": 464
+   "reviews": 480
+  },
+  {
+   "appid": 5189950,
+   "title": "Winx Club - Moonlight Quest",
+   "date": "2026-11-29",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189950/a88e7eae1eaf0b47c56b4e0ede9b2a24f618ec1d/header.jpg?t=1796373660",
+   "desc": "Отправляйся в полёт навстречу совершенно новому приключению Winx Club («Клуб Винкс»)! Играй за Блум, преображайся и свободно исследуй открытый мир, вдохновлённый сериалом. Разгадай тайну Фестиваля 100 лун.",
+   "genres": [
+    "Экшены",
+    "Приключенческие игры",
+    "Казуальные игры"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Balio Studio",
+   "price": "1800 руб.",
+   "url": "https://store.steampowered.com/app/5189950/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/5189950/"
+   },
+   "reviews": 552
   },
   {
    "appid": "x-grand-theft-auto-vi",
