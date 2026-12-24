@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:09:34+03:00",
+  "updatedAt": "2026-12-24T03:30:55+03:00",
   "source": "steam-store-appdetails",
   "count": 36,
   "apps": [
@@ -525,24 +525,6 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
-      "appid": "1144200",
-      "name": "Ready or Not",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
-    },
-    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -557,6 +539,24 @@
       "short_description": "",
       "catalogId": null,
       "curated": true
+    },
+    {
+      "appid": "1809530",
+      "name": "Renryuu: Ascension",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809530/ff103d8f1592ad6bc182f733b8d3bb9759612129/header.jpg?t=1798034790",
+      "genres": [
+        "Приключенческие игры",
+        "Инди",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Renryuu is an adult fantasy RPG, with country managment features and an open world to explore."
     },
     {
       "appid": "252490",
@@ -579,13 +579,13 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5655700",
-      "name": "放置剣闘録 無限闘技場",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655700/92cea428aa3932b05b53c1169e1ac545ef79588e/header.jpg?t=1798004540",
+      "appid": "5719970",
+      "name": "Dig Addict",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719970/22e20a128d4d9e648a4ac72caeca7fdbd7de1b9e/header.jpg?t=1798041800",
       "genres": [
         "Казуальные игры",
         "Инди",
-        "Ролевые игры"
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -594,17 +594,32 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Your hero fights on his own, forever. All you do is hand over weapons and summon legendary gear. An idle RPG where a 3D pixel-art gladiator battles endless monsters in a stone arena. Summon, upgrade, recruit allies and reincarnate to climb past 1,000 bosses."
+      "short_description": "A relaxing 3D incremental digging game. Dig down through layer after layer of rock, sell what you find for coins and upgrade your tools to dig faster and deeper. Find fossils, solve puzzle rooms, explore ancient structures and roll for artifacts with powerful effects."
     },
     {
-      "appid": "108600",
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "appid": "5541860",
+      "name": "Driftage",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541860/3047308c693d88aa5ae1c12a3d470cc5b5b07d12/header.jpg?t=1798042301",
       "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Ранний доступ"
+        "Казуальные игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Guide intelligence from the first fire to the edge of the stars. Driftage is an idle game with a story: research across eleven eras, let the world keep turning while you're away, and listen to ECHO, the voice that has been waiting for you longer than you think."
+    },
+    {
+      "appid": "5573730",
+      "name": "AeroStudio 3D",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573730/aa02c4c97ddecde08630dc0b7907a18ff2d9103c/header.jpg?t=1798038445",
+      "genres": [
+        "Анимация и моделирование",
+        "Дизайн и иллюстрация"
       ],
       "is_free": false,
       "platforms": {
@@ -613,45 +628,24 @@
         "linux": true
       },
       "metacritic": null,
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+      "short_description": "Собирайте 3D-сцены из готовых фигур и предметов, оформляйте их с помощью готовых материалов, освещайте в один-два клика и сохраняйте статичные изображения и короткие видео. Загружайте собственные модели. Аккаунт не нужен."
     },
     {
-      "appid": "4128730",
-      "name": "无尽勇者冒险",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4128730/404b46bacbd6d71809ed02c661773f45e1c5d881/header.jpg?t=1797997543",
+      "appid": "5573710",
+      "name": "Mass3D",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573710/a9e96621902a3270cc5341f7307cca4b529cd36f/header.jpg?t=1798057871",
       "genres": [
-        "Ролевые игры",
-        "Стратегии"
+        "Анимация и моделирование",
+        "Разработка игр"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
+        "mac": true,
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Песочница с пошаговой тактикой в случайно созданном мире. Идите куда хотите, нанимайте героев, берите города — и у каждого спутника только одна жизнь."
-    },
-    {
-      "appid": "2406770",
-      "name": "Bodycam",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Многопользовательские игры",
-        "Симуляторы",
-        "Стратегии",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+      "short_description": "Создавайте игровые ассеты в одном приложении: полигональное моделирование и UV, многоуровневый скульптинг с узорами на поверхности, послойное PBR-текстурирование со смарт-материалами, авториггинг и анимация. Экспортируйте в свой движок одним нажатием."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:09:40+03:00",
+  "updatedAt": "2026-12-24T03:31:00+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -63,16 +63,6 @@
       "steamAppId": "72176"
     },
     {
-      "id": "steam-1809530",
-      "title": "Renryuu: Ascension",
-      "store": "Steam",
-      "old": 360,
-      "neu": 158,
-      "pct": 56,
-      "url": "https://store.steampowered.com/app/1809530/",
-      "steamAppId": "1809530"
-    },
-    {
       "id": "steam-252490",
       "title": "Rust",
       "store": "Steam",
@@ -81,16 +71,6 @@
       "pct": 50,
       "url": "https://store.steampowered.com/app/252490/",
       "steamAppId": "252490"
-    },
-    {
-      "id": "steam-5719970",
-      "title": "Dig Addict",
-      "store": "Steam",
-      "old": 395,
-      "neu": 237,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5719970/",
-      "steamAppId": "5719970"
     },
     {
       "id": "steam-5541860",
@@ -103,24 +83,34 @@
       "steamAppId": "5541860"
     },
     {
-      "id": "steam-5573730",
-      "title": "AeroStudio 3D",
+      "id": "steam-5591880",
+      "title": "ИИ-изгой съел мою личную жизнь",
       "store": "Steam",
-      "old": 130,
-      "neu": 78,
+      "old": 195,
+      "neu": 117,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5573730/",
-      "steamAppId": "5573730"
+      "url": "https://store.steampowered.com/app/5591880/",
+      "steamAppId": "5591880"
     },
     {
-      "id": "steam-5573710",
-      "title": "Mass3D",
+      "id": "steam-756360",
+      "title": "LINCH",
       "store": "Steam",
-      "old": 130,
-      "neu": 78,
+      "old": 154,
+      "neu": 92,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5573710/",
-      "steamAppId": "5573710"
+      "url": "https://store.steampowered.com/app/756360/",
+      "steamAppId": "756360"
+    },
+    {
+      "id": "steam-5605790",
+      "title": "I, TANK",
+      "store": "Steam",
+      "old": 142,
+      "neu": 85,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5605790/",
+      "steamAppId": "5605790"
     },
     {
       "id": "steam-1245620",
@@ -141,6 +131,16 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/1086940/",
       "steamAppId": "1086940"
+    },
+    {
+      "id": "steam-108600",
+      "title": "Project Zomboid",
+      "store": "Steam",
+      "old": 1050,
+      "neu": 703,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/108600/",
+      "steamAppId": "108600"
     }
   ]
 }
