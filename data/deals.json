@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:35:56+03:00",
+  "updatedAt": "2026-12-25T02:06:26+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -43,6 +43,16 @@
       "steamAppId": "1326470"
     },
     {
+      "id": "steam-1144200",
+      "title": "Ready or Not",
+      "store": "Steam",
+      "old": 2240,
+      "neu": 896,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/1144200/",
+      "steamAppId": "1144200"
+    },
+    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,24 +73,14 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5624770",
-      "title": "Politics Tycoon: Corrupt State",
+      "id": "steam-5416430",
+      "title": "The Hero's Legacy",
       "store": "Steam",
-      "old": 690,
-      "neu": 414,
+      "old": 550,
+      "neu": 330,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5624770/",
-      "steamAppId": "5624770"
-    },
-    {
-      "id": "steam-5556530",
-      "title": "Please Remain Calm",
-      "store": "Steam",
-      "old": 360,
-      "neu": 216,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5556530/",
-      "steamAppId": "5556530"
+      "url": "https://store.steampowered.com/app/5416430/",
+      "steamAppId": "5416430"
     },
     {
       "id": "steam-5670360",
@@ -113,24 +113,14 @@
       "steamAppId": "1086940"
     },
     {
-      "id": "steam-5672650",
-      "title": "Summit's Wrong",
+      "id": "steam-1903340",
+      "title": "Clair Obscur: Expedition 33",
       "store": "Steam",
-      "old": 359,
-      "neu": 233,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/5672650/",
-      "steamAppId": "5672650"
-    },
-    {
-      "id": "steam-108600",
-      "title": "Project Zomboid",
-      "store": "Steam",
-      "old": 1050,
-      "neu": 703,
-      "pct": 33,
-      "url": "https://store.steampowered.com/app/108600/",
-      "steamAppId": "108600"
+      "old": 3499,
+      "neu": 2449,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/1903340/",
+      "steamAppId": "1903340"
     },
     {
       "id": "steam-2406770",
@@ -141,6 +131,16 @@
       "pct": 25,
       "url": "https://store.steampowered.com/app/2406770/",
       "steamAppId": "2406770"
+    },
+    {
+      "id": "steam-4730460",
+      "title": "Вечный долг: Высиживай и стреляй",
+      "store": "Steam",
+      "old": 395,
+      "neu": 296,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/4730460/",
+      "steamAppId": "4730460"
     }
   ]
 }

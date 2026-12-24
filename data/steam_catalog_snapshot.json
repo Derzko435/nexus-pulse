@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T23:35:51+03:00",
+  "updatedAt": "2026-12-25T02:06:21+03:00",
   "source": "steam-store-appdetails",
-  "count": 36,
+  "count": 37,
   "apps": [
     {
       "appid": "730",
@@ -561,9 +561,45 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5770790",
-      "name": "Drain The Pool!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/6e44bc314e201e25f98efbc96c86002af23f61f7/header.jpg?t=1798113666",
+      "appid": "5624770",
+      "name": "Politics Tycoon: Corrupt State",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624770/f68aa8ed409901a3fd1706c51416adf3a83de7a8/header_russian.jpg?t=1798124598",
+      "genres": [
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Мрачноватый политико-экономический симулятор с чёрным юмором: превратите пыльную лавку в империю небоскрёбов, подтасовывайте тендеры, играйте на бирже, покупайте министров и газеты и заберитесь на президентский пост раньше, чем до вас доберутся прокуроры."
+    },
+    {
+      "appid": "5556530",
+      "name": "Please Remain Calm",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556530/e08c51446be19ca679582322a2c09213952036ec/header.jpg?t=1798142482",
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Социальная дедукция онлайн до 8 игроков с голосовым чатом на близком расстоянии. Нечто вырвалось из изолятора, и это может быть стул, мимо которого вы только что прошли, или кто-то из вашей команды. Выполните задания и выберитесь через гермодверь. Пожалуйста, сохраняйте спокойствие."
+    },
+    {
+      "appid": "5670360",
+      "name": "Dominoes at Home",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670360/868fca5cb2192384c44b9af8f9294a4325f897a0/header_alt_assets_0.jpg?t=1798144624",
       "genres": [
         "Казуальные игры",
         "Инди",
@@ -576,27 +612,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Дедушка оставил тебе аквапарк, огромный бассейн и ложку. Осуши его! Черпай, качай и взрывай воду в этой инкрементальной игре от первого лица: продавай каждый литр, улучшай инструменты, ныряй за сокровищами и узнай, что ждёт на дне."
-    },
-    {
-      "appid": "5660860",
-      "name": "Chess Champs",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660860/61f81a29da044283e78ed2b064b5ab8386c608bd/header.jpg?t=1798115805",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы",
-        "Спорт",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Приглянулась шляпа соперника? Обыграйте его в шахматы и наденьте её на следующую партию. В одиночной игре вас ждут 100 чемпионов в 10 лигах. Поднимайтесь от лиги к лиге и меняйте облик своего персонажа с помощью трофеев, выигранных у соперников."
+      "short_description": "Один толчок, два колокольчика. Сможете сделать так, чтобы зазвенели оба? Заполните пробелы в цепочках домино в шести миниатюрных комнатах. Решите более 90 головоломок, возьмите золото, убрав лишнюю костяшку, или придумайте задачу для друга."
     },
     {
       "appid": "5672650",
@@ -636,22 +652,25 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5681530",
-      "name": "Title 18",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681530/a76b0788fe5947d6997329e8239f3d7ffe10a858/header.jpg?t=1798120927",
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
-        "Симуляторы"
+        "Инди",
+        "Многопользовательские игры",
+        "Симуляторы",
+        "Стратегии",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
-        "linux": true
+        "mac": false,
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "An open-world crime sandbox across ten American cities. Wear the badge and keep it clean, or sell it one bribe at a time. Or skip the badge: start a second career as a street dealer, buy low, sell high, and stay ahead of the police, the stick-up crews and the man you owe."
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
     }
   ]
 }
