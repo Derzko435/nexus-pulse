@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-24T12:00:35+03:00",
+  "updatedAt": "2026-12-24T20:21:40+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-1222140",
-      "title": "Detroit: Become Human",
-      "store": "Steam",
-      "old": 2999,
-      "neu": 299,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/1222140/",
-      "steamAppId": "1222140"
-    },
     {
       "id": "steam-1149460",
       "title": "ICARUS",
@@ -73,24 +63,34 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5219870",
-      "title": "Academy Anomaly",
+      "id": "steam-413150",
+      "title": "Stardew Valley",
       "store": "Steam",
-      "old": 360,
-      "neu": 216,
+      "old": 299,
+      "neu": 179,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5219870/",
-      "steamAppId": "5219870"
+      "url": "https://store.steampowered.com/app/413150/",
+      "steamAppId": "413150"
     },
     {
-      "id": "steam-5617580",
-      "title": "Break Reality",
+      "id": "steam-5770790",
+      "title": "Drain The Pool!",
       "store": "Steam",
-      "old": 280,
-      "neu": 168,
+      "old": 245,
+      "neu": 147,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5617580/",
-      "steamAppId": "5617580"
+      "url": "https://store.steampowered.com/app/5770790/",
+      "steamAppId": "5770790"
+    },
+    {
+      "id": "steam-5660860",
+      "title": "Chess Champs",
+      "store": "Steam",
+      "old": 99,
+      "neu": 59,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5660860/",
+      "steamAppId": "5660860"
     },
     {
       "id": "steam-1245620",
@@ -113,6 +113,16 @@
       "steamAppId": "1086940"
     },
     {
+      "id": "steam-5672650",
+      "title": "Summit's Wrong",
+      "store": "Steam",
+      "old": 359,
+      "neu": 233,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/5672650/",
+      "steamAppId": "5672650"
+    },
+    {
       "id": "steam-108600",
       "title": "Project Zomboid",
       "store": "Steam",
@@ -123,24 +133,14 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-5733600",
-      "title": "Four Seasons Yard",
+      "id": "steam-5681530",
+      "title": "Title 18",
       "store": "Steam",
-      "old": 445,
-      "neu": 311,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5733600/",
-      "steamAppId": "5733600"
-    },
-    {
-      "id": "steam-5690770",
-      "title": "Truck or Treat",
-      "store": "Steam",
-      "old": 245,
-      "neu": 171,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5690770/",
-      "steamAppId": "5690770"
+      "old": 840,
+      "neu": 562,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/5681530/",
+      "steamAppId": "5681530"
     }
   ]
 }
