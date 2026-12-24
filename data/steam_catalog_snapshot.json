@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:21:35+03:00",
+  "updatedAt": "2026-12-24T23:35:51+03:00",
   "source": "steam-store-appdetails",
   "count": 36,
   "apps": [
@@ -561,12 +561,13 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5219870",
-      "name": "Academy Anomaly",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219870/9ab8037552c96252017e7ca1a49f6ca9047d55ee/header.jpg?t=1798097741",
+      "appid": "5770790",
+      "name": "Drain The Pool!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/6e44bc314e201e25f98efbc96c86002af23f61f7/header.jpg?t=1798113666",
       "genres": [
-        "Экшены",
-        "Инди"
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
@@ -575,14 +576,35 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Corruption is consuming the academy, and only you and your friends can stop it. Academy Anomaly is a 1–4 player online co-op survival horror game with proximity voice chat and randomized runs. Complete tasks, purge anomalies with your A.C.T. device, evade possessed threats, and escape alive."
+      "short_description": "Дедушка оставил тебе аквапарк, огромный бассейн и ложку. Осуши его! Черпай, качай и взрывай воду в этой инкрементальной игре от первого лица: продавай каждый литр, улучшай инструменты, ныряй за сокровищами и узнай, что ждёт на дне."
     },
     {
-      "appid": "5617580",
-      "name": "Break Reality",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617580/77b5d9709ea9e5ba52545c3b28812f9e2c60fd30/header.jpg?t=1798073681",
+      "appid": "5660860",
+      "name": "Chess Champs",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660860/61f81a29da044283e78ed2b064b5ab8386c608bd/header.jpg?t=1798115805",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы",
+        "Спорт",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Приглянулась шляпа соперника? Обыграйте его в шахматы и наденьте её на следующую партию. В одиночной игре вас ждут 100 чемпионов в 10 лигах. Поднимайтесь от лиги к лиге и меняйте облик своего персонажа с помощью трофеев, выигранных у соперников."
+    },
+    {
+      "appid": "5672650",
+      "name": "Summit's Wrong",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/97899ce4c9d5200c12d0c11be6bbb9c00a12374e/header.jpg?t=1798123298",
       "genres": [
         "Экшены",
+        "Приключенческие игры",
         "Инди"
       ],
       "is_free": false,
@@ -592,7 +614,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Break Reality is a small-scale multiplayer first-person shooter made by a solo developer. The maps are built tight, so contact is constant. No vehicles. No sliding, just boots, ground and gunfire."
+      "short_description": "Кооператив про спасателей на 1-6 игроков. Берите последний фургон, который остался у вашей спасательной службы, езжайте туда, где кончается дорога, находите застрявших людей и привозите их домой живыми."
     },
     {
       "appid": "108600",
@@ -614,39 +636,22 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5733600",
-      "name": "Four Seasons Yard",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733600/21d17b3885276cda623853e1bef0518837c75aff/header.jpg?t=1798100301",
+      "appid": "5681530",
+      "name": "Title 18",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681530/a76b0788fe5947d6997329e8239f3d7ffe10a858/header.jpg?t=1798120927",
       "genres": [
-        "Казуальные игры",
-        "Инди",
+        "Экшены",
+        "Приключенческие игры",
         "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
+        "mac": true,
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Уютный симулятор уборки про один двор и целый год. Зимой чистите снег, весной смываете грязь, летом косите траву, осенью сгребаете листья – полоса за полосой. Начинаете с лопаты, дорастаете до трактора, а под снегом и листьями находите вещи и письма семьи, что жила здесь до вас."
-    },
-    {
-      "appid": "5690770",
-      "name": "Truck or Treat",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690770/1e263852bbff12a8ef86e0e9e5e9b82aef214aed/header.jpg?t=1798067592",
-      "genres": [
-        "Экшены",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Find the fuel. Fill the truck. Get out before the horde overruns the town. A cozy top-down zombie survival shooter: sneak or shoot through seventeen tiny maps, solo or with friends, bring loot home and fill your Safehouse."
+      "short_description": "An open-world crime sandbox across ten American cities. Wear the badge and keep it clean, or sell it one bribe at a time. Or skip the badge: start a second career as a street dealer, buy low, sell high, and stay ahead of the police, the stick-up crews and the man you owe."
     }
   ]
 }
