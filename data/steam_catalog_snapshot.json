@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:06:21+03:00",
+  "updatedAt": "2026-12-25T09:29:51+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -525,6 +525,24 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
+    },
+    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -561,45 +579,27 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5624770",
-      "name": "Politics Tycoon: Corrupt State",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624770/f68aa8ed409901a3fd1706c51416adf3a83de7a8/header_russian.jpg?t=1798124598",
-      "genres": [
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Мрачноватый политико-экономический симулятор с чёрным юмором: превратите пыльную лавку в империю небоскрёбов, подтасовывайте тендеры, играйте на бирже, покупайте министров и газеты и заберитесь на президентский пост раньше, чем до вас доберутся прокуроры."
-    },
-    {
-      "appid": "5556530",
-      "name": "Please Remain Calm",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556530/e08c51446be19ca679582322a2c09213952036ec/header.jpg?t=1798142482",
+      "appid": "5416430",
+      "name": "The Hero's Legacy",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416430/1fd46bf6a74c879a5a349723e7adb7260ca8230d/header_alt_assets_0_russian.jpg?t=1798146072",
       "genres": [
         "Экшены",
-        "Казуальные игры",
-        "Инди"
+        "Инди",
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
-        "linux": true
+        "mac": false,
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "Социальная дедукция онлайн до 8 игроков с голосовым чатом на близком расстоянии. Нечто вырвалось из изолятора, и это может быть стул, мимо которого вы только что прошли, или кто-то из вашей команды. Выполните задания и выберитесь через гермодверь. Пожалуйста, сохраняйте спокойствие."
+      "short_description": "Пиксельная action-RPG, соединяющая кооперативный bullet hell из Realm of the Mad God с добычей и билдами из Path of Exile и Diablo. Играйте в одиночку, онлайн, по LAN или вчетвером на одном диване с разделённым экраном. Играйте в режиме Софткор или Хардкор."
     },
     {
       "appid": "5670360",
       "name": "Dominoes at Home",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670360/868fca5cb2192384c44b9af8f9294a4325f897a0/header_alt_assets_0.jpg?t=1798144624",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670360/868fca5cb2192384c44b9af8f9294a4325f897a0/header_alt_assets_0.jpg?t=1798179010",
       "genres": [
         "Казуальные игры",
         "Инди",
@@ -615,13 +615,12 @@
       "short_description": "Один толчок, два колокольчика. Сможете сделать так, чтобы зазвенели оба? Заполните пробелы в цепочках домино в шести миниатюрных комнатах. Решите более 90 головоломок, возьмите золото, убрав лишнюю костяшку, или придумайте задачу для друга."
     },
     {
-      "appid": "5672650",
-      "name": "Summit's Wrong",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/97899ce4c9d5200c12d0c11be6bbb9c00a12374e/header.jpg?t=1798123298",
+      "appid": "1903340",
+      "name": "Clair Obscur: Expedition 33",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
-        "Инди"
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -629,27 +628,8 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": null,
-      "short_description": "Кооператив про спасателей на 1-6 игроков. Берите последний фургон, который остался у вашей спасательной службы, езжайте туда, где кончается дорога, находите застрявших людей и привозите их домой живыми."
-    },
-    {
-      "appid": "108600",
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+      "metacritic": 91,
+      "short_description": "Возглавьте Экспедицию 33 и уничтожьте Художницу, чтобы она никогда больше не смогла нарисовать смерть. Исследуйте мир чудес, созданный на основе Прекрасной эпохи Франции, и побеждайте уникальных врагов в пошаговой ролевой игре с механикой реального времени."
     },
     {
       "appid": "2406770",
@@ -671,6 +651,27 @@
       },
       "metacritic": null,
       "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+    },
+    {
+      "appid": "4730460",
+      "name": "Вечный долг: Высиживай и стреляй",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730460/b9b19b9fc8efd7e3ee2ecac1ca3e1f1de3c40c97/header.jpg?t=1798131255",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди",
+        "Ролевые игры",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Eira просыпается с долгом в 100 000 долларов. Выводите живые патроны, охотьтесь на существ Пустоты и несите добычу домой, чтобы внести очередной платёж. Отбивайтесь от коллекторов и по крупицам собирайте воспоминания, оставленные Eira в залог, в этом шутере на выживание с видом сверху."
     }
   ]
 }

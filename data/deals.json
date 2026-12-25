@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-25T02:06:26+03:00",
+  "updatedAt": "2026-12-25T09:29:56+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-1149460",
-      "title": "ICARUS",
-      "store": "Steam",
-      "old": 1400,
-      "neu": 140,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/1149460/",
-      "steamAppId": "1149460"
-    },
     {
       "id": "steam-668580",
       "title": "Atomic Heart",
@@ -73,6 +63,26 @@
       "steamAppId": "252490"
     },
     {
+      "id": "steam-5219030",
+      "title": "YumeGirl",
+      "store": "Steam",
+      "old": 130,
+      "neu": 65,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/5219030/",
+      "steamAppId": "5219030"
+    },
+    {
+      "id": "steam-5409760",
+      "title": "Futa World: Flesh Farm of Futanari Dairy Cows",
+      "store": "Steam",
+      "old": 78,
+      "neu": 46,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5409760/",
+      "steamAppId": "5409760"
+    },
+    {
       "id": "steam-5416430",
       "title": "The Hero's Legacy",
       "store": "Steam",
@@ -83,14 +93,24 @@
       "steamAppId": "5416430"
     },
     {
-      "id": "steam-5670360",
-      "title": "Dominoes at Home",
+      "id": "steam-4741510",
+      "title": "だんじり野郎",
       "store": "Steam",
-      "old": 135,
-      "neu": 81,
+      "old": 360,
+      "neu": 216,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5670360/",
-      "steamAppId": "5670360"
+      "url": "https://store.steampowered.com/app/4741510/",
+      "steamAppId": "4741510"
+    },
+    {
+      "id": "steam-5654140",
+      "title": "Master Assassin: Stealth Ops",
+      "store": "Steam",
+      "old": 195,
+      "neu": 117,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5654140/",
+      "steamAppId": "5654140"
     },
     {
       "id": "steam-1245620",
@@ -113,34 +133,14 @@
       "steamAppId": "1086940"
     },
     {
-      "id": "steam-1903340",
-      "title": "Clair Obscur: Expedition 33",
+      "id": "steam-108600",
+      "title": "Project Zomboid",
       "store": "Steam",
-      "old": 3499,
-      "neu": 2449,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/1903340/",
-      "steamAppId": "1903340"
-    },
-    {
-      "id": "steam-2406770",
-      "title": "Bodycam",
-      "store": "Steam",
-      "old": 1200,
-      "neu": 900,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/2406770/",
-      "steamAppId": "2406770"
-    },
-    {
-      "id": "steam-4730460",
-      "title": "Вечный долг: Высиживай и стреляй",
-      "store": "Steam",
-      "old": 395,
-      "neu": 296,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/4730460/",
-      "steamAppId": "4730460"
+      "old": 1050,
+      "neu": 703,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/108600/",
+      "steamAppId": "108600"
     }
   ]
 }
