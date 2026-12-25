@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:29:51+03:00",
+  "updatedAt": "2026-12-25T18:50:37+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -452,24 +452,6 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
-      "appid": "1149460",
-      "name": "ICARUS",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "ICARUS - это сеансовая PvE-игра на выживание, в которую могут играть до восьми игроков. Исследуйте суровые просторы чужой планеты, где когда-то была предпринята неудачная попытка терраформирования. Ваша задача - добыть экзотику и вернуться на орбиту для разработки более совершенного оборудования."
-    },
-    {
       "appid": "668580",
       "name": "Atomic Heart",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
@@ -579,6 +561,41 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
+      "appid": "5219030",
+      "name": "YumeGirl",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219030/613ad5e0ed16a93a8badd8eade260d2068f932ef/header.jpg?t=1798186904",
+      "genres": [
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Made by a solo developer ♡ YumeGirl is a little interactive love letter ♡ A bit of a music video, a bit of a rhythm game. Play through ten original songs in a handcrafted world, unlock little stories, and get to know a girl, the boy she loves, and how she slowly finds herself along the way."
+    },
+    {
+      "appid": "5409760",
+      "name": "Futa World: Flesh Farm of Futanari Dairy Cows",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409760/683077407b6beeef3894cb178dcec9659b885227/header.jpg?t=1798166789",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "В Токио недалёкого будущего появился третий пол — футанари. Одарённые пышными женскими формами, но обременённые чудовищным фаллосом, они — ненасытные звери похоти, существующие лишь для размножения."
+    },
+    {
       "appid": "5416430",
       "name": "The Hero's Legacy",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416430/1fd46bf6a74c879a5a349723e7adb7260ca8230d/header_alt_assets_0_russian.jpg?t=1798146072",
@@ -597,13 +614,13 @@
       "short_description": "Пиксельная action-RPG, соединяющая кооперативный bullet hell из Realm of the Mad God с добычей и билдами из Path of Exile и Diablo. Играйте в одиночку, онлайн, по LAN или вчетвером на одном диване с разделённым экраном. Играйте в режиме Софткор или Хардкор."
     },
     {
-      "appid": "5670360",
-      "name": "Dominoes at Home",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670360/868fca5cb2192384c44b9af8f9294a4325f897a0/header_alt_assets_0.jpg?t=1798179010",
+      "appid": "4741510",
+      "name": "だんじり野郎",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741510/439d8561d2e11ae5f1507b49d21b57440e9608cc/header.jpg?t=1798160771",
       "genres": [
+        "Экшены",
         "Казуальные игры",
-        "Инди",
-        "Симуляторы"
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -612,56 +629,17 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Один толчок, два колокольчика. Сможете сделать так, чтобы зазвенели оба? Заполните пробелы в цепочках домино в шести миниатюрных комнатах. Решите более 90 головоломок, возьмите золото, убрав лишнюю костяшку, или придумайте задачу для друга."
+      "short_description": "Ride the danjiri and carve every corner in this full-throttle Japanese festival action game. Master your balance atop traditional festival floats, nail razor-sharp drifts on steep slopes, and chase high scores with your festival spirit. All set to high-energy enka music."
     },
     {
-      "appid": "1903340",
-      "name": "Clair Obscur: Expedition 33",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
-      "genres": [
-        "Экшены",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 91,
-      "short_description": "Возглавьте Экспедицию 33 и уничтожьте Художницу, чтобы она никогда больше не смогла нарисовать смерть. Исследуйте мир чудес, созданный на основе Прекрасной эпохи Франции, и побеждайте уникальных врагов в пошаговой ролевой игре с механикой реального времени."
-    },
-    {
-      "appid": "2406770",
-      "name": "Bodycam",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Многопользовательские игры",
-        "Симуляторы",
-        "Стратегии",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
-    },
-    {
-      "appid": "4730460",
-      "name": "Вечный долг: Высиживай и стреляй",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730460/b9b19b9fc8efd7e3ee2ecac1ca3e1f1de3c40c97/header.jpg?t=1798131255",
+      "appid": "5654140",
+      "name": "Master Assassin: Stealth Ops",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654140/9240ea6dadd322337e47e9acf2dea71ac0d67305/header.jpg?t=1798146643",
       "genres": [
         "Экшены",
         "Приключенческие игры",
         "Казуальные игры",
         "Инди",
-        "Ролевые игры",
         "Стратегии"
       ],
       "is_free": false,
@@ -671,7 +649,26 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Eira просыпается с долгом в 100 000 долларов. Выводите живые патроны, охотьтесь на существ Пустоты и несите добычу домой, чтобы внести очередной платёж. Отбивайтесь от коллекторов и по крупицам собирайте воспоминания, оставленные Eira в залог, в этом шутере на выживание с видом сверху."
+      "short_description": "«Master Assassin» — это приключенческая игра-головоломка, требующая стратегического мышления, осторожных перемещений и умения дождаться подходящего момента на каждом этапе"
+    },
+    {
+      "appid": "108600",
+      "name": "Project Zomboid",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "genres": [
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     }
   ]
 }
