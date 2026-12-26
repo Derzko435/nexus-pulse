@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:52:42+03:00",
+  "updatedAt": "2026-12-26T19:30:13+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -579,12 +579,14 @@
       "short_description": "Summon unique monsters from X (formerly Twitter) account IDs, with about 5.8 sextillion possible combinations. Build a PARTY of 4 and battle players or CPU, or take your favorite monster into SHOOTING. The same ID always summons the same monster."
     },
     {
-      "appid": "5552760",
-      "name": "BlueTunes",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552760/65d259f2cadaa091ea511d0c19c7e06e70e46fc1/header.jpg?t=1798222642",
+      "appid": "108600",
+      "name": "Project Zomboid",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
       "genres": [
-        "Работа со звуком",
-        "Утилиты"
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
@@ -593,7 +595,25 @@
         "linux": true
       },
       "metacritic": null,
-      "short_description": "Центр управления беспроводными наушниками, вкладышами и колонками Bluetooth® в Windows: уровень заряда и состояние в реальном времени, переключение и горячие клавиши, EQ для каждого устройства, история подключений с причинами сбоев и решение проблемы с режимом звонка."
+      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+    },
+    {
+      "appid": "3625250",
+      "name": "Square Off",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3625250/b0a4b4edeb23d33363c35f19bea22e41de1ac09b/header.jpg?t=1798270639",
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Blast, dodge and disintegrate your alien enemies in a desperate bid to save humanity. Wield shotguns, bombs and missiles in an insane survival frenzy. Features beautiful sound and 2.5D graphics, hordes of vicious aliens and absolutely loads of addictive fun."
     },
     {
       "appid": "2406770",
@@ -617,51 +637,11 @@
       "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
     },
     {
-      "appid": "1030300",
-      "name": "Hollow Knight: Silksong",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": 90,
-      "short_description": "Исследуйте огромное проклятое царство в Hollow Knight: Silksong! Открывайте его тайны, сражайтесь и боритесь за свою жизнь, поднимаясь к вершинам земель, где правят шёлк и песня."
-    },
-    {
-      "appid": "3129900",
-      "name": "Murmurs of Fear - A whisper of loneliness",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/7a7ce4d21c22e980ad2bb804ebb61e471c1f3af0/header.jpg?t=1798218104",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Murmurs of Fear это психологический хоррор о тех, кто остаётся один на один с необъяснимым. Это самостоятельная история о страхе, одиночестве и попытке сохранить рассудок, когда сама реальность начинает трещать по швам."
-    },
-    {
-      "appid": "4770630",
-      "name": "Сохранение при хранении на полке",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/4bfbf5533bbaa3b4099dcda29444a991d4a5304e/header.jpg?t=1798268960",
+      "appid": "4849600",
+      "name": "The Rise Of The Slime King",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849600/bbb3f2f23b8dcb05f61b3933c03b61cda989f698/header.jpg?t=1798239351",
       "genres": [
         "Казуальные игры",
-        "Инди",
-        "Симуляторы",
         "Стратегии"
       ],
       "is_free": false,
@@ -671,7 +651,24 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Shelf Preservation — игра от первого лица, где вам предстоит навести порядок в лаборатории. Рассортируйте 6 760 предметов, от банок с образцами до чашек Петри и лабораторных приборов. Откройте улучшения и экспериментальные способности, чтобы справиться с этим необычным бардаком."
+      "short_description": "Lead a slime army in this pixel-art strategy game. Fight ten battles to win Reed's crown, then build towers to defend it. Story mode with cutscenes, a tower defense castle and an endless watch."
+    },
+    {
+      "appid": "3321460",
+      "name": "Crimson Desert Enhanced",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Crimson Desert – это action adventure игра с открытым миром, действие которой разворачивается на континенте Пайвел. Присоединяйтесь к Клиффу, чтобы вернуть потерянное и спасти мир от надвигающейся угрозы. Исследуйте бескрайние просторы и тайны Бездны, прокладывая свой путь через сражения и открытия."
     }
   ]
 }

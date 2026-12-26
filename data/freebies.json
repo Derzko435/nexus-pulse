@@ -1,18 +1,30 @@
 {
-  "updatedAt": "2026-12-26T00:23:51+03:00",
+  "updatedAt": "2026-12-26T19:30:19+03:00",
   "source": "epic-promotions-api+curated",
   "note": "Epic Free Games API (RU) + кураторский Steam/GOG/Prime (Amazon Luna).",
   "items": [
     {
       "id": "epic-a8e2ea044b3940f5ac72d4a6b287f3b4",
       "store": "Epic Games",
-      "title": "Mystery Game 11 - Holiday Sale 2026",
+      "title": "UNBEATABLE",
       "until": "2026-12-27",
+      "claimUrl": "https://store.epicgames.com/ru/p/unbeatable-e0ea49",
+      "note": "Текущая раздача Epic",
+      "status": "now",
+      "startsAt": "2026-12-26T19:00:00+03:00",
+      "endsAt": "2026-12-27T19:00:00+03:00",
+      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg"
+    },
+    {
+      "id": "epic-c44e9c5a41fd409baca8acb28887ecd8",
+      "store": "Epic Games",
+      "title": "Mystery Game 12 - Holiday Sale 2026",
+      "until": "2026-12-28",
       "claimUrl": "https://store.epicgames.com/ru/free-games",
       "note": "Скоро бесплатно на Epic",
       "status": "upcoming",
-      "startsAt": "2026-12-26T19:00:00+03:00",
-      "endsAt": "2026-12-27T19:00:00+03:00",
+      "startsAt": "2026-12-27T19:00:00+03:00",
+      "endsAt": "2026-12-28T19:00:00+03:00",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
     },
     {

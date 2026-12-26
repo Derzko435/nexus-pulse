@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-26T11:52:47+03:00",
+  "updatedAt": "2026-12-26T19:30:18+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-668580",
-      "title": "Atomic Heart",
-      "store": "Steam",
-      "old": 2499,
-      "neu": 499,
-      "pct": 80,
-      "url": "https://store.steampowered.com/app/668580/",
-      "steamAppId": "668580"
-    },
     {
       "id": "steam-2183900",
       "title": "Warhammer 40,000: Space Marine 2",
@@ -43,14 +33,14 @@
       "steamAppId": "1144200"
     },
     {
-      "id": "steam-72176",
-      "title": "Atomic Heart - Ultimate Edition",
+      "id": "steam-1808500",
+      "title": "ARC Raiders",
       "store": "Steam",
-      "old": 5091,
-      "neu": 852,
-      "pct": 58,
-      "url": "https://store.steampowered.com/app/72176/",
-      "steamAppId": "72176"
+      "old": 3220,
+      "neu": 1610,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/1808500/",
+      "steamAppId": "1808500"
     },
     {
       "id": "steam-252490",
@@ -71,6 +61,16 @@
       "pct": 41,
       "url": "https://store.steampowered.com/app/5633730/",
       "steamAppId": "5633730"
+    },
+    {
+      "id": "steam-5342180",
+      "title": "Shovel That Snow: Nordic Cleaner",
+      "store": "Steam",
+      "old": 240,
+      "neu": 144,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5342180/",
+      "steamAppId": "5342180"
     },
     {
       "id": "steam-1245620",
@@ -103,6 +103,16 @@
       "steamAppId": "108600"
     },
     {
+      "id": "steam-4074240",
+      "title": "Combo Smith",
+      "store": "Steam",
+      "old": 360,
+      "neu": 252,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/4074240/",
+      "steamAppId": "4074240"
+    },
+    {
       "id": "steam-3625250",
       "title": "Square Off",
       "store": "Steam",
@@ -113,34 +123,24 @@
       "steamAppId": "3625250"
     },
     {
-      "id": "steam-2406770",
-      "title": "Bodycam",
+      "id": "steam-5793640",
+      "title": "Trust Me, I'm a Builder",
       "store": "Steam",
-      "old": 1200,
-      "neu": 900,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/2406770/",
-      "steamAppId": "2406770"
+      "old": 320,
+      "neu": 224,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5793640/",
+      "steamAppId": "5793640"
     },
     {
-      "id": "steam-4849600",
-      "title": "The Rise Of The Slime King",
+      "id": "steam-5690530",
+      "title": "Jiggliest Jelly",
       "store": "Steam",
-      "old": 99,
-      "neu": 74,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/4849600/",
-      "steamAppId": "4849600"
-    },
-    {
-      "id": "steam-3321460",
-      "title": "Crimson Desert Enhanced",
-      "store": "Steam",
-      "old": 4299,
-      "neu": 3439,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/3321460/",
-      "steamAppId": "3321460"
+      "old": 195,
+      "neu": 136,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5690530/",
+      "steamAppId": "5690530"
     }
   ]
 }
