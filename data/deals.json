@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:30:18+03:00",
+  "updatedAt": "2026-12-27T01:05:18+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -33,16 +33,6 @@
       "steamAppId": "1144200"
     },
     {
-      "id": "steam-1808500",
-      "title": "ARC Raiders",
-      "store": "Steam",
-      "old": 3220,
-      "neu": 1610,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/1808500/",
-      "steamAppId": "1808500"
-    },
-    {
       "id": "steam-252490",
       "title": "Rust",
       "store": "Steam",
@@ -53,14 +43,14 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5633730",
-      "title": "Montamon",
+      "id": "steam-5697060",
+      "title": "Life of Dotheg",
       "store": "Steam",
-      "old": 64,
-      "neu": 38,
-      "pct": 41,
-      "url": "https://store.steampowered.com/app/5633730/",
-      "steamAppId": "5633730"
+      "old": 445,
+      "neu": 267,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5697060/",
+      "steamAppId": "5697060"
     },
     {
       "id": "steam-5342180",
@@ -71,6 +61,16 @@
       "pct": 40,
       "url": "https://store.steampowered.com/app/5342180/",
       "steamAppId": "5342180"
+    },
+    {
+      "id": "steam-5573650",
+      "title": "ProtoForge",
+      "store": "Steam",
+      "old": 130,
+      "neu": 78,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5573650/",
+      "steamAppId": "5573650"
     },
     {
       "id": "steam-1245620",
@@ -103,36 +103,6 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-4074240",
-      "title": "Combo Smith",
-      "store": "Steam",
-      "old": 360,
-      "neu": 252,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/4074240/",
-      "steamAppId": "4074240"
-    },
-    {
-      "id": "steam-3625250",
-      "title": "Square Off",
-      "store": "Steam",
-      "old": 360,
-      "neu": 252,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/3625250/",
-      "steamAppId": "3625250"
-    },
-    {
-      "id": "steam-5793640",
-      "title": "Trust Me, I'm a Builder",
-      "store": "Steam",
-      "old": 320,
-      "neu": 224,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5793640/",
-      "steamAppId": "5793640"
-    },
-    {
       "id": "steam-5690530",
       "title": "Jiggliest Jelly",
       "store": "Steam",
@@ -141,6 +111,36 @@
       "pct": 30,
       "url": "https://store.steampowered.com/app/5690530/",
       "steamAppId": "5690530"
+    },
+    {
+      "id": "steam-2406770",
+      "title": "Bodycam",
+      "store": "Steam",
+      "old": 1200,
+      "neu": 900,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/2406770/",
+      "steamAppId": "2406770"
+    },
+    {
+      "id": "steam-5589210",
+      "title": "Королевство нонограмм",
+      "store": "Steam",
+      "old": 150,
+      "neu": 112,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/5589210/",
+      "steamAppId": "5589210"
+    },
+    {
+      "id": "steam-1203620",
+      "title": "Enshrouded",
+      "store": "Steam",
+      "old": 1599,
+      "neu": 1279,
+      "pct": 20,
+      "url": "https://store.steampowered.com/app/1203620/",
+      "steamAppId": "1203620"
     }
   ]
 }
