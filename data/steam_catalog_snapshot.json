@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:23:45+03:00",
+  "updatedAt": "2026-12-26T05:26:50+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -561,34 +561,68 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5885780",
-      "name": "Everlusting Life - Mascot Erebria",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5885780/8799265ede30b0a9351ee09f316810992be52c04/header.jpg?t=1798193862",
+      "appid": "1408080",
+      "name": "Minigame Madness",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1408080/dfe6723ae20a5a9a60fb48b92b269e4634e131d7/header_alt_assets_2.jpg?t=1798243978",
       "genres": [
         "Экшены",
-        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди",
         "Многопользовательские игры",
-        "Ролевые игры",
-        "Стратегии",
-        "Бесплатные"
+        "Симуляторы",
+        "Спорт",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Minigame Madness — идеальная онлайн-песочница для вечеринок на 1–16 игроков. Соревнуйся с друзьями, незнакомцами и ботами в постоянно растущей коллекции непростых мини-игр. Открывай сверкающие значки, создавай стильные наряды, строй крутые квартиры и многое другое!"
+    },
+    {
+      "appid": "5665460",
+      "name": "Destroy The Datacenter",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/48928fad17569aa4b9632c0f5a1321fa26efd942/header.jpg?t=1798215331",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "На холме вырос огромный датацентр, и речной городок стал шумным, серым и сухим. Теперь жители разбирают его, железка за железкой. Выбивай лом, собирай команды чудаков, открывай заколоченные дома и смотри, как рассеивается смог и светлеет река."
+    },
+    {
+      "appid": "5552760",
+      "name": "BlueTunes",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552760/65d259f2cadaa091ea511d0c19c7e06e70e46fc1/header.jpg?t=1798222642",
+      "genres": [
+        "Работа со звуком",
+        "Утилиты"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
         "mac": true,
-        "linux": false
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Разблокируйте уникального маскота Эребрию, чтобы видеть её на главном экране каждый раз, когда заходите в игру! Может, именно девушке, рожденной в сердце звезды, предстоит стать вашей новой любимицей?"
+      "short_description": "Центр управления беспроводными наушниками, вкладышами и колонками Bluetooth® в Windows: уровень заряда и состояние в реальном времени, переключение и горячие клавиши, EQ для каждого устройства, история подключений с причинами сбоев и решение проблемы с режимом звонка."
     },
     {
-      "appid": "5578110",
-      "name": "Waterscape Atlas",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578110/3c5b8bd5fe9ba346e1318b967a7b5de035ae5527/header.jpg?t=1798188780",
+      "appid": "5434720",
+      "name": "Bear in Super Action Adventure 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434720/dc8a4d1e0cb29c8397500fc40b388956494824cb/header.jpg?t=1798205035",
       "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
+        "Экшены"
       ],
       "is_free": false,
       "platforms": {
@@ -597,14 +631,14 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Рыбачьте в море у берегов Японии, продавайте улов, стройте замок на пляже, а потом швырните тунца и взорвите крепостные стены. В одиночку или в совместной онлайн-игре до четырёх человек. Поклёвку видно из-под воды, вываживание передаёт вибрация. Плюс пять диорам."
+      "short_description": "Горизонтальный скролл-шутер с магазином улучшений. Ведите медведя с реактивным ранцем сквозь рои вертушек, комаров и петухов, уходите от пуль, хватайте выпавшее золото и пускайте в ход Мощный выстрел и Взрыв. Потом прокачайтесь, садитесь в «Крутую тачку» и летите за кроликом-киборгом."
     },
     {
-      "appid": "1361330",
-      "name": "Симулятор Бухания Online",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361330/881ac8af9639560fd91f77ff4bd8ec9423a93f4d/header_russian.jpg?t=1798196651",
+      "appid": "5434710",
+      "name": "Bear in Super Action Adventure",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434710/b593b13dbb020d621084826b19accfda22bff7ab/header.jpg?t=1798204970",
       "genres": [
-        "Симуляторы"
+        "Экшены"
       ],
       "is_free": false,
       "platforms": {
@@ -613,7 +647,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "РЕЛИЗ СЕГОДНЯ!!!"
+      "short_description": "Горизонтальный скролл-шутер с магазином улучшений. Управляйте медведем с реактивным ранцем сквозь рои пчёл и летающих яиц, уходите от пуль, хватайте выпавшее золото, а когда станет тесно, пускайте в ход Мощный выстрел и Взрыв. Потом прокачайтесь и летите за зелёным кроликом, который всё затеял."
     },
     {
       "appid": "5669820",
@@ -631,42 +665,6 @@
       },
       "metacritic": null,
       "short_description": "Lure a horde into the path of your returning lantern. Dodge through swarms and fuse skills across three slots in this solo survival action game. In one-hit Hardcore, defeat the warden that arrives at 18 minutes, then chase a new survival record with no time limit."
-    },
-    {
-      "appid": "108600",
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
-    },
-    {
-      "appid": "5779910",
-      "name": "Larp It",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779910/c4c3a2010db401cebec9a3896c35bf94ef61b0d1/header.jpg?t=1798194932",
-      "genres": [
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Все — эксперты. Один врёт. Изучи предмет, который придумали друзья, и защити его на сцене под градом помидоров. Ларпер прогуливает домашку, вместо этого взламывает твой ПК и выступает с уверенностью человека, прочитавшего половину заголовка. Найди его."
     }
   ]
 }
