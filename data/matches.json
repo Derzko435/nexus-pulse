@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:24:14+03:00",
+ "updatedAt": "2026-12-27T17:01:31+03:00",
  "source": "bo3.gg",
  "matches": [
   {
@@ -10,10 +10,10 @@
    "teamB": "Team Tidebound",
    "logoA": "https://files.bo3.gg/uploads/team/15776/image/webp-10e9cfcdcbb4a0192c4b328975ad6292.webp",
    "logoB": "https://files.bo3.gg/uploads/team/19053/image/webp-f51a3f358c97947da7eba75fc363796c.webp",
-   "scoreA": 1,
-   "scoreB": 0,
+   "scoreA": 3,
+   "scoreB": 1,
    "bo": 5,
-   "status": "live",
+   "status": "finished",
    "event": "ESL Challenger China Season 4",
    "tier": "A",
    "startsAt": "2026-12-27T12:00:00+03:00",
@@ -145,17 +145,6 @@
   }
  ],
  "tournaments": [
-  {
-   "name": "ESL Challenger China Season 4",
-   "game": "Dota 2",
-   "gameKey": "dota2",
-   "tier": "A",
-   "prize": 150000,
-   "start": "2026-12-19",
-   "end": "2026-12-27",
-   "status": "current",
-   "url": "https://bo3.gg/dota2/tournaments/esl-challenger-china-season-4"
-  },
   {
    "name": "LCK Cup 2027",
    "game": "LoL",
@@ -320,6 +309,17 @@
    "end": "2027-02-21",
    "status": "upcoming",
    "url": "https://bo3.gg/tournaments/pgl-cluj-napoca-2027"
+  },
+  {
+   "name": "VALORANT Masters Seoul 2027",
+   "game": "Valorant",
+   "gameKey": "valorant",
+   "tier": "S",
+   "prize": 0,
+   "start": "2027-02-20",
+   "end": "2027-03-07",
+   "status": "upcoming",
+   "url": "https://bo3.gg/valorant/tournaments/valorant-masters-seoul-2027"
   }
  ]
 }
