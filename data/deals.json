@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:05:18+03:00",
+  "updatedAt": "2026-12-27T04:42:30+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -43,6 +43,26 @@
       "steamAppId": "252490"
     },
     {
+      "id": "steam-5205550",
+      "title": "SEDUCTION GYM",
+      "store": "Steam",
+      "old": 555,
+      "neu": 333,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5205550/",
+      "steamAppId": "5205550"
+    },
+    {
+      "id": "steam-5634740",
+      "title": "Gnomebody At Home",
+      "store": "Steam",
+      "old": 445,
+      "neu": 267,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5634740/",
+      "steamAppId": "5634740"
+    },
+    {
       "id": "steam-5697060",
       "title": "Life of Dotheg",
       "store": "Steam",
@@ -53,14 +73,14 @@
       "steamAppId": "5697060"
     },
     {
-      "id": "steam-5342180",
-      "title": "Shovel That Snow: Nordic Cleaner",
+      "id": "steam-3127090",
+      "title": "SphereFront",
       "store": "Steam",
-      "old": 240,
-      "neu": 144,
+      "old": 280,
+      "neu": 168,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5342180/",
-      "steamAppId": "5342180"
+      "url": "https://store.steampowered.com/app/3127090/",
+      "steamAppId": "3127090"
     },
     {
       "id": "steam-5573650",
@@ -103,6 +123,16 @@
       "steamAppId": "108600"
     },
     {
+      "id": "steam-526870",
+      "title": "Satisfactory",
+      "store": "Steam",
+      "old": 1300,
+      "neu": 910,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/526870/",
+      "steamAppId": "526870"
+    },
+    {
       "id": "steam-5690530",
       "title": "Jiggliest Jelly",
       "store": "Steam",
@@ -111,36 +141,6 @@
       "pct": 30,
       "url": "https://store.steampowered.com/app/5690530/",
       "steamAppId": "5690530"
-    },
-    {
-      "id": "steam-2406770",
-      "title": "Bodycam",
-      "store": "Steam",
-      "old": 1200,
-      "neu": 900,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/2406770/",
-      "steamAppId": "2406770"
-    },
-    {
-      "id": "steam-5589210",
-      "title": "Королевство нонограмм",
-      "store": "Steam",
-      "old": 150,
-      "neu": 112,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/5589210/",
-      "steamAppId": "5589210"
-    },
-    {
-      "id": "steam-1203620",
-      "title": "Enshrouded",
-      "store": "Steam",
-      "old": 1599,
-      "neu": 1279,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/1203620/",
-      "steamAppId": "1203620"
     }
   ]
 }

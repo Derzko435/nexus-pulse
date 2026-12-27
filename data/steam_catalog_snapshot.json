@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:05:13+03:00",
+  "updatedAt": "2026-12-27T04:42:25+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -507,22 +507,6 @@
       "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
     },
     {
-      "appid": "1808500",
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
-      "genres": [
-        "Экшены"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "ARC Raiders — многопользовательская игра жанра extraction adventure, действие которой разворачивается в суровом будущем на Земле, атакованной загадочными механическими захватчиками ARC."
-    },
-    {
       "appid": "252490",
       "name": "Rust",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
@@ -543,12 +527,11 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5633730",
-      "name": "Montamon",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633730/c9737609608bc87a183ad27823c83bc5cf7b1706/header.jpg?t=1798249005",
+      "appid": "5697060",
+      "name": "Life of Dotheg",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697060/66c0e474ab29431a059c0c122806ccd523e42c48/header.jpg?t=1798287884",
       "genres": [
         "Экшены",
-        "Казуальные игры",
         "Инди"
       ],
       "is_free": false,
@@ -558,7 +541,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Summon unique monsters from X (formerly Twitter) account IDs, with about 5.8 sextillion possible combinations. Build a PARTY of 4 and battle players or CPU, or take your favorite monster into SHOOTING. The same ID always summons the same monster."
+      "short_description": "Hole No. 5 is where Dotheg, a mole dad, earns his wages. Read the mallet cues, climb the ladder, and meet your quota. Stay up a little longer for bonus coins, or duck before the hammer falls. After work, pick up soup ingredients on the way to the burrow, where your family is waiting."
     },
     {
       "appid": "5342180",
@@ -577,6 +560,24 @@
       },
       "metacritic": null,
       "short_description": "Уютный симулятор уборки снега в скандинавской деревушке, которую замела метель. Откапывай домики, спасай застрявших котов и находи старинные монеты, чтобы сменить лопату на что-нибудь безумное вроде огнемёта. Играй в своём темпе и наслаждайся полной симуляцией снега."
+    },
+    {
+      "appid": "5573650",
+      "name": "ProtoForge",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573650/21a6aafe50a4bf879feb0cf9030a0eaa8ad00a31/header.jpg?t=1798320850",
+      "genres": [
+        "Анимация и моделирование",
+        "Дизайн и иллюстрация",
+        "Утилиты"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Проектируйте печатаемые детали с точностью до миллиметра: фигуры, отверстия, полости, массивы, рельефы из изображений. Проверьте, что результат — замкнутое тело, помещающееся на стол принтера, и экспортируйте в STL, OBJ или GLB. Аккаунт не нужен."
     },
     {
       "appid": "108600",
@@ -598,59 +599,6 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "4074240",
-      "name": "Combo Smith",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074240/0f66a0f4e038bed22f6546f52325a2cb2c57f2de/header.jpg?t=1798257600",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Combo-Smith is a Strategy FPS game where you combine your current weapons to create better ones. Defeat the Opposing team by Creating Crazy Combo's that wipe them all out, The limit is your imagination."
-    },
-    {
-      "appid": "3625250",
-      "name": "Square Off",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3625250/b0a4b4edeb23d33363c35f19bea22e41de1ac09b/header.jpg?t=1798270639",
-      "genres": [
-        "Экшены",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Blast, dodge and disintegrate your alien enemies in a desperate bid to save humanity. Wield shotguns, bombs and missiles in an insane survival frenzy. Features beautiful sound and 2.5D graphics, hordes of vicious aliens and absolutely loads of addictive fun."
-    },
-    {
-      "appid": "5793640",
-      "name": "Trust Me, I'm a Builder",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793640/d1cc496ad47e31be632a056e56ad6661797119f4/header.jpg?t=1798295408",
-      "genres": [
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Постройте высотку по кирпичику: в одиночку или в кооперативе с друзьями, по сети или по LAN. Наносите раствор, принимайте поставки и нанимайте рабочих. Напарник упал с лесов? Берите молоток. Да, для ноги."
-    },
-    {
       "appid": "5690530",
       "name": "Jiggliest Jelly",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690530/25bc582a76faa5c0531d219773b46d7e0d4d61a1/header.jpg?t=1798287782",
@@ -665,6 +613,64 @@
       },
       "metacritic": null,
       "short_description": "A cozy, relaxing slime game that caters to those who love squishy ASMR and satisfying tactile feedback. Squish, stretch, cut, and fold more than 20 different types of slime. Add toppings, mix-ins, and even pour wax over your slime. Jiggliest Jelly is powered by real ASMR slime sounds."
+    },
+    {
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Многопользовательские игры",
+        "Симуляторы",
+        "Стратегии",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+    },
+    {
+      "appid": "5589210",
+      "name": "Королевство нонограмм",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589210/e5212c714c0488dcb646cf45ec4a25631618c3ed/header_russian.jpg?t=1798279704",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Превращайте числа в картинки. Решайте 1400 цветных японских кроссвордов на 28 тем и выбирайте оформление поля из 12 вариантов."
+    },
+    {
+      "appid": "1203620",
+      "name": "Enshrouded",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Enshrouded — ролевая игра для одиночного или совместного прохождения, поощряющая креативность. Ваша главная задача — одолеть коварную Пелену, которая поглощает королевство Эмбервэйл. Изучите таинственный мир, создайте уникального героя и постройте или преобразуйте все, что хотите."
     }
   ]
 }
