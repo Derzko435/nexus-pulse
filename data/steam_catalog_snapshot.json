@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:42:25+03:00",
+  "updatedAt": "2026-12-27T12:00:35+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -527,6 +527,41 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
+      "appid": "5205550",
+      "name": "SEDUCTION GYM",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5205550/8b168df3a42541da593dcb88d7928c12e458525f/header.jpg?t=1798308446",
+      "genres": [
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Спорт"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Эротическая визуальная новелла, где вы тренируете силу и ловкость в мини-играх, чтобы завоевывать девушек. Побеждайте их в испытании на скорость кликов и получайте доступ к откровенным сценам. Прокачка и взрослый юмор. Контент"
+    },
+    {
+      "appid": "5634740",
+      "name": "Gnomebody At Home",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634740/39136b972d985eed90d88a9e6d2934abac3ad1c3/header.jpg?t=1798308035",
+      "genres": [
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Your mom added some gnomes to the house while you were at work. Now they’re happy, they’re having fun, and they want you to play with them. Whether you like it or not."
+    },
+    {
       "appid": "5697060",
       "name": "Life of Dotheg",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697060/66c0e474ab29431a059c0c122806ccd523e42c48/header.jpg?t=1798287884",
@@ -544,13 +579,12 @@
       "short_description": "Hole No. 5 is where Dotheg, a mole dad, earns his wages. Read the mallet cues, climb the ladder, and meet your quota. Stay up a little longer for bonus coins, or duck before the hammer falls. After work, pick up soup ingredients on the way to the burrow, where your family is waiting."
     },
     {
-      "appid": "5342180",
-      "name": "Shovel That Snow: Nordic Cleaner",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/846d8a3b4438a43ff528957ff83559ccfe8f9b1f/header.jpg?t=1798313153",
+      "appid": "3127090",
+      "name": "SphereFront",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/828ae2342ea8ff844578cb4563d5eef290573217/header.jpg?t=1798332394",
       "genres": [
-        "Казуальные игры",
         "Инди",
-        "Симуляторы"
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
@@ -559,7 +593,7 @@
         "linux": true
       },
       "metacritic": null,
-      "short_description": "Уютный симулятор уборки снега в скандинавской деревушке, которую замела метель. Откапывай домики, спасай застрявших котов и находи старинные монеты, чтобы сменить лопату на что-нибудь безумное вроде огнемёта. Играй в своём темпе и наслаждайся полной симуляцией снега."
+      "short_description": "Battle more than 100 players across globe-spanning fronts in SphereFront."
     },
     {
       "appid": "5573650",
@@ -599,9 +633,28 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
+      "appid": "526870",
+      "name": "Satisfactory",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+      "genres": [
+        "Приключенческие игры",
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 91,
+      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
+    },
+    {
       "appid": "5690530",
       "name": "Jiggliest Jelly",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690530/25bc582a76faa5c0531d219773b46d7e0d4d61a1/header.jpg?t=1798287782",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690530/25bc582a76faa5c0531d219773b46d7e0d4d61a1/header.jpg?t=1798344215",
       "genres": [
         "Казуальные игры"
       ],
@@ -613,64 +666,6 @@
       },
       "metacritic": null,
       "short_description": "A cozy, relaxing slime game that caters to those who love squishy ASMR and satisfying tactile feedback. Squish, stretch, cut, and fold more than 20 different types of slime. Add toppings, mix-ins, and even pour wax over your slime. Jiggliest Jelly is powered by real ASMR slime sounds."
-    },
-    {
-      "appid": "2406770",
-      "name": "Bodycam",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Многопользовательские игры",
-        "Симуляторы",
-        "Стратегии",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
-    },
-    {
-      "appid": "5589210",
-      "name": "Королевство нонограмм",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589210/e5212c714c0488dcb646cf45ec4a25631618c3ed/header_russian.jpg?t=1798279704",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Превращайте числа в картинки. Решайте 1400 цветных японских кроссвордов на 28 тем и выбирайте оформление поля из 12 вариантов."
-    },
-    {
-      "appid": "1203620",
-      "name": "Enshrouded",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Enshrouded — ролевая игра для одиночного или совместного прохождения, поощряющая креативность. Ваша главная задача — одолеть коварную Пелену, которая поглощает королевство Эмбервэйл. Изучите таинственный мир, создайте уникального героя и постройте или преобразуйте все, что хотите."
     }
   ]
 }
