@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-27T20:01:22+03:00",
+  "updatedAt": "2026-12-28T01:29:33+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-1149460",
+      "title": "ICARUS",
+      "store": "Steam",
+      "old": 1400,
+      "neu": 140,
+      "pct": 90,
+      "url": "https://store.steampowered.com/app/1149460/",
+      "steamAppId": "1149460"
+    },
     {
       "id": "steam-2183900",
       "title": "Warhammer 40,000: Space Marine 2",
@@ -33,16 +43,6 @@
       "steamAppId": "3613050"
     },
     {
-      "id": "steam-1144200",
-      "title": "Ready or Not",
-      "store": "Steam",
-      "old": 2240,
-      "neu": 896,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/1144200/",
-      "steamAppId": "1144200"
-    },
-    {
       "id": "steam-252490",
       "title": "Rust",
       "store": "Steam",
@@ -53,34 +53,24 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-3127090",
-      "title": "SphereFront",
+      "id": "steam-5770260",
+      "title": "街机合集：贪吃蛇、打砖块、下落拼块、迷宫坦克、弹球、迷宫拾光",
       "store": "Steam",
-      "old": 280,
-      "neu": 168,
+      "old": 320,
+      "neu": 192,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/3127090/",
-      "steamAppId": "3127090"
+      "url": "https://store.steampowered.com/app/5770260/",
+      "steamAppId": "5770260"
     },
     {
-      "id": "steam-5811120",
-      "title": "NEONOVA Puzzle: Yellow",
-      "store": "Steam",
-      "old": 170,
-      "neu": 102,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5811120/",
-      "steamAppId": "5811120"
-    },
-    {
-      "id": "steam-5573650",
-      "title": "ProtoForge",
+      "id": "steam-5797490",
+      "title": "CATSKTOP",
       "store": "Steam",
       "old": 130,
       "neu": 78,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5573650/",
-      "steamAppId": "5573650"
+      "url": "https://store.steampowered.com/app/5797490/",
+      "steamAppId": "5797490"
     },
     {
       "id": "steam-1245620",
@@ -133,14 +123,24 @@
       "steamAppId": "2406770"
     },
     {
-      "id": "steam-5647400",
-      "title": "Glitch: Living Patch",
+      "id": "steam-5794980",
+      "title": "Flowerbank: Roots to Riches",
       "store": "Steam",
-      "old": 460,
-      "neu": 345,
+      "old": 445,
+      "neu": 333,
       "pct": 25,
-      "url": "https://store.steampowered.com/app/5647400/",
-      "steamAppId": "5647400"
+      "url": "https://store.steampowered.com/app/5794980/",
+      "steamAppId": "5794980"
+    },
+    {
+      "id": "steam-5611750",
+      "title": "Royal Pawn Chess",
+      "store": "Steam",
+      "old": 245,
+      "neu": 183,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/5611750/",
+      "steamAppId": "5611750"
     }
   ]
 }
