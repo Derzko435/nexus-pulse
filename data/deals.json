@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-27T12:00:41+03:00",
+  "updatedAt": "2026-12-27T20:01:22+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-1149460",
-      "title": "ICARUS",
-      "store": "Steam",
-      "old": 1400,
-      "neu": 140,
-      "pct": 90,
-      "url": "https://store.steampowered.com/app/1149460/",
-      "steamAppId": "1149460"
-    },
     {
       "id": "steam-2183900",
       "title": "Warhammer 40,000: Space Marine 2",
@@ -31,6 +21,16 @@
       "pct": 73,
       "url": "https://store.steampowered.com/app/1326470/",
       "steamAppId": "1326470"
+    },
+    {
+      "id": "steam-3613050",
+      "title": "Gravebound",
+      "store": "Steam",
+      "old": 550,
+      "neu": 165,
+      "pct": 70,
+      "url": "https://store.steampowered.com/app/3613050/",
+      "steamAppId": "3613050"
     },
     {
       "id": "steam-1144200",
@@ -53,26 +53,6 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5205550",
-      "title": "SEDUCTION GYM",
-      "store": "Steam",
-      "old": 555,
-      "neu": 333,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5205550/",
-      "steamAppId": "5205550"
-    },
-    {
-      "id": "steam-5634740",
-      "title": "Gnomebody At Home",
-      "store": "Steam",
-      "old": 445,
-      "neu": 267,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5634740/",
-      "steamAppId": "5634740"
-    },
-    {
       "id": "steam-3127090",
       "title": "SphereFront",
       "store": "Steam",
@@ -83,14 +63,14 @@
       "steamAppId": "3127090"
     },
     {
-      "id": "steam-5606800",
-      "title": "Неправильная идеология, правильный роман",
+      "id": "steam-5811120",
+      "title": "NEONOVA Puzzle: Yellow",
       "store": "Steam",
-      "old": 195,
-      "neu": 117,
+      "old": 170,
+      "neu": 102,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5606800/",
-      "steamAppId": "5606800"
+      "url": "https://store.steampowered.com/app/5811120/",
+      "steamAppId": "5811120"
     },
     {
       "id": "steam-5573650",
@@ -133,6 +113,16 @@
       "steamAppId": "108600"
     },
     {
+      "id": "steam-526870",
+      "title": "Satisfactory",
+      "store": "Steam",
+      "old": 1300,
+      "neu": 910,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/526870/",
+      "steamAppId": "526870"
+    },
+    {
       "id": "steam-2406770",
       "title": "Bodycam",
       "store": "Steam",
@@ -141,6 +131,16 @@
       "pct": 25,
       "url": "https://store.steampowered.com/app/2406770/",
       "steamAppId": "2406770"
+    },
+    {
+      "id": "steam-5647400",
+      "title": "Glitch: Living Patch",
+      "store": "Steam",
+      "old": 460,
+      "neu": 345,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/5647400/",
+      "steamAppId": "5647400"
     }
   ]
 }
