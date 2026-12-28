@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T09:59:08+03:00",
+  "updatedAt": "2026-12-28T22:15:16+03:00",
   "source": "steam-store-appdetails",
-  "count": 37,
+  "count": 36,
   "apps": [
     {
       "appid": "730",
@@ -43,7 +43,7 @@
     {
       "appid": "252950",
       "name": "Rocket League®",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797529800",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/d56cf9d01073d893677fb9e7e257b79fd7939ee3/header.jpg?t=1797529800",
       "genres": [
         "Экшены",
         "Инди",
@@ -507,11 +507,13 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
-      "appid": "3613050",
-      "name": "Gravebound",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613050/ac8cf611caf716eaa47a3289d3b745ef6fd98e9d/header.jpg?t=1798378013",
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
       "genres": [
-        "Экшены"
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -520,7 +522,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Gravebound — кооперативный PvE-шутер с эвакуацией для одиночек и отрядов до 3 игроков в Пустоши, захваченной бытовой техникой-убийцей. Добывай детали, эвакуируйся живым и превращай лут в смертоносное снаряжение на базе."
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
     },
     {
       "appid": "252490",
@@ -561,24 +563,6 @@
       "short_description": "Play six retro pixel arcade games. Steer your snake, break bricks, clear lines, defend your tank base, work the pinball flippers, and collect every light in the maze. Chase personal high scores solo or share the screen for local versus and co-op play."
     },
     {
-      "appid": "5797490",
-      "name": "CATSKTOP",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797490/e1d3392f7ce53d6b4751d76029ae262fe2fe1b57/header.jpg?t=1798359371",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Милые 3D-коты живут на вашем рабочем столе, пока вы работаете, учитесь или играете. Они ходят, умываются, сидят «буханкой», дремлют и бьют лапой. Таскайте их, выбирайте окрас, зовите до 12 сразу, а один может вырасти до размера экрана и разбудить вас мяуканьем."
-    },
-    {
       "appid": "108600",
       "name": "Project Zomboid",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
@@ -598,11 +582,10 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "526870",
-      "name": "Satisfactory",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+      "appid": "5764780",
+      "name": "Fearground: Monster Carnival Tycoon",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764780/03fb0bb3bbd720c046cea482332583f0b03e3f30/header.jpg?t=1798415991",
       "genres": [
-        "Приключенческие игры",
         "Инди",
         "Симуляторы",
         "Стратегии"
@@ -610,39 +593,37 @@
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": false
       },
-      "metacritic": 91,
-      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
+      "metacritic": null,
+      "short_description": "Постройте парк ужасов с настоящими монстрами. Стройте горки и колёса обозрения, нажимайте на пассажиров, кормите и успокаивайте монстров в клетках. Пугайте гостей в меру и держите ворота, когда восходит Кровавая луна, а по дороге идут мертвецы."
     },
     {
-      "appid": "2406770",
-      "name": "Bodycam",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "appid": "5704650",
+      "name": "Cloud Town: AI Data Center Tycoon",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704650/24d54525c59260f8f7723f8c8a57019bc6c1c225/header.jpg?t=1798422069",
       "genres": [
-        "Экшены",
         "Инди",
-        "Многопользовательские игры",
         "Симуляторы",
-        "Стратегии",
-        "Ранний доступ"
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+      "short_description": "ИИ нужен всем. Дата-центр под окном - никому. Начните с арендованного гаража: стройте залы для ИИ, тяните кабели, охлаждайте стойки, следите за питанием и ладьте с городом, пока длится бум. Сатирический тайкун о том, где на самом деле живет облако."
     },
     {
-      "appid": "5794980",
-      "name": "Flowerbank: Roots to Riches",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794980/aed899eef07186feb0a27c6c9eec0bcb86704c60/header.jpg?t=1798362943",
+      "appid": "5143690",
+      "name": "化学实验室",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143690/2dbb0549644daab2970398ba5a6c6078da224fe5/header.jpg?t=1798410086",
       "genres": [
         "Казуальные игры",
+        "Инди",
         "Симуляторы"
       ],
       "is_free": false,
@@ -652,25 +633,24 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Run a roadside plant nursery in this cozy management sim. Choose what to sow, learn how each plant responds to your care, and fill the shop with what you grow. Hire a helping hand and give customers a quiet spot for coffee among the flowers."
+      "short_description": "Chemistry Lab is a single-player simulator with 125 experiments, from dissolving salt to liquid chromatography. Click or drag reagents and tools, watch colors change and crystals form, then choose what you observed. Practice selected school lab exam tasks at your own pace."
     },
     {
-      "appid": "5611750",
-      "name": "Royal Pawn Chess",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/999eac9e5c765ae551ace094b1f3265eedb71025/header.jpg?t=1798391454",
+      "appid": "3661680",
+      "name": "Brink of Broken",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3661680/745aea0b555359f14ea25f91cd37a2e0c344ef28/header.jpg?t=1798434011",
       "genres": [
-        "Казуальные игры",
-        "Симуляторы",
-        "Стратегии"
+        "Инди",
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
         "mac": false,
-        "linux": false
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "The Royal Pawn adds a new level of depth to the game of chess. Enjoy a quirky story with over 50 strange hats to collect. Unlock a total of five chess variants, explore the Position Editor, Ghost Mode (+engine analysis!), 8 different ways to master Blindfold Chess and all in 76 different languages!"
+      "short_description": "A turn-based RPG in a world already ruined! The weapons you pick up are plentiful but fragile, you must break your foes before your weapons shatter! Explore the land in search of permanent power-ups, or win your battles with strategy alone!"
     }
   ]
 }

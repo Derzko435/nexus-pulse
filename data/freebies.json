@@ -1,20 +1,8 @@
 {
-  "updatedAt": "2026-12-27T20:01:23+03:00",
-  "source": "epic-promotions-api+curated",
+  "updatedAt": "2026-12-28T22:15:22+03:00",
+  "source": "curated-fallback",
   "note": "Epic Free Games API (RU) + кураторский Steam/GOG/Prime (Amazon Luna).",
   "items": [
-    {
-      "id": "epic-c44e9c5a41fd409baca8acb28887ecd8",
-      "store": "Epic Games",
-      "title": "Monument Valley 3",
-      "until": "2026-12-28",
-      "claimUrl": "https://store.epicgames.com/ru/p/monument-valley-3-e8f642",
-      "note": "Текущая раздача Epic",
-      "status": "now",
-      "startsAt": "2026-12-27T19:00:00+03:00",
-      "endsAt": "2026-12-28T19:00:00+03:00",
-      "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png"
-    },
     {
       "id": "steam-f2p-always",
       "store": "Steam",
