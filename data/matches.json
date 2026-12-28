@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T14:40:51+03:00",
+ "updatedAt": "2026-12-29T02:01:57+03:00",
  "source": "bo3.gg",
  "matches": [
   {
@@ -146,17 +146,6 @@
  ],
  "tournaments": [
   {
-   "name": "LCK Cup 2027",
-   "game": "LoL",
-   "gameKey": "lol",
-   "tier": "S",
-   "prize": null,
-   "start": "2027-01-01",
-   "end": "2027-03-01",
-   "status": "upcoming",
-   "url": "https://bo3.gg/lol/tournaments/lck-cup-2027"
-  },
-  {
    "name": "LPL 2027 League Cup",
    "game": "LoL",
    "gameKey": "lol",
@@ -199,6 +188,17 @@
    "end": "2027-01-24",
    "status": "upcoming",
    "url": "https://bo3.gg/tournaments/blast-bounty-season-1-2027"
+  },
+  {
+   "name": "LCK Cup 2027",
+   "game": "LoL",
+   "gameKey": "lol",
+   "tier": "S",
+   "prize": null,
+   "start": "2027-01-14",
+   "end": "2027-03-31",
+   "status": "upcoming",
+   "url": "https://bo3.gg/lol/tournaments/lck-cup-2027"
   },
   {
    "name": "VCT 2027: Americas Kickoff",
@@ -273,7 +273,7 @@
    "tier": "S",
    "prize": null,
    "start": "2027-01-23",
-   "end": "2027-03-14",
+   "end": "2027-03-30",
    "status": "upcoming",
    "url": "https://bo3.gg/lol/tournaments/cblol-cup-2027"
   },
@@ -284,7 +284,7 @@
    "tier": "S",
    "prize": null,
    "start": "2027-01-23",
-   "end": "2027-03-14",
+   "end": "2027-03-15",
    "status": "upcoming",
    "url": "https://bo3.gg/lol/tournaments/lcs-2027-lock-in"
   },
