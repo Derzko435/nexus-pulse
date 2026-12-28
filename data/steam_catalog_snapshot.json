@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:29:28+03:00",
+  "updatedAt": "2026-12-28T09:59:08+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -452,6 +452,24 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "1149460",
+      "name": "ICARUS",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "ICARUS - это сеансовая PvE-игра на выживание, в которую могут играть до восьми игроков. Исследуйте суровые просторы чужой планеты, где когда-то была предпринята неудачная попытка терраформирования. Ваша задача - добыть экзотику и вернуться на орбиту для разработки более совершенного оборудования."
+    },
+    {
       "appid": "2183900",
       "name": "Warhammer 40,000: Space Marine 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
@@ -505,24 +523,6 @@
       "short_description": "Gravebound — кооперативный PvE-шутер с эвакуацией для одиночек и отрядов до 3 игроков в Пустоши, захваченной бытовой техникой-убийцей. Добывай детали, эвакуируйся живым и превращай лут в смертоносное снаряжение на базе."
     },
     {
-      "appid": "1144200",
-      "name": "Ready or Not",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
-    },
-    {
       "appid": "252490",
       "name": "Rust",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
@@ -543,56 +543,40 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "3127090",
-      "name": "SphereFront",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/828ae2342ea8ff844578cb4563d5eef290573217/header.jpg?t=1798332394",
+      "appid": "5770260",
+      "name": "街机合集：贪吃蛇、打砖块、下落拼块、迷宫坦克、弹球、迷宫拾光",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770260/f18f8458c548f7afe4de680f9c9af736b61ca7f4/header.jpg?t=1798393583",
       "genres": [
-        "Инди",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Battle more than 100 players across globe-spanning fronts in SphereFront."
-    },
-    {
-      "appid": "5811120",
-      "name": "NEONOVA Puzzle: Yellow",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811120/68603a01924d89f94f73c6211deadc37c4c9cf8b/header.jpg?t=1798358453",
-      "genres": [
+        "Экшены",
         "Казуальные игры",
         "Инди"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
-        "linux": true
+        "mac": false,
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "NEONOVA Puzzle: Yellow is a relaxing anime jigsaw puzzle game blending Lunar New Year-inspired cyberpunk, glowing yellow neon art, and futuristic anime girls. Assemble 50 atmospheric picture puzzles, unlock vibrant illustrations, and unwind to soothing electronic music."
+      "short_description": "Play six retro pixel arcade games. Steer your snake, break bricks, clear lines, defend your tank base, work the pinball flippers, and collect every light in the maze. Chase personal high scores solo or share the screen for local versus and co-op play."
     },
     {
-      "appid": "5573650",
-      "name": "ProtoForge",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573650/21a6aafe50a4bf879feb0cf9030a0eaa8ad00a31/header.jpg?t=1798320850",
+      "appid": "5797490",
+      "name": "CATSKTOP",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797490/e1d3392f7ce53d6b4751d76029ae262fe2fe1b57/header.jpg?t=1798359371",
       "genres": [
-        "Анимация и моделирование",
-        "Дизайн и иллюстрация",
-        "Утилиты"
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
-        "linux": true
+        "mac": false,
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "Проектируйте печатаемые детали с точностью до миллиметра: фигуры, отверстия, полости, массивы, рельефы из изображений. Проверьте, что результат — замкнутое тело, помещающееся на стол принтера, и экспортируйте в STL, OBJ или GLB. Аккаунт не нужен."
+      "short_description": "Милые 3D-коты живут на вашем рабочем столе, пока вы работаете, учитесь или играете. Они ходят, умываются, сидят «буханкой», дремлют и бьют лапой. Таскайте их, выбирайте окрас, зовите до 12 сразу, а один может вырасти до размера экрана и разбудить вас мяуканьем."
     },
     {
       "appid": "108600",
@@ -654,22 +638,39 @@
       "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
     },
     {
-      "appid": "5647400",
-      "name": "Glitch: Living Patch",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647400/5640ee2d0d34a1a878231dd34035f72ec0ef425a/header_russian.jpg?t=1798358447",
+      "appid": "5794980",
+      "name": "Flowerbank: Roots to Riches",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794980/aed899eef07186feb0a27c6c9eec0bcb86704c60/header.jpg?t=1798362943",
       "genres": [
-        "Приключенческие игры",
         "Казуальные игры",
-        "Инди"
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
+        "mac": false,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Ядро старой игры стирает всё неидеальное, и маленький Глитч в его списке первый. Кто он на самом деле — ошибка или нечто большее? Помоги ему узнать правду, найти друзей и ту, кто его создала. Замирай в прыжке, копируй, перематывай время и прыгай сквозь порталы!"
+      "short_description": "Run a roadside plant nursery in this cozy management sim. Choose what to sow, learn how each plant responds to your care, and fill the shop with what you grow. Hire a helping hand and give customers a quiet spot for coffee among the flowers."
+    },
+    {
+      "appid": "5611750",
+      "name": "Royal Pawn Chess",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/999eac9e5c765ae551ace094b1f3265eedb71025/header.jpg?t=1798391454",
+      "genres": [
+        "Казуальные игры",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "The Royal Pawn adds a new level of depth to the game of chess. Enjoy a quirky story with over 50 strange hats to collect. Unlock a total of five chess variants, explore the Position Editor, Ghost Mode (+engine analysis!), 8 different ways to master Blindfold Chess and all in 76 different languages!"
     }
   ]
 }
