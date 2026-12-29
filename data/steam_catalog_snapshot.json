@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T22:15:16+03:00",
+  "updatedAt": "2026-12-29T06:04:32+03:00",
   "source": "steam-store-appdetails",
-  "count": 36,
+  "count": 37,
   "apps": [
     {
       "appid": "730",
@@ -452,13 +452,13 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
-      "appid": "1149460",
-      "name": "ICARUS",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "appid": "668580",
+      "name": "Atomic Heart",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
       "genres": [
         "Экшены",
         "Приключенческие игры",
-        "Симуляторы"
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -466,8 +466,8 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": null,
-      "short_description": "ICARUS - это сеансовая PvE-игра на выживание, в которую могут играть до восьми игроков. Исследуйте суровые просторы чужой планеты, где когда-то была предпринята неудачная попытка терраформирования. Ваша задача - добыть экзотику и вернуться на орбиту для разработки более совершенного оборудования."
+      "metacritic": 76,
+      "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
     },
     {
       "appid": "2183900",
@@ -525,6 +525,22 @@
       "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
     },
     {
+      "appid": "72176",
+      "name": "Steam App 72176",
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
+      "genres": [],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "",
+      "catalogId": null,
+      "curated": true
+    },
+    {
       "appid": "252490",
       "name": "Rust",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
@@ -545,22 +561,21 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5770260",
-      "name": "街机合集：贪吃蛇、打砖块、下落拼块、迷宫坦克、弹球、迷宫拾光",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770260/f18f8458c548f7afe4de680f9c9af736b61ca7f4/header.jpg?t=1798393583",
+      "appid": "5415010",
+      "name": "Cobblekin",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415010/896488997398578224aefe9a2a913e47a2283841/header.jpg?t=1798476856",
       "genres": [
-        "Экшены",
-        "Казуальные игры",
-        "Инди"
+        "Симуляторы",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Play six retro pixel arcade games. Steer your snake, break bricks, clear lines, defend your tank base, work the pinball flippers, and collect every light in the maze. Chase personal high scores solo or share the screen for local versus and co-op play."
+      "short_description": "Уютный симулятор строительства деревни, полной хлопотливых жителей. Превратите несколько палаток в лесу в городок за крепкими стенами, запаситесь водой на сухой сезон и отбейтесь от орков, когда они придут."
     },
     {
       "appid": "108600",
@@ -582,13 +597,52 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5764780",
-      "name": "Fearground: Monster Carnival Tycoon",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764780/03fb0bb3bbd720c046cea482332583f0b03e3f30/header.jpg?t=1798415991",
+      "appid": "4913850",
+      "name": "Ultradimensional",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4913850/f4675d72071a6f8202ecceebdec5b3e95f09cbf6/header.jpg?t=1798474917",
       "genres": [
+        "Экшены",
+        "Приключенческие игры",
         "Инди",
-        "Симуляторы",
         "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Explore over 40 interconnected levels, evade over 20 unique entities, solve puzzles, manage scarce resources, and survive a nonlinear backrooms horror experience with multiple routes, and extreme replayability."
+    },
+    {
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Многопользовательские игры",
+        "Симуляторы",
+        "Стратегии",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+    },
+    {
+      "appid": "5521920",
+      "name": "Sift Happens: Idle Beach Treasure",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521920/08ae301c4d14a84d05bb776c228001e2d437b4ab/header.jpg?t=1798481565",
+      "genres": [
+        "Казуальные игры",
+        "Инди"
       ],
       "is_free": false,
       "platforms": {
@@ -597,30 +651,12 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Постройте парк ужасов с настоящими монстрами. Стройте горки и колёса обозрения, нажимайте на пассажиров, кормите и успокаивайте монстров в клетках. Пугайте гостей в меру и держите ворота, когда восходит Кровавая луна, а по дороге идут мертвецы."
+      "short_description": "Начни с одного сита и собери команду из восьми крабов! В этой неспешной игре убирай мусор с пляжа, откапывай сокровища и собирай комбо, чтобы зарабатывать больше. Улучшай сито и познакомься с 20 персонажами. Только кто же бросил на пляж драконье яйцо?"
     },
     {
-      "appid": "5704650",
-      "name": "Cloud Town: AI Data Center Tycoon",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704650/24d54525c59260f8f7723f8c8a57019bc6c1c225/header.jpg?t=1798422069",
-      "genres": [
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "ИИ нужен всем. Дата-центр под окном - никому. Начните с арендованного гаража: стройте залы для ИИ, тяните кабели, охлаждайте стойки, следите за питанием и ладьте с городом, пока длится бум. Сатирический тайкун о том, где на самом деле живет облако."
-    },
-    {
-      "appid": "5143690",
-      "name": "化学实验室",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143690/2dbb0549644daab2970398ba5a6c6078da224fe5/header.jpg?t=1798410086",
+      "appid": "5591750",
+      "name": "Liquidators",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591750/cc4422b48b33e20509428cffe4d90075e1f98c78/header.jpg?t=1798509752",
       "genres": [
         "Казуальные игры",
         "Инди",
@@ -633,24 +669,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Chemistry Lab is a single-player simulator with 125 experiments, from dissolving salt to liquid chromatography. Click or drag reagents and tools, watch colors change and crystals form, then choose what you observed. Practice selected school lab exam tasks at your own pace."
-    },
-    {
-      "appid": "3661680",
-      "name": "Brink of Broken",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3661680/745aea0b555359f14ea25f91cd37a2e0c344ef28/header.jpg?t=1798434011",
-      "genres": [
-        "Инди",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "A turn-based RPG in a world already ruined! The weapons you pick up are plentiful but fragile, you must break your foes before your weapons shatter! Explore the land in search of permanent power-ups, or win your battles with strategy alone!"
+      "short_description": "Убирай мультяшную Чернобыльскую зону отчуждения 1986 года. Начинаешь с гнутой лопатой и понемногу подбираешься к реактору. Мой дороги, сноси здания, води грузовики и отправляй роботов туда, куда людям нельзя. Следи за дозой. Играть можно одному или с друзьями (до трёх)."
     }
   ]
 }

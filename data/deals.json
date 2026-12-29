@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:15:21+03:00",
+  "updatedAt": "2026-12-29T06:04:37+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -33,24 +33,14 @@
       "steamAppId": "1326470"
     },
     {
-      "id": "steam-1144200",
-      "title": "Ready or Not",
+      "id": "steam-1304930",
+      "title": "The Outlast Trials",
       "store": "Steam",
-      "old": 2240,
-      "neu": 896,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/1144200/",
-      "steamAppId": "1144200"
-    },
-    {
-      "id": "steam-72176",
-      "title": "Atomic Heart - Ultimate Edition",
-      "store": "Steam",
-      "old": 5091,
-      "neu": 852,
-      "pct": 58,
-      "url": "https://store.steampowered.com/app/72176/",
-      "steamAppId": "72176"
+      "old": 1300,
+      "neu": 390,
+      "pct": 70,
+      "url": "https://store.steampowered.com/app/1304930/",
+      "steamAppId": "1304930"
     },
     {
       "id": "steam-252490",
@@ -63,14 +53,54 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5415010",
-      "title": "Cobblekin",
+      "id": "steam-4095500",
+      "title": "Menacetide",
       "store": "Steam",
-      "old": 360,
-      "neu": 216,
+      "old": 200,
+      "neu": 100,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/4095500/",
+      "steamAppId": "4095500"
+    },
+    {
+      "id": "steam-251570",
+      "title": "7 Days to Die",
+      "store": "Steam",
+      "old": 1500,
+      "neu": 825,
+      "pct": 45,
+      "url": "https://store.steampowered.com/app/251570/",
+      "steamAppId": "251570"
+    },
+    {
+      "id": "steam-5308370",
+      "title": "EVERYONE SAYS B",
+      "store": "Steam",
+      "old": 64,
+      "neu": 38,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5308370/",
+      "steamAppId": "5308370"
+    },
+    {
+      "id": "steam-5586780",
+      "title": "Penguin Shop",
+      "store": "Steam",
+      "old": 171,
+      "neu": 102,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5415010/",
-      "steamAppId": "5415010"
+      "url": "https://store.steampowered.com/app/5586780/",
+      "steamAppId": "5586780"
+    },
+    {
+      "id": "steam-5073470",
+      "title": "Tactical Tile Breaker Incremental",
+      "store": "Steam",
+      "old": 304,
+      "neu": 188,
+      "pct": 38,
+      "url": "https://store.steampowered.com/app/5073470/",
+      "steamAppId": "5073470"
     },
     {
       "id": "steam-1245620",
@@ -103,44 +133,14 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-4913850",
-      "title": "Ultradimensional",
+      "id": "steam-526870",
+      "title": "Satisfactory",
       "store": "Steam",
-      "old": 465,
-      "neu": 325,
+      "old": 1300,
+      "neu": 910,
       "pct": 30,
-      "url": "https://store.steampowered.com/app/4913850/",
-      "steamAppId": "4913850"
-    },
-    {
-      "id": "steam-2406770",
-      "title": "Bodycam",
-      "store": "Steam",
-      "old": 1200,
-      "neu": 900,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/2406770/",
-      "steamAppId": "2406770"
-    },
-    {
-      "id": "steam-5521920",
-      "title": "Sift Happens: Idle Beach Treasure",
-      "store": "Steam",
-      "old": 171,
-      "neu": 128,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/5521920/",
-      "steamAppId": "5521920"
-    },
-    {
-      "id": "steam-5591750",
-      "title": "Liquidators",
-      "store": "Steam",
-      "old": 170,
-      "neu": 127,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/5591750/",
-      "steamAppId": "5591750"
+      "url": "https://store.steampowered.com/app/526870/",
+      "steamAppId": "526870"
     }
   ]
 }
