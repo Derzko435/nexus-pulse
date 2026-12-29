@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:04:37+03:00",
+  "updatedAt": "2026-12-29T15:49:48+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -33,14 +33,24 @@
       "steamAppId": "1326470"
     },
     {
-      "id": "steam-1304930",
-      "title": "The Outlast Trials",
+      "id": "steam-1144200",
+      "title": "Ready or Not",
       "store": "Steam",
-      "old": 1300,
-      "neu": 390,
-      "pct": 70,
-      "url": "https://store.steampowered.com/app/1304930/",
-      "steamAppId": "1304930"
+      "old": 2240,
+      "neu": 896,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/1144200/",
+      "steamAppId": "1144200"
+    },
+    {
+      "id": "steam-72176",
+      "title": "Atomic Heart - Ultimate Edition",
+      "store": "Steam",
+      "old": 5091,
+      "neu": 852,
+      "pct": 58,
+      "url": "https://store.steampowered.com/app/72176/",
+      "steamAppId": "72176"
     },
     {
       "id": "steam-252490",
@@ -53,54 +63,34 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-4095500",
-      "title": "Menacetide",
+      "id": "steam-5771360",
+      "title": "Seam of the Abyss",
       "store": "Steam",
-      "old": 200,
-      "neu": 100,
-      "pct": 50,
-      "url": "https://store.steampowered.com/app/4095500/",
-      "steamAppId": "4095500"
-    },
-    {
-      "id": "steam-251570",
-      "title": "7 Days to Die",
-      "store": "Steam",
-      "old": 1500,
-      "neu": 825,
-      "pct": 45,
-      "url": "https://store.steampowered.com/app/251570/",
-      "steamAppId": "251570"
-    },
-    {
-      "id": "steam-5308370",
-      "title": "EVERYONE SAYS B",
-      "store": "Steam",
-      "old": 64,
-      "neu": 38,
-      "pct": 41,
-      "url": "https://store.steampowered.com/app/5308370/",
-      "steamAppId": "5308370"
-    },
-    {
-      "id": "steam-5586780",
-      "title": "Penguin Shop",
-      "store": "Steam",
-      "old": 171,
-      "neu": 102,
+      "old": 445,
+      "neu": 267,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5586780/",
-      "steamAppId": "5586780"
+      "url": "https://store.steampowered.com/app/5771360/",
+      "steamAppId": "5771360"
     },
     {
-      "id": "steam-5073470",
-      "title": "Tactical Tile Breaker Incremental",
+      "id": "steam-5698920",
+      "title": "Violent Proposition",
       "store": "Steam",
-      "old": 304,
-      "neu": 188,
-      "pct": 38,
-      "url": "https://store.steampowered.com/app/5073470/",
-      "steamAppId": "5073470"
+      "old": 395,
+      "neu": 237,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5698920/",
+      "steamAppId": "5698920"
+    },
+    {
+      "id": "steam-5737160",
+      "title": "Cyborgnator",
+      "store": "Steam",
+      "old": 185,
+      "neu": 111,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5737160/",
+      "steamAppId": "5737160"
     },
     {
       "id": "steam-1245620",
@@ -133,14 +123,24 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-526870",
-      "title": "Satisfactory",
+      "id": "steam-5792500",
+      "title": "Escalation: Storm the Fort",
       "store": "Steam",
-      "old": 1300,
-      "neu": 910,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/526870/",
-      "steamAppId": "526870"
+      "old": 445,
+      "neu": 298,
+      "pct": 33,
+      "url": "https://store.steampowered.com/app/5792500/",
+      "steamAppId": "5792500"
+    },
+    {
+      "id": "steam-3932890",
+      "title": "Escape from Tarkov",
+      "store": "Steam",
+      "old": 1800,
+      "neu": 1350,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/3932890/",
+      "steamAppId": "3932890"
     }
   ]
 }
