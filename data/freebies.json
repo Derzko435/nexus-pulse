@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-28T22:15:22+03:00",
-  "source": "curated-fallback",
+  "updatedAt": "2026-12-30T00:21:54+03:00",
+  "source": "epic-promotions-api+curated",
   "note": "Epic Free Games API (RU) + кураторский Steam/GOG/Prime (Amazon Luna).",
   "items": [
+    {
+      "id": "epic-59e442a7230d4f5ea04d51c79d4eda1e",
+      "store": "Epic Games",
+      "title": "Mystery Game 15 - Holiday Sale 2026",
+      "until": "2026-12-31",
+      "claimUrl": "https://store.epicgames.com/ru/free-games",
+      "note": "Скоро бесплатно на Epic",
+      "status": "upcoming",
+      "startsAt": "2026-12-30T19:00:00+03:00",
+      "endsAt": "2026-12-31T19:00:00+03:00",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
+    },
     {
       "id": "steam-f2p-always",
       "store": "Steam",

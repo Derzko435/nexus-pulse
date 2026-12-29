@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:49:48+03:00",
+  "updatedAt": "2026-12-30T00:21:53+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -43,6 +43,16 @@
       "steamAppId": "1144200"
     },
     {
+      "id": "steam-4955600",
+      "title": "Capy of Gods",
+      "store": "Steam",
+      "old": 360,
+      "neu": 144,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/4955600/",
+      "steamAppId": "4955600"
+    },
+    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,34 +73,34 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5771360",
-      "title": "Seam of the Abyss",
+      "id": "steam-5596320",
+      "title": "Till the Field",
       "store": "Steam",
       "old": 445,
       "neu": 267,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5771360/",
-      "steamAppId": "5771360"
+      "url": "https://store.steampowered.com/app/5596320/",
+      "steamAppId": "5596320"
     },
     {
-      "id": "steam-5698920",
-      "title": "Violent Proposition",
+      "id": "steam-5808100",
+      "title": "Simple Life (Dad Edition)",
       "store": "Steam",
-      "old": 395,
-      "neu": 237,
+      "old": 245,
+      "neu": 147,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5698920/",
-      "steamAppId": "5698920"
+      "url": "https://store.steampowered.com/app/5808100/",
+      "steamAppId": "5808100"
     },
     {
-      "id": "steam-5737160",
-      "title": "Cyborgnator",
+      "id": "steam-5771350",
+      "title": "LifeSim: Life Simulator",
       "store": "Steam",
-      "old": 185,
-      "neu": 111,
+      "old": 245,
+      "neu": 147,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5737160/",
-      "steamAppId": "5737160"
+      "url": "https://store.steampowered.com/app/5771350/",
+      "steamAppId": "5771350"
     },
     {
       "id": "steam-1245620",
@@ -113,34 +123,24 @@
       "steamAppId": "1086940"
     },
     {
-      "id": "steam-108600",
-      "title": "Project Zomboid",
+      "id": "steam-526870",
+      "title": "Satisfactory",
       "store": "Steam",
-      "old": 1050,
-      "neu": 703,
-      "pct": 33,
-      "url": "https://store.steampowered.com/app/108600/",
-      "steamAppId": "108600"
+      "old": 1300,
+      "neu": 910,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/526870/",
+      "steamAppId": "526870"
     },
     {
-      "id": "steam-5792500",
-      "title": "Escalation: Storm the Fort",
+      "id": "steam-2900250",
+      "title": "The Singer",
       "store": "Steam",
-      "old": 445,
-      "neu": 298,
-      "pct": 33,
-      "url": "https://store.steampowered.com/app/5792500/",
-      "steamAppId": "5792500"
-    },
-    {
-      "id": "steam-3932890",
-      "title": "Escape from Tarkov",
-      "store": "Steam",
-      "old": 1800,
-      "neu": 1350,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/3932890/",
-      "steamAppId": "3932890"
+      "old": 320,
+      "neu": 224,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/2900250/",
+      "steamAppId": "2900250"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:49:43+03:00",
+  "updatedAt": "2026-12-30T00:21:48+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -507,9 +507,9 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
-      "appid": "1304930",
-      "name": "The Outlast Trials",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5143547592147425e5f62ff488f5a15da18ccc56/header.jpg?t=1796927319",
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
       "genres": [
         "Экшены",
         "Приключенческие игры",
@@ -522,7 +522,23 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?"
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
+    },
+    {
+      "appid": "72176",
+      "name": "Steam App 72176",
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
+      "genres": [],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "",
+      "catalogId": null,
+      "curated": true
     },
     {
       "appid": "252490",
@@ -545,33 +561,13 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "4095500",
-      "name": "Menacetide",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4095500/da8855f879779242e135f0caed65696a241726c8/header.jpg?t=1798507090",
+      "appid": "5771360",
+      "name": "Seam of the Abyss",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771360/c8843c863d8354f1ceb03ddf4e00c48fc3097865/header.jpg?t=1798516350",
       "genres": [
         "Экшены",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Menacetide is a top-down sci-fi shooter where every second counts and every upgrade could mean the difference between extinction and survival. Dodge, destroy, and dominate as you unravel the mysterious forces behind a tide of chaos."
-    },
-    {
-      "appid": "251570",
-      "name": "7 Days to Die",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1797530681",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
         "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Стратегии"
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -580,15 +576,32 @@
         "linux": true
       },
       "metacritic": null,
-      "short_description": "7 Days to Die — это единственная в своем роде игра с открытым миром, сочетающая в себе элементы шутера от первого лица, хоррора на выживание, защиты замка и ролевой игры. Приобретите изменившую жанр RPG-песочницу с выживанием среди зомби, которая задала тон другим похожим играм. Вас ждет Невезган!"
+      "short_description": "Fight your way down 40 floors and up another 60 in this top-down action RPG. Mix skills across disciplines and face bosses that tear the ground from under you. Go solo, bring your hero into a friend’s world for online co-op, or run your own dedicated server."
     },
     {
-      "appid": "5308370",
-      "name": "EVERYONE SAYS B",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308370/77ca3bf2d965db458eed96adc47b8de7b6bd6135/header.jpg?t=1798493979",
+      "appid": "5698920",
+      "name": "Violent Proposition",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698920/25b86a69ab42eec7ea7596bd6d8e7110583246a4/header.jpg?t=1798527772",
       "genres": [
+        "Экшены"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "History’s greatest mathematicians settle their differences with fists. Newton, Gauss, Noether, Turing and friends trade combos and crushing finishers drawn from their discoveries, answer trivia between bouts, and face the machines their genius made possible. Show your work. Then break their jaw."
+    },
+    {
+      "appid": "5737160",
+      "name": "Cyborgnator",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5737160/b78dc413e96b7f896302b66931d49a99e34846e8/header.jpg?t=1798528323",
+      "genres": [
+        "Экшены",
         "Приключенческие игры",
-        "Инди"
+        "Казуальные игры"
       ],
       "is_free": false,
       "platforms": {
@@ -597,41 +610,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Телефон, противоречивые воспоминания и тайны, скрытые университетом. Обыскивайте комнаты, сравнивайте улики и выбирайте, кому верить, в этом психологическом триллере. Играйте в одиночку или соберите друзей и голосуйте с помощью телефонов, чтобы вместе определить ход истории."
-    },
-    {
-      "appid": "5586780",
-      "name": "Penguin Shop",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586780/56b4186cd3b2764fae7dedfac608f06c2e6ae9d0/header.jpg?t=1798481063",
-      "genres": [
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "4,000 toy penguins have poured across the shop floor, and every one belongs on a shelf. Walk the aisles, match each design to its row, earn upgrades, and turn a spectacular mess into a perfectly tidy toy shop at your own pace."
-    },
-    {
-      "appid": "5073470",
-      "name": "Tactical Tile Breaker Incremental",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073470/edc87e5e7553295db14c2626a4cc14b5c21ccb26/header.jpg?t=1798533103",
-      "genres": [
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "A synthwave neon space tile‑breaker. Hit the ball. Stack Power Ups at the right moments to clear the screen in the fastest time. Or just chill and space out to the synthwave soundtrack beats."
+      "short_description": "Third person arena sci-fi shooter game. Player control cyborgnator robot in this shooter game. Mission to defeat 9 different bosses in 9 different arenas"
     },
     {
       "appid": "108600",
@@ -653,13 +632,12 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "526870",
-      "name": "Satisfactory",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+      "appid": "5792500",
+      "name": "Escalation: Storm the Fort",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792500/4e180ae3c8f2620f30ebd467812a43e4b44124e1/header.jpg?t=1798538266",
       "genres": [
-        "Приключенческие игры",
+        "Экшены",
         "Инди",
-        "Симуляторы",
         "Стратегии"
       ],
       "is_free": false,
@@ -668,8 +646,27 @@
         "mac": false,
         "linux": false
       },
-      "metacritic": 91,
-      "short_description": "Satisfactory — это игра от первого лица в открытом мире, вы которой вам нужно строить заводы, с упором на исследования и бои. Играйте в одиночестве или с друзьями, исследуйте незнакомую планету, возводите многоэтажные заводы и вступите в конвейерный рай!"
+      "metacritic": null,
+      "short_description": "Кооперативный шутер от первого лица для 1–6 игроков. Удерживай форт в пустыне от всё более сильных волн ополченцев, а между волнами громи вражеские лагеря, освобождай бойцов и вози домой патроны и стройматериалы. Магазина нет: всё, что у тебя есть, ты добыл сам."
+    },
+    {
+      "appid": "3932890",
+      "name": "Escape from Tarkov",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
+      "genres": [
+        "Экшены",
+        "Многопользовательские игры",
+        "Ролевые игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
     }
   ]
 }
