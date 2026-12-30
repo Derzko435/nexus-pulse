@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-30T05:48:56+03:00",
+  "updatedAt": "2026-12-30T15:00:44+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-668580",
+      "title": "Atomic Heart",
+      "store": "Steam",
+      "old": 2499,
+      "neu": 499,
+      "pct": 80,
+      "url": "https://store.steampowered.com/app/668580/",
+      "steamAppId": "668580"
+    },
     {
       "id": "steam-2183900",
       "title": "Warhammer 40,000: Space Marine 2",
@@ -33,16 +43,6 @@
       "steamAppId": "1144200"
     },
     {
-      "id": "steam-4955600",
-      "title": "Capy of Gods",
-      "store": "Steam",
-      "old": 360,
-      "neu": 144,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/4955600/",
-      "steamAppId": "4955600"
-    },
-    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,44 +63,14 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5822140",
-      "title": "Goddess Crushing Earth",
+      "id": "steam-1297900",
+      "title": "Gothic 1 Remake",
       "store": "Steam",
-      "old": 445,
-      "neu": 267,
+      "old": 2699,
+      "neu": 1619,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5822140/",
-      "steamAppId": "5822140"
-    },
-    {
-      "id": "steam-5808100",
-      "title": "Simple Life (Dad Edition)",
-      "store": "Steam",
-      "old": 245,
-      "neu": 147,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5808100/",
-      "steamAppId": "5808100"
-    },
-    {
-      "id": "steam-4637480",
-      "title": "Super Ragdoll Runner Ultimate",
-      "store": "Steam",
-      "old": 242,
-      "neu": 145,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/4637480/",
-      "steamAppId": "4637480"
-    },
-    {
-      "id": "steam-5646500",
-      "title": "Любовь во времена смены режима",
-      "store": "Steam",
-      "old": 195,
-      "neu": 117,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5646500/",
-      "steamAppId": "5646500"
+      "url": "https://store.steampowered.com/app/1297900/",
+      "steamAppId": "1297900"
     },
     {
       "id": "steam-1245620",
@@ -123,16 +93,6 @@
       "steamAppId": "1086940"
     },
     {
-      "id": "steam-5669640",
-      "title": "Basement to Mars",
-      "store": "Steam",
-      "old": 690,
-      "neu": 455,
-      "pct": 34,
-      "url": "https://store.steampowered.com/app/5669640/",
-      "steamAppId": "5669640"
-    },
-    {
       "id": "steam-108600",
       "title": "Project Zomboid",
       "store": "Steam",
@@ -141,6 +101,46 @@
       "pct": 33,
       "url": "https://store.steampowered.com/app/108600/",
       "steamAppId": "108600"
+    },
+    {
+      "id": "steam-5676230",
+      "title": "Ore Ascension",
+      "store": "Steam",
+      "old": 245,
+      "neu": 171,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5676230/",
+      "steamAppId": "5676230"
+    },
+    {
+      "id": "steam-3932890",
+      "title": "Escape from Tarkov",
+      "store": "Steam",
+      "old": 1800,
+      "neu": 1350,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/3932890/",
+      "steamAppId": "3932890"
+    },
+    {
+      "id": "steam-2406770",
+      "title": "Bodycam",
+      "store": "Steam",
+      "old": 1200,
+      "neu": 900,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/2406770/",
+      "steamAppId": "2406770"
+    },
+    {
+      "id": "steam-3321460",
+      "title": "Crimson Desert Enhanced",
+      "store": "Steam",
+      "old": 4299,
+      "neu": 3439,
+      "pct": 20,
+      "url": "https://store.steampowered.com/app/3321460/",
+      "steamAppId": "3321460"
     }
   ]
 }
