@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:00:39+03:00",
+  "updatedAt": "2026-12-31T00:20:33+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -452,6 +452,24 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "668580",
+      "name": "Atomic Heart",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 76,
+      "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
+    },
+    {
       "appid": "2183900",
       "name": "Warhammer 40,000: Space Marine 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
@@ -507,26 +525,6 @@
       "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
     },
     {
-      "appid": "4955600",
-      "name": "Capy of Gods",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/0ee71e1597d3efd4ba4ec71b4d7318c6fc3b69b7/header_alt_assets_0.jpg?t=1798572672",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Инди",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Взбирайся на огромную башню с друзьями в онлайн-кооперативе до 4 игроков! Вертикальный экшен-рогалик, где оружие твоей капибары стреляет само, в стиле bullet heaven. Повышай уровень, собирай билд, побеждай 20+ боссов и открывай оружие и персонажей. Каждый забег - новая башня."
-    },
-    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -563,13 +561,12 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5822140",
-      "name": "Goddess Crushing Earth",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822140/88bf04b3605d349e8157c97bb0637b27bd216532/header.jpg?t=1798584189",
+      "appid": "1297900",
+      "name": "Gothic 1 Remake",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1797617694",
       "genres": [
         "Экшены",
-        "Инди",
-        "Симуляторы"
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -578,76 +575,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Goddess Crushing Earth is an open city sandbox where a colossal giantess stomps through a living town. Fight her with tanks and fighter jets, take on jobs with work licenses, or just try to survive as her footsteps bring the buildings down."
-    },
-    {
-      "appid": "5808100",
-      "name": "Simple Life (Dad Edition)",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808100/72393d486fb7111439bfbed67c2a6063f1133822/header.jpg?t=1798567696",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "You just moved into 100 Maple Lane, and the place is a mess. Mow the lawn, blow the leaves, fire up the grill, take work calls, fish the lake across the street and work through the honey-do list. Earn Dad Points and build the garage of your dreams."
-    },
-    {
-      "appid": "4637480",
-      "name": "Super Ragdoll Runner Ultimate",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4637480/6b6b88a87a9bebf0c392803f4622ca654ba96cc4/header.jpg?t=1798574328",
-      "genres": [
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Super Ragdoll Runner Ultimate is a stupid precision platformer with ragdoll physics."
-    },
-    {
-      "appid": "5646500",
-      "name": "Любовь во времена смены режима",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646500/8002c0eac4dd484ed4ff027d0408c0309259d1a4/header_russian.jpg?t=1798567892",
-      "genres": [
-        "Приключенческие игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Старое правительство пало, нефтяники вернулись, а у мужчины, который решает чужие проблемы, есть одна неделя, три женщины и никакого понятия, чью сторону выбрать. Решение на ступенях отеля определит, кому достанется ночь и в каком лагере он окажется."
-    },
-    {
-      "appid": "5669640",
-      "name": "Basement to Mars",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/9b4083bc3a9cf3741ef8588c6144b4d375706690/header.jpg?t=1798596912",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "The landlord took your $1,500 of birthday money. A seat on the last rocket to Mars costs $15 million. Work night shifts, trade fictional markets, pay the family’s bills and fight your landlord with your cash as your health bar. A dark-comedy life sim in pixel art or 3D."
+      "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
       "appid": "108600",
@@ -667,6 +595,81 @@
       },
       "metacritic": null,
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+    },
+    {
+      "appid": "5676230",
+      "name": "Ore Ascension",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676230/77465f5a081389f058fd412af5c88cdcec3bee5f/header.jpg?t=1798614270",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Инкрементальная 3D-игра о постройке завода. Ставьте шахты, пускайте руду через улучшители, что жгут, морозят или золотят её, и продавайте. Возноситесь и начинайте заново сильнее. Затем — Трансценденция: четыре всё более крупных завода, от старой мельницы до космического купола. 189 машин на выбор."
+    },
+    {
+      "appid": "3932890",
+      "name": "Escape from Tarkov",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
+      "genres": [
+        "Экшены",
+        "Многопользовательские игры",
+        "Ролевые игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
+    },
+    {
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Многопользовательские игры",
+        "Симуляторы",
+        "Стратегии",
+        "Ранний доступ"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+    },
+    {
+      "appid": "3321460",
+      "name": "Crimson Desert Enhanced",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Crimson Desert – это action adventure игра с открытым миром, действие которой разворачивается на континенте Пайвел. Присоединяйтесь к Клиффу, чтобы вернуть потерянное и спасти мир от надвигающейся угрозы. Исследуйте бескрайние просторы и тайны Бездны, прокладывая свой путь через сражения и открытия."
     }
   ]
 }
