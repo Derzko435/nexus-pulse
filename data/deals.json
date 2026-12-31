@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:20:38+03:00",
+  "updatedAt": "2026-12-31T04:09:31+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -33,16 +33,6 @@
       "steamAppId": "1326470"
     },
     {
-      "id": "steam-1144200",
-      "title": "Ready or Not",
-      "store": "Steam",
-      "old": 2240,
-      "neu": 896,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/1144200/",
-      "steamAppId": "1144200"
-    },
-    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,24 +53,34 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5481880",
-      "title": "Plastic Noodles: Connector",
+      "id": "steam-1297900",
+      "title": "Gothic 1 Remake",
+      "store": "Steam",
+      "old": 2699,
+      "neu": 1619,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/1297900/",
+      "steamAppId": "1297900"
+    },
+    {
+      "id": "steam-5827950",
+      "title": "Nuclekern The Great Shredding",
+      "store": "Steam",
+      "old": 690,
+      "neu": 414,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5827950/",
+      "steamAppId": "5827950"
+    },
+    {
+      "id": "steam-5820590",
+      "title": "3D Classics - 21 in 1",
       "store": "Steam",
       "old": 445,
       "neu": 267,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5481880/",
-      "steamAppId": "5481880"
-    },
-    {
-      "id": "steam-4344230",
-      "title": "Shurigatto",
-      "store": "Steam",
-      "old": 360,
-      "neu": 216,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/4344230/",
-      "steamAppId": "4344230"
+      "url": "https://store.steampowered.com/app/5820590/",
+      "steamAppId": "5820590"
     },
     {
       "id": "steam-4228330",
@@ -123,16 +123,6 @@
       "steamAppId": "1086940"
     },
     {
-      "id": "steam-5620780",
-      "title": "Когда тает лёд",
-      "store": "Steam",
-      "old": 800,
-      "neu": 520,
-      "pct": 35,
-      "url": "https://store.steampowered.com/app/5620780/",
-      "steamAppId": "5620780"
-    },
-    {
       "id": "steam-4908910",
       "title": "Smooch King",
       "store": "Steam",
@@ -141,6 +131,16 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/4908910/",
       "steamAppId": "4908910"
+    },
+    {
+      "id": "steam-5837560",
+      "title": "Pulse",
+      "store": "Steam",
+      "old": 241,
+      "neu": 156,
+      "pct": 35,
+      "url": "https://store.steampowered.com/app/5837560/",
+      "steamAppId": "5837560"
     }
   ]
 }

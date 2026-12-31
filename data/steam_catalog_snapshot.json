@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:20:33+03:00",
+  "updatedAt": "2026-12-31T04:09:26+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -561,11 +561,67 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "1297900",
-      "name": "Gothic 1 Remake",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1797617694",
+      "appid": "5481880",
+      "name": "Plastic Noodles: Connector",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481880/ac89bab3eeecdb8621ac0e786981b83551c359c9/header.jpg?t=1798644210",
       "genres": [
         "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Cursed and stuck in a time loop, reach one of the almost 30 different endings. Meet the wacky companions and adversaries that help or hinder your quest. Create powerful builds and dodge/parry bullets while managing the little time you have per loop. Can you reach your happily ever after?"
+    },
+    {
+      "appid": "4344230",
+      "name": "Shurigatto",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4344230/b5f173f8b60a78cda954fcd4041e94152a0036b1/header.jpg?t=1798640197",
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A ninja cat with a magic shuriken makes for an awkward fit in a narrow corridor. Guide them through 49 levels of this 2D action game, reverse your spin to switch colours, and break through obstacles with a dash. Then come back for a better time."
+    },
+    {
+      "appid": "4228330",
+      "name": "WHERE IS MABEL?",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/17907775c7e1708030407cb093a32c299ca4ab21/header.jpg?t=1798651159",
+      "genres": [
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Помогите Эмили найти сестру! Исследуйте библиотеку, общайтесь с её обитателями, решайте головоломки и собирайте записки, чтобы раскрыть правду в этом одиночном приключении в 2,5D."
+    },
+    {
+      "appid": "5225570",
+      "name": "The Last Tavern",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225570/6e28567553064ae9a03c497cf21e515110b71f65/header.jpg?t=1798645547",
+      "genres": [
+        "Приключенческие игры",
+        "Инди",
         "Ролевые игры"
       ],
       "is_free": false,
@@ -575,52 +631,31 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
+      "short_description": "Your adventure begins in the Last Tavern. Master turn-based combat and combine skills, talents, and powerful loot to create your own unique build. Develop your apprentice all the way to the Master Class, then take on Endless Mode and the Titan Hordes."
     },
     {
-      "appid": "108600",
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "appid": "5620780",
+      "name": "Когда тает лёд",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620780/e14d2f4c696e55e10591798bea7a1a9e47cff165/header_russian.jpg?t=1798645464",
       "genres": [
         "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Ранний доступ"
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": true,
-        "linux": true
+        "mac": false,
+        "linux": false
       },
       "metacritic": null,
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
+      "short_description": "Холодная наставница понемногу открывается — только мне. Кампусный роман-визуальная новелла о неловком первокурснике и неприступной старшекурснице. Выбирайте слова и узнайте чувства, которые она так и не решилась высказать."
     },
     {
-      "appid": "5676230",
-      "name": "Ore Ascension",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676230/77465f5a081389f058fd412af5c88cdcec3bee5f/header.jpg?t=1798614270",
+      "appid": "4908910",
+      "name": "Smooch King",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908910/7b24b65e8f5819ed8589092c11a28bc36e2ffbba/header.jpg?t=1798648216",
       "genres": [
         "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Инкрементальная 3D-игра о постройке завода. Ставьте шахты, пускайте руду через улучшители, что жгут, морозят или золотят её, и продавайте. Возноситесь и начинайте заново сильнее. Затем — Трансценденция: четыре всё более крупных завода, от старой мельницы до космического купола. 189 машин на выбор."
-    },
-    {
-      "appid": "3932890",
-      "name": "Escape from Tarkov",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
-      "genres": [
-        "Экшены",
-        "Многопользовательские игры",
         "Ролевые игры",
         "Симуляторы"
       ],
@@ -631,45 +666,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
-    },
-    {
-      "appid": "2406770",
-      "name": "Bodycam",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-      "genres": [
-        "Экшены",
-        "Инди",
-        "Многопользовательские игры",
-        "Симуляторы",
-        "Стратегии",
-        "Ранний доступ"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
-    },
-    {
-      "appid": "3321460",
-      "name": "Crimson Desert Enhanced",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Crimson Desert – это action adventure игра с открытым миром, действие которой разворачивается на континенте Пайвел. Присоединяйтесь к Клиффу, чтобы вернуть потерянное и спасти мир от надвигающейся угрозы. Исследуйте бескрайние просторы и тайны Бездны, прокладывая свой путь через сражения и открытия."
+      "short_description": "Build your perfect self and win hearts across Paradise City in an anime-style idle dating sim. Train your stats, meet a growing cast of characters, discover their personalities, choose thoughtful gifts, go on dates, and turn new encounters into lasting relationships."
     }
   ]
 }
