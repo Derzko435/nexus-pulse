@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:58:53+03:00",
+  "updatedAt": "2027-01-01T00:20:39+03:00",
   "source": "curated-fallback",
   "note": "Epic Free Games API (RU) + кураторский Steam/GOG/Prime (Amazon Luna).",
   "items": [
@@ -12,18 +12,18 @@
       "note": "Постоянно бесплатные хиты"
     },
     {
-      "id": "gog-giveaway-2026-12",
+      "id": "gog-giveaway-2027-01",
       "store": "GOG",
       "title": "GOG Giveaway / free spotlight",
-      "until": "2026-12-31",
+      "until": "2027-01-31",
       "claimUrl": "https://www.gog.com/en/games?priceRange=0,0&discounted=true",
       "note": "Проверяй актуальный giveaway на GOG"
     },
     {
-      "id": "prime-2026-12",
+      "id": "prime-2027-01",
       "store": "Amazon Luna (Prime)",
       "title": "Free Games with Prime — игры месяца",
-      "until": "2026-12-31",
+      "until": "2027-01-31",
       "claimUrl": "https://luna.amazon.com/claims/home",
       "note": "Требуется подписка Amazon Prime, набор игр зависит от страны"
     }

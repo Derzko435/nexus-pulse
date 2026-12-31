@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:58:45+03:00",
+  "updatedAt": "2027-01-01T00:20:33+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -452,6 +452,24 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "668580",
+      "name": "Atomic Heart",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 76,
+      "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
+    },
+    {
       "appid": "2183900",
       "name": "Warhammer 40,000: Space Marine 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
@@ -525,6 +543,23 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
+      "appid": "5779960",
+      "name": "海面之下",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779960/b1a3b53d2b5adaea61899dc83e9aa019338e1576/header.jpg?t=1798728279",
+      "genres": [
+        "Казуальные игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Start with a clownfish and build an underwater garden of your own. Discover 120 marine species, name and feed your favorites, and capture them in photos. In Windows desktop mode, watch them swim behind your desktop icons."
+    },
+    {
       "appid": "1297900",
       "name": "Gothic 1 Remake",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1797617694",
@@ -542,47 +577,11 @@
       "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
-      "appid": "3889460",
-      "name": "斗地主棋",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889460/715e65db0ecff8c9c62ef71ea81092eaab20f5fe/header.jpg?t=1798695097",
+      "appid": "5840150",
+      "name": "Kraken Deck",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840150/596e8ebdaf91c681ca650813c4bc0811a3d63719/header.jpg?t=1798715665",
       "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "&quot;Landlord Chess&quot; turns the ever-changing strategies in card games into visual scenarios, makes it more like playing chess or Sudoku. It includes a single-player mode and a multiplayer online mode, while also integrating a leaderboard and an achievement system."
-    },
-    {
-      "appid": "5695010",
-      "name": "Cosmosvoider",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695010/418064307e69510f2ff238970b0a7bb5d899861c/header.jpg?t=1798708240",
-      "genres": [
-        "Экшены",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Ешь, расти, не загоняй себя в ловушку. Управляй космическим червём на сетке, где одна клетка вмещает целую галактику. Каждый кусочек делает тебя длиннее. Бей рекорды или исследуй вселенную, в которой важно, что ты оставляешь позади."
-    },
-    {
-      "appid": "5761900",
-      "name": "Interest Maths",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5761900/bfd9482d72e3d6a555b4dd218452e9bf66010c95/header.jpg?t=1798697272",
-      "genres": [
-        "Казуальные игры",
+        "Приключенческие игры",
         "Инди",
         "Симуляторы"
       ],
@@ -593,25 +592,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "A fruit-themed math puzzle game for kids. Solve counting, arithmetic and algebra challenges to learn basic math and logical thinking in fun levels."
-    },
-    {
-      "appid": "5796260",
-      "name": "Christmas Shop: Tidy Up Together",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796260/d8d17b51380a2e15129726b12d3a11a722225c8b/header.jpg?t=1798705612",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "В ночь перед ярмаркой кто-то перевернул рождественскую лавку бабушки Тилли вверх дном. В одиночку или с друзьями (до трёх) верни на места почти тысячу праздничных вещей, упакуй подарки, распутай гирлянды, наряди ёлку и узнай, зачем приходил Крампус."
+      "short_description": "Set sail aboard Kraken, a humble fishing boat destined for greatness. Recruit a crew, explore 25 ports, trade goods, hunt for treasure and face legendary sea monsters. Upgrade your ship, build your own settlement and grow a maritime empire in a living, ever-changing ocean."
     },
     {
       "appid": "108600",
@@ -633,35 +614,49 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "3932890",
-      "name": "Escape from Tarkov",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
+      "appid": "5495910",
+      "name": "Meka Gakuen",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495910/2345f4a9046be1dd4135a1010e7601f2558b3bec/header.jpg?t=1798717310",
       "genres": [
-        "Экшены",
-        "Многопользовательские игры",
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Run an independent military academy above the Shigure reservoir. Get to know 100 cadets, each with their own story, then lead them against flesh demons in turn-based battles where every loss is permanent. Build the academy. Bring them home."
+    },
+    {
+      "appid": "5389470",
+      "name": "Desktop Xianxia",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389470/4c798cc4f3d52b8dd6e13b32fc729713c01b1576/header.jpg?t=1798717401",
+      "genres": [
+        "Казуальные игры",
         "Ролевые игры",
         "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
+        "mac": true,
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
+      "short_description": "In a tiny xianxia sandbox in a corner of your screen, your hero meditates, studies arts, grows spirit herbs, forges divine weapons and explores, then braves ascension’s lightning trial and fights otherworldly demons. We hope fans of slow-paced growth enjoy the many builds and pressure-free play."
     },
     {
-      "appid": "2406770",
-      "name": "Bodycam",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "appid": "5614180",
+      "name": "残卷",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614180/28e0778eec1596a06809f3870854114097fb75fe/header.jpg?t=1798733804",
       "genres": [
-        "Экшены",
         "Инди",
-        "Многопользовательские игры",
-        "Симуляторы",
-        "Стратегии",
-        "Ранний доступ"
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
@@ -670,7 +665,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
+      "short_description": "A single-player deckbuilding roguelike about restoring old books. Every card is a Chinese character: two 火 fuse into 炎, 火 and 水 fuse into 灭, and same-class characters form phrases and clauses. Follow the ink-eating spirit into the ruined book."
     }
   ]
 }

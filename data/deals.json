@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:58:52+03:00",
+  "updatedAt": "2027-01-01T00:20:38+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -33,6 +33,16 @@
       "steamAppId": "1326470"
     },
     {
+      "id": "steam-1144200",
+      "title": "Ready or Not",
+      "store": "Steam",
+      "old": 2240,
+      "neu": 896,
+      "pct": 60,
+      "url": "https://store.steampowered.com/app/1144200/",
+      "steamAppId": "1144200"
+    },
+    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -63,24 +73,24 @@
       "steamAppId": "5779960"
     },
     {
-      "id": "steam-1297900",
-      "title": "Gothic 1 Remake",
-      "store": "Steam",
-      "old": 2699,
-      "neu": 1619,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/1297900/",
-      "steamAppId": "1297900"
-    },
-    {
-      "id": "steam-5840150",
-      "title": "Kraken Deck",
+      "id": "steam-5843120",
+      "title": "Cakebaker",
       "store": "Steam",
       "old": 690,
-      "neu": 427,
-      "pct": 38,
-      "url": "https://store.steampowered.com/app/5840150/",
-      "steamAppId": "5840150"
+      "neu": 414,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5843120/",
+      "steamAppId": "5843120"
+    },
+    {
+      "id": "steam-5139400",
+      "title": "Drone Horizon: Force & Effect",
+      "store": "Steam",
+      "old": 299,
+      "neu": 179,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5139400/",
+      "steamAppId": "5139400"
     },
     {
       "id": "steam-1245620",
@@ -113,26 +123,6 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-5495910",
-      "title": "Meka Gakuen",
-      "store": "Steam",
-      "old": 855,
-      "neu": 598,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5495910/",
-      "steamAppId": "5495910"
-    },
-    {
-      "id": "steam-5389470",
-      "title": "Desktop Xianxia",
-      "store": "Steam",
-      "old": 515,
-      "neu": 360,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5389470/",
-      "steamAppId": "5389470"
-    },
-    {
       "id": "steam-5614180",
       "title": "残卷",
       "store": "Steam",
@@ -141,6 +131,16 @@
       "pct": 30,
       "url": "https://store.steampowered.com/app/5614180/",
       "steamAppId": "5614180"
+    },
+    {
+      "id": "steam-3932890",
+      "title": "Escape from Tarkov",
+      "store": "Steam",
+      "old": 1800,
+      "neu": 1350,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/3932890/",
+      "steamAppId": "3932890"
     }
   ]
 }
