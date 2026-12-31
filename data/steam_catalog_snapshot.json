@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:20:33+03:00",
+  "updatedAt": "2027-01-01T02:45:11+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -507,6 +507,24 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
+    },
+    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -560,29 +578,11 @@
       "short_description": "Start with a clownfish and build an underwater garden of your own. Discover 120 marine species, name and feed your favorites, and capture them in photos. In Windows desktop mode, watch them swim behind your desktop icons."
     },
     {
-      "appid": "1297900",
-      "name": "Gothic 1 Remake",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1797617694",
+      "appid": "5843120",
+      "name": "Cakebaker",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843120/dc9cb96753b3c0740cfd826ed4929a6a9fcf55d2/header.jpg?t=1798739507",
       "genres": [
-        "Экшены",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
-    },
-    {
-      "appid": "5840150",
-      "name": "Kraken Deck",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840150/596e8ebdaf91c681ca650813c4bc0811a3d63719/header.jpg?t=1798715665",
-      "genres": [
-        "Приключенческие игры",
-        "Инди",
+        "Казуальные игры",
         "Симуляторы"
       ],
       "is_free": false,
@@ -592,7 +592,23 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Set sail aboard Kraken, a humble fishing boat destined for greatness. Recruit a crew, explore 25 ports, trade goods, hunt for treasure and face legendary sea monsters. Upgrade your ship, build your own settlement and grow a maritime empire in a living, ever-changing ocean."
+      "short_description": "Do electric dogs dream? Biscuit does. He dreams of cake, the real kind that nobody in Lumen City has tasted in years. OmniBake prints forty million slices of cakeslop a day, every one of them identical. Down in the Sink, one shop still bakes by hand."
+    },
+    {
+      "appid": "5139400",
+      "name": "Drone Horizon: Force & Effect",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/a58d0ce670f4d4e2395ab85e983b8244cf9e56da/header.jpg?t=1798740906",
+      "genres": [
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Design and configure your own drones. Brace yourself for challenging environments, discover capabilities and limitations of your vehicle, learn how to overcome them. Experiment with different configurations, flight modes, and control techniques with your aircrafts and drones."
     },
     {
       "appid": "108600",
@@ -614,43 +630,6 @@
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "5495910",
-      "name": "Meka Gakuen",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495910/2345f4a9046be1dd4135a1010e7601f2558b3bec/header.jpg?t=1798717310",
-      "genres": [
-        "Инди",
-        "Ролевые игры",
-        "Симуляторы",
-        "Стратегии"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Run an independent military academy above the Shigure reservoir. Get to know 100 cadets, each with their own story, then lead them against flesh demons in turn-based battles where every loss is permanent. Build the academy. Bring them home."
-    },
-    {
-      "appid": "5389470",
-      "name": "Desktop Xianxia",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5389470/4c798cc4f3d52b8dd6e13b32fc729713c01b1576/header.jpg?t=1798717401",
-      "genres": [
-        "Казуальные игры",
-        "Ролевые игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "In a tiny xianxia sandbox in a corner of your screen, your hero meditates, studies arts, grows spirit herbs, forges divine weapons and explores, then braves ascension’s lightning trial and fights otherworldly demons. We hope fans of slow-paced growth enjoy the many builds and pressure-free play."
-    },
-    {
       "appid": "5614180",
       "name": "残卷",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614180/28e0778eec1596a06809f3870854114097fb75fe/header.jpg?t=1798733804",
@@ -666,6 +645,25 @@
       },
       "metacritic": null,
       "short_description": "A single-player deckbuilding roguelike about restoring old books. Every card is a Chinese character: two 火 fuse into 炎, 火 and 水 fuse into 灭, and same-class characters form phrases and clauses. Follow the ink-eating spirit into the ruined book."
+    },
+    {
+      "appid": "3932890",
+      "name": "Escape from Tarkov",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
+      "genres": [
+        "Экшены",
+        "Многопользовательские игры",
+        "Ролевые игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
     }
   ]
 }

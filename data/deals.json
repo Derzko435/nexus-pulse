@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2027-01-01T00:20:38+03:00",
+  "updatedAt": "2027-01-01T02:45:16+03:00",
   "source": "steam-specials-ru",
   "deals": [
-    {
-      "id": "steam-668580",
-      "title": "Atomic Heart",
-      "store": "Steam",
-      "old": 2499,
-      "neu": 499,
-      "pct": 80,
-      "url": "https://store.steampowered.com/app/668580/",
-      "steamAppId": "668580"
-    },
     {
       "id": "steam-2183900",
       "title": "Warhammer 40,000: Space Marine 2",
@@ -43,16 +33,6 @@
       "steamAppId": "1144200"
     },
     {
-      "id": "steam-72176",
-      "title": "Atomic Heart - Ultimate Edition",
-      "store": "Steam",
-      "old": 5091,
-      "neu": 852,
-      "pct": 58,
-      "url": "https://store.steampowered.com/app/72176/",
-      "steamAppId": "72176"
-    },
-    {
       "id": "steam-252490",
       "title": "Rust",
       "store": "Steam",
@@ -61,16 +41,6 @@
       "pct": 50,
       "url": "https://store.steampowered.com/app/252490/",
       "steamAppId": "252490"
-    },
-    {
-      "id": "steam-5779960",
-      "title": "海面之下",
-      "store": "Steam",
-      "old": 64,
-      "neu": 38,
-      "pct": 41,
-      "url": "https://store.steampowered.com/app/5779960/",
-      "steamAppId": "5779960"
     },
     {
       "id": "steam-5843120",
@@ -91,6 +61,16 @@
       "pct": 40,
       "url": "https://store.steampowered.com/app/5139400/",
       "steamAppId": "5139400"
+    },
+    {
+      "id": "steam-5684850",
+      "title": "QUADRATO",
+      "store": "Steam",
+      "old": 130,
+      "neu": 78,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5684850/",
+      "steamAppId": "5684850"
     },
     {
       "id": "steam-1245620",
@@ -123,16 +103,6 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-5614180",
-      "title": "残卷",
-      "store": "Steam",
-      "old": 380,
-      "neu": 266,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5614180/",
-      "steamAppId": "5614180"
-    },
-    {
       "id": "steam-3932890",
       "title": "Escape from Tarkov",
       "store": "Steam",
@@ -141,6 +111,36 @@
       "pct": 25,
       "url": "https://store.steampowered.com/app/3932890/",
       "steamAppId": "3932890"
+    },
+    {
+      "id": "steam-2406770",
+      "title": "Bodycam",
+      "store": "Steam",
+      "old": 1200,
+      "neu": 900,
+      "pct": 25,
+      "url": "https://store.steampowered.com/app/2406770/",
+      "steamAppId": "2406770"
+    },
+    {
+      "id": "steam-5819260",
+      "title": "Pluck Off",
+      "store": "Steam",
+      "old": 195,
+      "neu": 152,
+      "pct": 22,
+      "url": "https://store.steampowered.com/app/5819260/",
+      "steamAppId": "5819260"
+    },
+    {
+      "id": "steam-3321460",
+      "title": "Crimson Desert Enhanced",
+      "store": "Steam",
+      "old": 4299,
+      "neu": 3439,
+      "pct": 20,
+      "url": "https://store.steampowered.com/app/3321460/",
+      "steamAppId": "3321460"
     }
   ]
 }
