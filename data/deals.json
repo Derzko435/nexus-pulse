@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-31T12:37:24+03:00",
+  "updatedAt": "2026-12-31T20:58:52+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-668580",
+      "title": "Atomic Heart",
+      "store": "Steam",
+      "old": 2499,
+      "neu": 499,
+      "pct": 80,
+      "url": "https://store.steampowered.com/app/668580/",
+      "steamAppId": "668580"
+    },
     {
       "id": "steam-2183900",
       "title": "Warhammer 40,000: Space Marine 2",
@@ -43,6 +53,16 @@
       "steamAppId": "252490"
     },
     {
+      "id": "steam-5779960",
+      "title": "海面之下",
+      "store": "Steam",
+      "old": 64,
+      "neu": 38,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5779960/",
+      "steamAppId": "5779960"
+    },
+    {
       "id": "steam-1297900",
       "title": "Gothic 1 Remake",
       "store": "Steam",
@@ -53,44 +73,14 @@
       "steamAppId": "1297900"
     },
     {
-      "id": "steam-3889460",
-      "title": "斗地主棋",
+      "id": "steam-5840150",
+      "title": "Kraken Deck",
       "store": "Steam",
-      "old": 350,
-      "neu": 210,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/3889460/",
-      "steamAppId": "3889460"
-    },
-    {
-      "id": "steam-5695010",
-      "title": "Cosmosvoider",
-      "store": "Steam",
-      "old": 250,
-      "neu": 150,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5695010/",
-      "steamAppId": "5695010"
-    },
-    {
-      "id": "steam-5761900",
-      "title": "Interest Maths",
-      "store": "Steam",
-      "old": 245,
-      "neu": 147,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5761900/",
-      "steamAppId": "5761900"
-    },
-    {
-      "id": "steam-5796260",
-      "title": "Christmas Shop: Tidy Up Together",
-      "store": "Steam",
-      "old": 130,
-      "neu": 78,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5796260/",
-      "steamAppId": "5796260"
+      "old": 690,
+      "neu": 427,
+      "pct": 38,
+      "url": "https://store.steampowered.com/app/5840150/",
+      "steamAppId": "5840150"
     },
     {
       "id": "steam-1245620",
@@ -123,24 +113,34 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-3932890",
-      "title": "Escape from Tarkov",
+      "id": "steam-5495910",
+      "title": "Meka Gakuen",
       "store": "Steam",
-      "old": 1800,
-      "neu": 1350,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/3932890/",
-      "steamAppId": "3932890"
+      "old": 855,
+      "neu": 598,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5495910/",
+      "steamAppId": "5495910"
     },
     {
-      "id": "steam-2406770",
-      "title": "Bodycam",
+      "id": "steam-5389470",
+      "title": "Desktop Xianxia",
       "store": "Steam",
-      "old": 1200,
-      "neu": 900,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/2406770/",
-      "steamAppId": "2406770"
+      "old": 515,
+      "neu": 360,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5389470/",
+      "steamAppId": "5389470"
+    },
+    {
+      "id": "steam-5614180",
+      "title": "残卷",
+      "store": "Steam",
+      "old": 380,
+      "neu": 266,
+      "pct": 30,
+      "url": "https://store.steampowered.com/app/5614180/",
+      "steamAppId": "5614180"
     }
   ]
 }

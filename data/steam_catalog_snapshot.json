@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:37:19+03:00",
+  "updatedAt": "2026-12-31T20:58:45+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -452,24 +452,6 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
-      "appid": "668580",
-      "name": "Atomic Heart",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": 76,
-      "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
-    },
-    {
       "appid": "2183900",
       "name": "Warhammer 40,000: Space Marine 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
@@ -560,12 +542,14 @@
       "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
     },
     {
-      "appid": "5827950",
-      "name": "Nuclekern The Great Shredding",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827950/850237541508330534a183b4ae0c742fa70cba51/header.jpg?t=1798658442",
+      "appid": "3889460",
+      "name": "斗地主棋",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3889460/715e65db0ecff8c9c62ef71ea81092eaab20f5fe/header.jpg?t=1798695097",
       "genres": [
-        "Экшены",
-        "Казуальные игры"
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы",
+        "Стратегии"
       ],
       "is_free": false,
       "platforms": {
@@ -574,17 +558,70 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Разрушайте воксельный сервер кубик за кубиком от первого лица. Собирайте кубики гравитационным магнитом, покупайте улучшения в терминале покупок и измельчайте кубики, чтобы починить SERVER-CORE-77. Неон, физика и босс, который будет вами гордиться."
+      "short_description": "&quot;Landlord Chess&quot; turns the ever-changing strategies in card games into visual scenarios, makes it more like playing chess or Sudoku. It includes a single-player mode and a multiplayer online mode, while also integrating a leaderboard and an achievement system."
     },
     {
-      "appid": "5820590",
-      "name": "3D Classics - 21 in 1",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820590/7c7b21ebb57eaa0f6473d523a38ba3fd3df47d2e/header.jpg?t=1798669242",
+      "appid": "5695010",
+      "name": "Cosmosvoider",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695010/418064307e69510f2ff238970b0a7bb5d899861c/header.jpg?t=1798708240",
       "genres": [
         "Экшены",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Ешь, расти, не загоняй себя в ловушку. Управляй космическим червём на сетке, где одна клетка вмещает целую галактику. Каждый кусочек делает тебя длиннее. Бей рекорды или исследуй вселенную, в которой важно, что ты оставляешь позади."
+    },
+    {
+      "appid": "5761900",
+      "name": "Interest Maths",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5761900/bfd9482d72e3d6a555b4dd218452e9bf66010c95/header.jpg?t=1798697272",
+      "genres": [
         "Казуальные игры",
         "Инди",
-        "Гонки"
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A fruit-themed math puzzle game for kids. Solve counting, arithmetic and algebra challenges to learn basic math and logical thinking in fun levels."
+    },
+    {
+      "appid": "5796260",
+      "name": "Christmas Shop: Tidy Up Together",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796260/d8d17b51380a2e15129726b12d3a11a722225c8b/header.jpg?t=1798705612",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "В ночь перед ярмаркой кто-то перевернул рождественскую лавку бабушки Тилли вверх дном. В одиночку или с друзьями (до трёх) верни на места почти тысячу праздничных вещей, упакуй подарки, распутай гирлянды, наряди ёлку и узнай, зачем приходил Крампус."
+    },
+    {
+      "appid": "108600",
+      "name": "Project Zomboid",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "genres": [
+        "Инди",
+        "Ролевые игры",
+        "Симуляторы",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
@@ -593,50 +630,15 @@
         "linux": true
       },
       "metacritic": null,
-      "short_description": "Лавируйте в потоке машин, сажайте модуль на крошечную площадку или поворачивайте блок, чтобы заполнить последний просвет. Вас ждёт 21 аркада в 3D и семь графических стилей, от каркасных моделей Commodore 64 до четырёх оттенков зелёного на Game Boy."
+      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
     },
     {
-      "appid": "4228330",
-      "name": "WHERE IS MABEL?",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/17907775c7e1708030407cb093a32c299ca4ab21/header.jpg?t=1798694280",
+      "appid": "3932890",
+      "name": "Escape from Tarkov",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
       "genres": [
-        "Приключенческие игры",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Помогите Эмили найти сестру! Исследуйте библиотеку, общайтесь с её обитателями, решайте головоломки и собирайте записки, чтобы раскрыть правду в этом одиночном приключении в 2,5D."
-    },
-    {
-      "appid": "5225570",
-      "name": "The Last Tavern",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5225570/6e28567553064ae9a03c497cf21e515110b71f65/header.jpg?t=1798645547",
-      "genres": [
-        "Приключенческие игры",
-        "Инди",
-        "Ролевые игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Your adventure begins in the Last Tavern. Master turn-based combat and combine skills, talents, and powerful loot to create your own unique build. Develop your apprentice all the way to the Master Class, then take on Endless Mode and the Titan Hordes."
-    },
-    {
-      "appid": "4908910",
-      "name": "Smooch King",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908910/7b24b65e8f5819ed8589092c11a28bc36e2ffbba/header.jpg?t=1798648216",
-      "genres": [
-        "Казуальные игры",
+        "Экшены",
+        "Многопользовательские игры",
         "Ролевые игры",
         "Симуляторы"
       ],
@@ -647,16 +649,19 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Build your perfect self and win hearts across Paradise City in an anime-style idle dating sim. Train your stats, meet a growing cast of characters, discover their personalities, choose thoughtful gifts, go on dates, and turn new encounters into lasting relationships."
+      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
     },
     {
-      "appid": "5837560",
-      "name": "Pulse",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837560/8ea9d24c2bf6308097a751e7b96725933985b9b0/header.jpg?t=1798656478",
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
       "genres": [
-        "Казуальные игры",
+        "Экшены",
         "Инди",
-        "Симуляторы"
+        "Многопользовательские игры",
+        "Симуляторы",
+        "Стратегии",
+        "Ранний доступ"
       ],
       "is_free": false,
       "platforms": {
@@ -665,7 +670,7 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Your PC makes the weather on a tiny island that lives on your Windows desktop. Watch little creatures adapt to storms and heat, build habitats, and discover what the river leaves behind while you work, study, or play."
+      "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
     }
   ]
 }
