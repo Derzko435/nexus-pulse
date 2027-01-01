@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2027-01-01T19:49:22+03:00",
+  "updatedAt": "2027-01-02T02:52:57+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-668580",
+      "title": "Atomic Heart",
+      "store": "Steam",
+      "old": 2499,
+      "neu": 499,
+      "pct": 80,
+      "url": "https://store.steampowered.com/app/668580/",
+      "steamAppId": "668580"
+    },
     {
       "id": "steam-2183900",
       "title": "Warhammer 40,000: Space Marine 2",
@@ -23,16 +33,6 @@
       "steamAppId": "1326470"
     },
     {
-      "id": "steam-1144200",
-      "title": "Ready or Not",
-      "store": "Steam",
-      "old": 2240,
-      "neu": 896,
-      "pct": 60,
-      "url": "https://store.steampowered.com/app/1144200/",
-      "steamAppId": "1144200"
-    },
-    {
       "id": "steam-72176",
       "title": "Atomic Heart - Ultimate Edition",
       "store": "Steam",
@@ -41,6 +41,16 @@
       "pct": 58,
       "url": "https://store.steampowered.com/app/72176/",
       "steamAppId": "72176"
+    },
+    {
+      "id": "steam-221100",
+      "title": "DayZ",
+      "store": "Steam",
+      "old": 2790,
+      "neu": 1255,
+      "pct": 55,
+      "url": "https://store.steampowered.com/app/221100/",
+      "steamAppId": "221100"
     },
     {
       "id": "steam-252490",
@@ -53,24 +63,54 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-4659410",
-      "title": "Gun Dealer Simulator",
+      "id": "steam-5584590",
+      "title": "Ueru",
       "store": "Steam",
-      "old": 890,
-      "neu": 534,
+      "old": 500,
+      "neu": 300,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/4659410/",
-      "steamAppId": "4659410"
+      "url": "https://store.steampowered.com/app/5584590/",
+      "steamAppId": "5584590"
     },
     {
-      "id": "steam-5827780",
-      "title": "Egguevo Over The Breakfast Tower",
+      "id": "steam-5576280",
+      "title": "Blobbardment",
       "store": "Steam",
-      "old": 690,
-      "neu": 414,
+      "old": 445,
+      "neu": 267,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5827780/",
-      "steamAppId": "5827780"
+      "url": "https://store.steampowered.com/app/5576280/",
+      "steamAppId": "5576280"
+    },
+    {
+      "id": "steam-5622920",
+      "title": "Поцелуй меня между отключениями света",
+      "store": "Steam",
+      "old": 320,
+      "neu": 192,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5622920/",
+      "steamAppId": "5622920"
+    },
+    {
+      "id": "steam-3633230",
+      "title": "No Profit Here",
+      "store": "Steam",
+      "old": 280,
+      "neu": 168,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/3633230/",
+      "steamAppId": "3633230"
+    },
+    {
+      "id": "steam-5865520",
+      "title": "Window Washer",
+      "store": "Steam",
+      "old": 245,
+      "neu": 147,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5865520/",
+      "steamAppId": "5865520"
     },
     {
       "id": "steam-1245620",
@@ -101,46 +141,6 @@
       "pct": 33,
       "url": "https://store.steampowered.com/app/108600/",
       "steamAppId": "108600"
-    },
-    {
-      "id": "steam-5731980",
-      "title": "Ruckus Wars",
-      "store": "Steam",
-      "old": 535,
-      "neu": 374,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/5731980/",
-      "steamAppId": "5731980"
-    },
-    {
-      "id": "steam-4845440",
-      "title": "Upscale Video Photo Image - Huiyu AI",
-      "store": "Steam",
-      "old": 280,
-      "neu": 196,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/4845440/",
-      "steamAppId": "4845440"
-    },
-    {
-      "id": "steam-1656740",
-      "title": "Mercenary Operator: Wolves",
-      "store": "Steam",
-      "old": 259,
-      "neu": 181,
-      "pct": 30,
-      "url": "https://store.steampowered.com/app/1656740/",
-      "steamAppId": "1656740"
-    },
-    {
-      "id": "steam-3932890",
-      "title": "Escape from Tarkov",
-      "store": "Steam",
-      "old": 1800,
-      "neu": 1350,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/3932890/",
-      "steamAppId": "3932890"
     }
   ]
 }
