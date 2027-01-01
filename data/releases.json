@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:09:30+03:00",
+ "updatedAt": "2027-01-01T14:16:34+03:00",
  "items": [
   {
    "appid": 3660710,
@@ -95,6 +95,30 @@
    "url": "https://store.steampowered.com/app/4894750/",
    "links": {
     "steam": "https://store.steampowered.com/app/4894750/"
+   }
+  },
+  {
+   "appid": 5577160,
+   "title": "Untangle The Internet",
+   "date": "2027-01-13",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577160/b19e2c9249d5a8d1128f0ebe8ed2453cdb7bb6ce/header.jpg?t=1798750851",
+   "desc": "Все кабели мира оказались в одной гигантской куче на полу дата-центра. Вытаскивайте их, подключайте и смотрите, как хаос превращается в ровные светящиеся ряды. Верните интернет в одиночку или с друзьями, до 5 человек.",
+   "genres": [
+    "Казуальные игры",
+    "Инди",
+    "Симуляторы"
+   ],
+   "platforms": [
+    "PC"
+   ],
+   "stores": [
+    "Steam"
+   ],
+   "developer": "Loudbox",
+   "price": "",
+   "url": "https://store.steampowered.com/app/5577160/",
+   "links": {
+    "steam": "https://store.steampowered.com/app/5577160/"
    }
   },
   {
@@ -227,7 +251,7 @@
    "appid": 5072600,
    "title": "Family Time",
    "date": "2027-01-20",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072600/4584069ef5af5221d75a0e82de25155ea32a61d7/header.jpg?t=1797496403",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072600/4584069ef5af5221d75a0e82de25155ea32a61d7/header.jpg?t=1798746345",
    "desc": "Создайте семью из тысяч волчьих детей вместе со своим собственным партнером-волком!",
    "genres": [
     "Приключенческие игры",
@@ -1109,7 +1133,7 @@
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411680/6ba12a972d1cba6c548321d53b4ca29acec4180b/header.jpg?t=1797703738",
    "desc": "Back 4 Blood 2 — это динамичный кооперативный шутер от первого лица, где вам предстоит сражаться с полчищами врагов. Создайте чистильщика с индивидуальным снаряжением, сдерживайте орду с помощью уникальных и адаптируемых боевых способностей и помогите человечеству вернуть контроль над одержимыми.",
    "genres": [
-    "Экшены"
+    "Шутер от первого лица"
    ],
    "platforms": [
     "PC",
@@ -1123,8 +1147,10 @@
    "price": "",
    "url": "https://store.steampowered.com/app/2411680/",
    "links": {
-    "steam": "https://store.steampowered.com/app/2411680/"
-   }
+    "steam": "https://store.steampowered.com/app/2411680/",
+    "wiki": "https://en.wikipedia.org/wiki/Back_4_Blood_2"
+   },
+   "source": "wiki"
   }
  ]
 }
