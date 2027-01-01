@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2027-01-01T02:45:16+03:00",
+  "updatedAt": "2027-01-01T10:17:15+03:00",
   "source": "steam-specials-ru",
   "deals": [
+    {
+      "id": "steam-668580",
+      "title": "Atomic Heart",
+      "store": "Steam",
+      "old": 2499,
+      "neu": 499,
+      "pct": 80,
+      "url": "https://store.steampowered.com/app/668580/",
+      "steamAppId": "668580"
+    },
     {
       "id": "steam-2183900",
       "title": "Warhammer 40,000: Space Marine 2",
@@ -33,6 +43,16 @@
       "steamAppId": "1144200"
     },
     {
+      "id": "steam-72176",
+      "title": "Atomic Heart - Ultimate Edition",
+      "store": "Steam",
+      "old": 5091,
+      "neu": 852,
+      "pct": 58,
+      "url": "https://store.steampowered.com/app/72176/",
+      "steamAppId": "72176"
+    },
+    {
       "id": "steam-252490",
       "title": "Rust",
       "store": "Steam",
@@ -43,24 +63,24 @@
       "steamAppId": "252490"
     },
     {
-      "id": "steam-5843120",
-      "title": "Cakebaker",
+      "id": "steam-1297900",
+      "title": "Gothic 1 Remake",
       "store": "Steam",
-      "old": 690,
-      "neu": 414,
+      "old": 2699,
+      "neu": 1619,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5843120/",
-      "steamAppId": "5843120"
+      "url": "https://store.steampowered.com/app/1297900/",
+      "steamAppId": "1297900"
     },
     {
-      "id": "steam-5139400",
-      "title": "Drone Horizon: Force & Effect",
+      "id": "steam-4945200",
+      "title": "Best Beast Battle",
       "store": "Steam",
-      "old": 299,
-      "neu": 179,
+      "old": 360,
+      "neu": 216,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5139400/",
-      "steamAppId": "5139400"
+      "url": "https://store.steampowered.com/app/4945200/",
+      "steamAppId": "4945200"
     },
     {
       "id": "steam-5684850",
@@ -71,6 +91,16 @@
       "pct": 40,
       "url": "https://store.steampowered.com/app/5684850/",
       "steamAppId": "5684850"
+    },
+    {
+      "id": "steam-5488210",
+      "title": "Hentai Tales: Neko Addiction - Please Adopt Me Too Senpai",
+      "store": "Steam",
+      "old": 85,
+      "neu": 51,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5488210/",
+      "steamAppId": "5488210"
     },
     {
       "id": "steam-1245620",
@@ -103,16 +133,6 @@
       "steamAppId": "108600"
     },
     {
-      "id": "steam-3932890",
-      "title": "Escape from Tarkov",
-      "store": "Steam",
-      "old": 1800,
-      "neu": 1350,
-      "pct": 25,
-      "url": "https://store.steampowered.com/app/3932890/",
-      "steamAppId": "3932890"
-    },
-    {
       "id": "steam-2406770",
       "title": "Bodycam",
       "store": "Steam",
@@ -121,26 +141,6 @@
       "pct": 25,
       "url": "https://store.steampowered.com/app/2406770/",
       "steamAppId": "2406770"
-    },
-    {
-      "id": "steam-5819260",
-      "title": "Pluck Off",
-      "store": "Steam",
-      "old": 195,
-      "neu": 152,
-      "pct": 22,
-      "url": "https://store.steampowered.com/app/5819260/",
-      "steamAppId": "5819260"
-    },
-    {
-      "id": "steam-3321460",
-      "title": "Crimson Desert Enhanced",
-      "store": "Steam",
-      "old": 4299,
-      "neu": 3439,
-      "pct": 20,
-      "url": "https://store.steampowered.com/app/3321460/",
-      "steamAppId": "3321460"
     }
   ]
 }
