@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:17:10+03:00",
+  "updatedAt": "2027-01-01T19:49:17+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -452,6 +452,24 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "668580",
+      "name": "Atomic Heart",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 76,
+      "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
+    },
+    {
       "appid": "2183900",
       "name": "Warhammer 40,000: Space Marine 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
@@ -507,6 +525,22 @@
       "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
     },
     {
+      "appid": "72176",
+      "name": "Steam App 72176",
+      "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
+      "genres": [],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "",
+      "catalogId": null,
+      "curated": true
+    },
+    {
       "appid": "252490",
       "name": "Rust",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
@@ -527,28 +561,12 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "5843120",
-      "name": "Cakebaker",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843120/dc9cb96753b3c0740cfd826ed4929a6a9fcf55d2/header.jpg?t=1798758311",
+      "appid": "1297900",
+      "name": "Gothic 1 Remake",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1297900/6bc8c205a107e552f14631524f25cdf88743515a/header.jpg?t=1797617694",
       "genres": [
-        "Казуальные игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "metacritic": null,
-      "short_description": "Do electric dogs dream? Biscuit does. He dreams of cake, the real kind that nobody in Lumen City has tasted in years. OmniBake prints forty million slices of cakeslop a day, every one of them identical. Down in the Sink, one shop still bakes by hand."
-    },
-    {
-      "appid": "5139400",
-      "name": "Drone Horizon: Force & Effect",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/a58d0ce670f4d4e2395ab85e983b8244cf9e56da/header.jpg?t=1798740906",
-      "genres": [
-        "Симуляторы"
+        "Экшены",
+        "Ролевые игры"
       ],
       "is_free": false,
       "platforms": {
@@ -557,7 +575,24 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Design and configure your own drones. Brace yourself for challenging environments, discover capabilities and limitations of your vehicle, learn how to overcome them. Experiment with different configurations, flight modes, and control techniques with your aircrafts and drones."
+      "short_description": "Возвращение легенды! Исследуйте долину Рудников в потрясающем ремейке культовой ролевой игры. Путешествуйте по мрачному рукотворному открытому миру, который динамически реагирует на ваши действия. Ваши возможности безграничны!"
+    },
+    {
+      "appid": "4945200",
+      "name": "Best Beast Battle",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945200/d1e2d204d153cd3a2156fe40a8bd4e2dbf3b8f9b/header.jpg?t=1798779691",
+      "genres": [
+        "Экшены",
+        "Казуальные игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "A fresh, casual take on fighting games. An active auto-battler with card-based strategy and a handful of simple commands. Your fighters fight on their own. Your decisions shape the outcome. Simple controls, deep decisions."
     },
     {
       "appid": "5684850",
@@ -579,6 +614,24 @@
       "short_description": "Проведите маленький красный квадрат через 20 уровней сюжетного 2D-платформера. Перепрыгивайте через вращающиеся дисковые пилы и уклоняйтесь от поездов, переходя с одного пути на другой. Запоминайте маршрут, видимый лишь во вспышках света, и управляйте двумя квадратами сразу."
     },
     {
+      "appid": "5488210",
+      "name": "Hentai Tales: Neko Addiction - Please Adopt Me Too Senpai",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5488210/3569199b6a0739207b9f8873972f54f0578be632/header.jpg?t=1798771757",
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Измотанный работой, ты спасаешь бездомную кошку под дождём— и каким-то образом твоя приставучая младшая коллега из офиса, Химари, тоже её спасает. Не успеваешь оглянуться, как она уже живёт в твоей квартире, заботится о кошке... и о тебе."
+    },
+    {
       "appid": "108600",
       "name": "Project Zomboid",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
@@ -596,25 +649,6 @@
       },
       "metacritic": null,
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
-    },
-    {
-      "appid": "3932890",
-      "name": "Escape from Tarkov",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
-      "genres": [
-        "Экшены",
-        "Многопользовательские игры",
-        "Ролевые игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
     },
     {
       "appid": "2406770",
@@ -636,41 +670,6 @@
       },
       "metacritic": null,
       "short_description": "Bodycam — это первый тактический многопользовательский шутер от первого лица с настоящим обзором с нательной камеры на движке Unreal Engine 5. Ближние бои кажутся резкими и громкими. Каждый ракурс, выноска и пуля имеют значение. Играйте в Deathmatch, Team Deathmatch и Wingman на фотореалистичных."
-    },
-    {
-      "appid": "5819260",
-      "name": "Pluck Off",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819260/422779f5f11734a5cd7b79bd0ea410acea283e06/header.jpg?t=1798751270",
-      "genres": [
-        "Казуальные игры",
-        "Инди",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Pluck chickens by hand in a 1950s TV-dinner factory. Feel every feather stretch and pop, buy machines from the mail order catalog, and turn one wooden table into the Kitchen of Tomorrow. Warm, silly, never gory."
-    },
-    {
-      "appid": "3321460",
-      "name": "Crimson Desert Enhanced",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Crimson Desert – это action adventure игра с открытым миром, действие которой разворачивается на континенте Пайвел. Присоединяйтесь к Клиффу, чтобы вернуть потерянное и спасти мир от надвигающейся угрозы. Исследуйте бескрайние просторы и тайны Бездны, прокладывая свой путь через сражения и открытия."
     }
   ]
 }
