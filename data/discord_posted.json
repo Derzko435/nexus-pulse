@@ -1,19 +1,8 @@
 {
  "about": "Discord auto-feed dedupe state (ids only). Written by scripts/discord_feeds.py.",
- "updatedAt": "2027-01-02T01:41:28+03:00",
+ "updatedAt": "2027-01-02T09:48:44+03:00",
  "posted": {
   "news": [
-   "93d9239d4bde",
-   "70cfee5263af",
-   "6d28adba4654",
-   "91f6167343fe",
-   "70ac8a4e360b",
-   "0605f0e53083",
-   "f893c9eabb24",
-   "a03ecf15a9f0",
-   "e779aa19842d",
-   "b2498a452eaf",
-   "aa9ee2dec6a5",
    "107e509f192d",
    "e7ecb78fb6bf",
    "b4f8421320e6",
@@ -502,7 +491,18 @@
    "d9b3a0cc3805",
    "3c8146933be0",
    "63b73db903bd",
-   "0ca24d0ae2dd"
+   "0ca24d0ae2dd",
+   "aea956861a39",
+   "05a7c4a0571b",
+   "a10b7cab6c1b",
+   "f42411f86098",
+   "4cb1d59c217c",
+   "b8412f5e71b3",
+   "7bf2c9bf1296",
+   "2d2983e7a8ed",
+   "a2a4cfe512f9",
+   "73c9434d297f",
+   "34bd635b25df"
   ],
   "deals": [
    "steam-246420:90",
@@ -674,7 +674,8 @@
    "steam-5219030:50",
    "steam-3613050:70",
    "steam-4095500:50",
-   "steam-4955600:60"
+   "steam-4955600:60",
+   "steam-3121430:50"
   ],
   "freebies": [
    "epic-7ae00c3e89174012b175cc73b4737723:soon",
@@ -1972,5 +1973,7 @@
    "2026-W40": 6
   }
  },
- "dealPosts": []
+ "dealPosts": [
+  "2027-01-02T09:48+03:00"
+ ]
 }
