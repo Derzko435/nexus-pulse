@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:52:52+03:00",
+  "updatedAt": "2027-01-02T09:48:23+03:00",
   "source": "steam-store-appdetails",
   "count": 37,
   "apps": [
@@ -452,6 +452,24 @@
       "short_description": "Исследуйте полную чудес галактику в научно-фантастической глобальной стратегии от Paradox Development Studios. Знакомьтесь с инопланетянами разных рас, открывайте новые планеты, справляйтесь с неожиданными испытаниями и расширяйте границы своей империи. Ваши возможности практически безграничны."
     },
     {
+      "appid": "668580",
+      "name": "Atomic Heart",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg?t=1786632138",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Ролевые игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": 76,
+      "short_description": "Погрузитесь в безумную и прекрасную техноутопию, где вас на каждом шагу поджидает смерть. Выполните порученное вам задание, подстраиваясь под необычных противников, используя элементы окружения и улучшая свой арсенал. Узнайте правду — любой ценой!"
+    },
+    {
       "appid": "2183900",
       "name": "Warhammer 40,000: Space Marine 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg?t=1796377677",
@@ -489,24 +507,6 @@
       "short_description": "Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator."
     },
     {
-      "appid": "1144200",
-      "name": "Ready or Not",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
-      "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Лос-Суэнос. Полиция Лос-Суэноса сообщает о всплеске преступности в городе. Отряды спецназа направлены для урегулирования таких опасных ситуаций, как захват заложников, угрозы взрыва и перестрелки с подозреваемыми."
-    },
-    {
       "appid": "72176",
       "name": "Steam App 72176",
       "header_image": "https://cdn.cloudflare.steamstatic.com/steam/apps/72176/header.jpg",
@@ -521,6 +521,24 @@
       "short_description": "",
       "catalogId": null,
       "curated": true
+    },
+    {
+      "appid": "221100",
+      "name": "DayZ",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Многопользовательские игры"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Как долго вы сможете выжить в пост-апокалипсисе? Мир пал под натиском зараженных. Боритесь против других выживших за ограниченные ресурсы. Сможете ли вы работать сообща с незнакомцами? Или же станете волком-одиночкой? Это ваша история, это DayZ."
     },
     {
       "appid": "252490",
@@ -543,11 +561,65 @@
       "short_description": "Единственная цель в Rust — выживание. Дикая природа острова, его обитатели, окружение, другие выжившие — всё вокруг хочет твоей смерти. Делай всё, что в твоих силах, чтобы пережить ещё одну ночь."
     },
     {
-      "appid": "4659410",
-      "name": "Gun Dealer Simulator",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659410/dd2814c2a557d705d14b1938bf71ec941c87ea5c/header.jpg?t=1798824888",
+      "appid": "5584590",
+      "name": "Ueru",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584590/badfb3aa026c56379d0236f580b3061a279d0462/header.jpg?t=1798842010",
       "genres": [
+        "Приключенческие игры",
+        "Инди"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "The mornings in your new Japanese home are so peaceful that it’s easy to dismiss the nights as all in your mind. Explore the house, learn the language, and figure out what hungers in the dark in this atmospheric point-and-click interactive fiction game."
+    },
+    {
+      "appid": "5576280",
+      "name": "Blobbardment",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576280/b665073f369f4e599c3c9773a79238b4f1ffded2/header.jpg?t=1798835883",
+      "genres": [
+        "Экшены",
         "Казуальные игры",
+        "Инди",
+        "Стратегии"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "metacritic": null,
+      "short_description": "Blobbardment — пошаговая артиллерия для компании, где вместо солдат комки желе. Проглоти бомбу и выплюнь её обратно, раздвоись, заморозь море и скинь друзей с карты. Играй онлайн, за одним экраном, с ботами или в сюжетной кампании."
+    },
+    {
+      "appid": "5622920",
+      "name": "Поцелуй меня между отключениями света",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622920/c2864fd587d124daffc7cf398e0d156c46d88353/header_russian.jpg?t=1798827236",
+      "genres": [
+        "Приключенческие игры",
+        "Симуляторы"
+      ],
+      "is_free": false,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "metacritic": null,
+      "short_description": "Когда город погружается во тьму по расписанию, решения, которых вы избегали, сами находят вас. Три разные любовные линии и три финала: открытое несчастливое прощание, с трудом завоёванная близость с ясной ценой и победа, заслуженная откровенным разговором."
+    },
+    {
+      "appid": "3633230",
+      "name": "No Profit Here",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3633230/ae2fe8691332a324b855ce7d06374a71a383514d/header.jpg?t=1798838369",
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
         "Инди",
         "Симуляторы"
       ],
@@ -558,25 +630,23 @@
         "linux": false
       },
       "metacritic": null,
-      "short_description": "Uncle Ray's gun shop on Ash Avenue has sat empty since spring. Knock out the rotten stock room, build it back, fill the racks and work the counter. Haggle, keep thieves out of the safe, stay on the right side of the law, and see what it takes to buy out Big Tony across the lot."
+      "short_description": "Кооператив от первого лица: прожорливый Король гоняет вас за своими хотелками. Обыскивайте случайные комнаты, находите нужное, уворачивайтесь от врагов и получайте... то, что останется после налогов. В одиночку или с друзьями."
     },
     {
-      "appid": "5827780",
-      "name": "Egguevo Over The Breakfast Tower",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827780/f8949e7b7e37f29767ab6ab095ec2707f5401899/header.jpg?t=1798812188",
+      "appid": "5865520",
+      "name": "Window Washer",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865520/4d1603facb33d396db4dc99ec8a3331a66f6ec7e/header.jpg?t=1798827501",
       "genres": [
-        "Экшены",
-        "Приключенческие игры",
-        "Казуальные игры"
+        "Симуляторы"
       ],
       "is_free": false,
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
+        "mac": true,
+        "linux": true
       },
       "metacritic": null,
-      "short_description": "Ты — яйцо. Заберись на 24 башни для завтрака точными физическими бросками. Масло не держит ничего, скорлупа трескается, а безработный рассказчик комментирует твои неудачи. Доберёшься до бранча богов?"
+      "short_description": "One rope, one squeegee, 24 floors, and a hundred and twenty filthy windows. Window Washer is a calm, hands-on first-person game about doing one job properly. Clip onto the roof, rappel down the face of a city tower, and scrub every pane until it shines, one floor at a time."
     },
     {
       "appid": "108600",
@@ -596,78 +666,6 @@
       },
       "metacritic": null,
       "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite.."
-    },
-    {
-      "appid": "5731980",
-      "name": "Ruckus Wars",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731980/cc5d640fa4c0433fa99acd8d875b61acc584c46c/header.jpg?t=1798802680",
-      "genres": [
-        "Экшены",
-        "Казуальные игры",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "A chaotic party brawler for 2–6 players. Step into the arena against your friends and knock each other out. Pick a brawler, build them with different items, and fight across different game modes and arenas. Play on the couch or online."
-    },
-    {
-      "appid": "4845440",
-      "name": "Upscale Video Photo Image - Huiyu AI",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845440/5766d5cd6b7cc52cc33fd340e60e05027f032764/header.jpg?t=1798836818",
-      "genres": [
-        "Обработка фото",
-        "Утилиты",
-        "Создание видео"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Upscale Video Photo Image — это локальный AI-апскейлер. Он увеличивает изображения и видео до 2×/3×/4× с помощью GPU или CPU, предлагает сравнение до/после, поддерживает пользовательские ONNX-модели и работает офлайн."
-    },
-    {
-      "appid": "1656740",
-      "name": "Mercenary Operator: Wolves",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1656740/6f88b31d2923c4b742085f0e16ac6027715a13eb/header.jpg?t=1798818541",
-      "genres": [
-        "Экшены",
-        "Инди"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Mercenary Operator: Wolves is a 2D top-down shooter with a focus on methodical, tactical gameplay."
-    },
-    {
-      "appid": "3932890",
-      "name": "Escape from Tarkov",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
-      "genres": [
-        "Экшены",
-        "Многопользовательские игры",
-        "Ролевые игры",
-        "Симуляторы"
-      ],
-      "is_free": false,
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "metacritic": null,
-      "short_description": "Escape from Tarkov - хардкорный шутер, где каждый рейд - это игра со смертью. Готовься к рейдам, превозмогай и пробивайся сквозь беспощадных бойцов ЧВК и Диких, пользуйся тактическим преимуществом и забирай самый ценный лут. Ты либо выйдешь живым, либо потеряешь все."
     }
   ]
 }

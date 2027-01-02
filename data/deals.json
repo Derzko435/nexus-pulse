@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:52:57+03:00",
+  "updatedAt": "2027-01-02T09:48:28+03:00",
   "source": "steam-specials-ru",
   "deals": [
     {
@@ -63,6 +63,36 @@
       "steamAppId": "252490"
     },
     {
+      "id": "steam-3121430",
+      "title": "MK-ULTRA Psychic Defense",
+      "store": "Steam",
+      "old": 337,
+      "neu": 168,
+      "pct": 50,
+      "url": "https://store.steampowered.com/app/3121430/",
+      "steamAppId": "3121430"
+    },
+    {
+      "id": "steam-5956460",
+      "title": "INCORP: GNOME DLC",
+      "store": "Steam",
+      "old": 64,
+      "neu": 38,
+      "pct": 41,
+      "url": "https://store.steampowered.com/app/5956460/",
+      "steamAppId": "5956460"
+    },
+    {
+      "id": "steam-5841580",
+      "title": "Patodromo Quack To A Billion",
+      "store": "Steam",
+      "old": 690,
+      "neu": 414,
+      "pct": 40,
+      "url": "https://store.steampowered.com/app/5841580/",
+      "steamAppId": "5841580"
+    },
+    {
       "id": "steam-5584590",
       "title": "Ueru",
       "store": "Steam",
@@ -71,26 +101,6 @@
       "pct": 40,
       "url": "https://store.steampowered.com/app/5584590/",
       "steamAppId": "5584590"
-    },
-    {
-      "id": "steam-5576280",
-      "title": "Blobbardment",
-      "store": "Steam",
-      "old": 445,
-      "neu": 267,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5576280/",
-      "steamAppId": "5576280"
-    },
-    {
-      "id": "steam-5622920",
-      "title": "Поцелуй меня между отключениями света",
-      "store": "Steam",
-      "old": 320,
-      "neu": 192,
-      "pct": 40,
-      "url": "https://store.steampowered.com/app/5622920/",
-      "steamAppId": "5622920"
     },
     {
       "id": "steam-3633230",
@@ -103,14 +113,14 @@
       "steamAppId": "3633230"
     },
     {
-      "id": "steam-5865520",
-      "title": "Window Washer",
+      "id": "steam-5845530",
+      "title": "Dungeon Agents",
       "store": "Steam",
       "old": 245,
       "neu": 147,
       "pct": 40,
-      "url": "https://store.steampowered.com/app/5865520/",
-      "steamAppId": "5865520"
+      "url": "https://store.steampowered.com/app/5845530/",
+      "steamAppId": "5845530"
     },
     {
       "id": "steam-1245620",
@@ -131,16 +141,6 @@
       "pct": 35,
       "url": "https://store.steampowered.com/app/1086940/",
       "steamAppId": "1086940"
-    },
-    {
-      "id": "steam-108600",
-      "title": "Project Zomboid",
-      "store": "Steam",
-      "old": 1050,
-      "neu": 703,
-      "pct": 33,
-      "url": "https://store.steampowered.com/app/108600/",
-      "steamAppId": "108600"
     }
   ]
 }
